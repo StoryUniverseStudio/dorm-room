@@ -1,0 +1,1112 @@
+{
+  "recipe": 1,
+  "name": "Dorm room",
+  "size": 0.3,
+  "controls": [
+    {"name": "Width", "as": "W", "default": 3.66, "min": 3.5, "max": 8, "unit": "m", "about": "From side wall to side wall"},
+    {"name": "Length", "as": "D", "default": 5.18, "min": 5.1, "max": 12, "unit": "m", "about": "From the door to the window"},
+    {"name": "Height", "as": "H", "default": 2.44, "min": 2.3, "max": 4, "unit": "m"},
+    {"name": "Door open", "as": "A", "default": 0.0, "min": 0, "max": 1.745329, "unit": "rad"},
+    {"name": "Window open", "as": "S", "default": 0.0, "min": 0, "max": 1, "unit": "share"},
+    {"name": "Blind lowered", "as": "L", "default": 1.0, "min": 0, "max": 1, "unit": "share"},
+    {"name": "Blind tilt", "as": "T", "default": 0.35, "min": -1.35, "max": 1.35, "unit": "rad"},
+    {"name": "People", "as": "N", "default": 2, "min": 1, "max": 2, "about": "Furniture on one side of the room, or both"},
+    {"name": "Wall colour", "as": "C", "default": 0, "min": 0, "max": 3, "about": "0 cream, 1 white, 2 pale blue, 3 pale yellow"},
+    {"name": "Floor colour", "as": "F", "default": 0, "min": 0, "max": 2, "about": "0 beige, 1 grey, 2 white"}
+  ],
+  "worked_out": {"YN": "=D/2", "XE": "=W/2"},
+  "parts": {
+    "Block wall": "block-wall/Block wall",
+    "Tile floor": "tile-floor/Tile floor",
+    "Suspended ceiling": "suspended-ceiling/Suspended ceiling",
+    "Cove base": "cove-base/Cove base",
+    "Sliding window": "sliding-window/Sliding window",
+    "Mini blind": "mini-blind/Mini blind",
+    "Door frame": "door-frame/Door frame",
+    "Flush door": "flush-door/Flush door",
+    "Lever handle": "lever-handle/Lever handle",
+    "Door hinge": "door-hinge/Door hinge",
+    "Ceiling light": "ceiling-light/Ceiling light",
+    "Wall plate": "wall-plate/Wall plate",
+    "Mattress": "mattress/Mattress",
+    "Desk lamp": "desk-lamp/Desk lamp",
+    "Flip phone": "flip-phone/Flip phone",
+    "Power cord": "power-cord/Power cord",
+    "Power adapter": "power-adapter/Power adapter",
+    "Computer cable": "computer-cable/Computer cable",
+    "Laptop": "laptop/Laptop",
+    "Webcam": "webcam/Webcam",
+    "Mug": "mug/Mug",
+    "Spiral notebook": "spiral-notebook/Spiral notebook",
+    "Highlighter": "highlighter/Highlighter",
+    "Ballpoint pen": "ballpoint-pen/Ballpoint pen",
+    "Hardback book": "hardback-book/Hardback book",
+    "Pencil": "pencil/Pencil",
+    "Wastebasket": "wastebasket/Wastebasket",
+    "Poster": "poster/Poster",
+    "Music player": "music-player/Music player",
+    "Earphones": "earphones/Earphones",
+    "CRT monitor": "crt-monitor/CRT monitor",
+    "Computer keyboard": "computer-keyboard/Computer keyboard",
+    "Computer mouse": "computer-mouse/Computer mouse",
+    "Computer tower": "computer-tower/Computer tower",
+    "Power strip": "power-strip/Power strip"
+  },
+  "materials": {
+    "Cream painted block": "wall-paint/Wall paint",
+    "White painted block": "wall-paint/Wall paint",
+    "Pale blue painted block": "wall-paint/Wall paint",
+    "Pale yellow painted block": "wall-paint/Wall paint",
+    "Beige vinyl tile": "vinyl-tile/Vinyl tile",
+    "Grey vinyl tile": "vinyl-tile/Vinyl tile",
+    "White vinyl tile": "vinyl-tile/Vinyl tile",
+    "Black vinyl tile": "vinyl-tile/Vinyl tile",
+    "Fissured ceiling tile": "ceiling-tile/Ceiling tile",
+    "White powder coat": "powder-coat/Powder coat",
+    "Black soft plastic": "plastic/Plastic",
+    "Silver powder coat": "powder-coat/Powder coat",
+    "Clear window glass": "window-glass/Window glass",
+    "Black plastic": "plastic/Plastic",
+    "White plastic": "plastic/Plastic",
+    "Brown powder coat": "powder-coat/Powder coat",
+    "Light oak laminate": "laminate/Laminate",
+    "Light oak edging": "laminate/Laminate",
+    "Zinc-plated steel": "zinc-plated-steel/Zinc-plated steel",
+    "Lit light cover": "light-cover/Light cover",
+    "Blue coated nylon": "coated-fabric/Coated fabric",
+    "Black powder coat": "powder-coat/Powder coat",
+    "Lit warm bulb": "light-cover/Light cover",
+    "Silver plastic": "plastic/Plastic",
+    "Grey plastic": "plastic/Plastic",
+    "Blue screen on": "screen/Screen",
+    "Black textured plastic": "plastic/Plastic",
+    "Bright green plastic": "plastic/Plastic",
+    "Blue plastic": "plastic/Plastic",
+    "Navy glazed ceramic": "glazed-ceramic/Glazed ceramic",
+    "Unglazed ceramic": "glazed-ceramic/Glazed ceramic",
+    "Red card": "modern-paper/Modern paper",
+    "White paper": "modern-paper/Modern paper",
+    "Bright yellow plastic": "plastic/Plastic",
+    "Blue book cover": "book-cover/Book cover",
+    "Page edges": "modern-paper/Modern paper",
+    "White card": "modern-paper/Modern paper",
+    "Grey book cover": "book-cover/Book cover",
+    "Orange book cover": "book-cover/Book cover",
+    "White glazed ceramic": "glazed-ceramic/Glazed ceramic",
+    "Yellow plastic": "plastic/Plastic",
+    "Pine": "wood-pine/Pine wood",
+    "Pink rubber": "plastic/Plastic",
+    "Red plastic": "plastic/Plastic",
+    "Sunset poster": "poster-art/Poster art",
+    "Masking tape": "sticky-tape/Sticky tape",
+    "Rings poster": "poster-art/Poster art",
+    "Clear tape": "sticky-tape/Sticky tape",
+    "Unlit warm bulb": "light-cover/Light cover",
+    "Screen off": "screen/Screen",
+    "Green card": "modern-paper/Modern paper",
+    "Red glazed ceramic": "glazed-ceramic/Glazed ceramic",
+    "Bright pink plastic": "plastic/Plastic",
+    "Green book cover": "book-cover/Book cover",
+    "Red book cover": "book-cover/Book cover",
+    "Plain black book cover": "book-cover/Book cover",
+    "Hills poster": "poster-art/Poster art",
+    "Blocks poster": "poster-art/Poster art"
+  },
+  "places": [{"name": "door", "at": [0.4585, "=-YN+0.014+0.0115", 0.008], "turn": [0, 0, "=3.141593-A"]}],
+  "pieces": [
+    {
+      "name": "window wall",
+      "at": ["=-XE-0.0925", "=YN", 0],
+      "part": "Block wall",
+      "settings": {
+        "Length": "=W+0.185",
+        "Height": "=H+0.05",
+        "Opening": true,
+        "Opening start": "=XE+0.0925-0.73-0.002",
+        "Opening width": 1.464,
+        "Opening bottom": 0.912,
+        "Opening height": 1.224
+      },
+      "materials": {
+        "Block": {"choose": "=C", "from": ["Cream painted block", "White painted block", "Pale blue painted block", "Pale yellow painted block"]},
+        "Mortar": {"choose": "=C", "from": ["Cream painted block", "White painted block", "Pale blue painted block", "Pale yellow painted block"]}
+      }
+    },
+    {
+      "name": "door wall",
+      "at": ["=XE+0.0925", "=-YN", 0],
+      "x": [-1, 0, 0],
+      "y": [0, -1, 0],
+      "part": "Block wall",
+      "settings": {
+        "Seed": 2,
+        "Length": "=W+0.185",
+        "Height": "=H+0.05",
+        "Opening": true,
+        "Opening start": "=XE+0.0925-0.472-0.001",
+        "Opening width": 0.946,
+        "Opening bottom": -0.05,
+        "Opening height": 2.212
+      },
+      "materials": {
+        "Block": {"choose": "=C", "from": ["Cream painted block", "White painted block", "Pale blue painted block", "Pale yellow painted block"]},
+        "Mortar": {"choose": "=C", "from": ["Cream painted block", "White painted block", "Pale blue painted block", "Pale yellow painted block"]}
+      }
+    },
+    {
+      "name": "left wall",
+      "at": ["=-XE", "=-YN", 0],
+      "x": [0, 1, 0],
+      "y": [-1, 0, 0],
+      "part": "Block wall",
+      "settings": {"Seed": 3, "Length": "=D", "Height": "=H+0.05"},
+      "materials": {
+        "Block": {"choose": "=C", "from": ["Cream painted block", "White painted block", "Pale blue painted block", "Pale yellow painted block"]},
+        "Mortar": {"choose": "=C", "from": ["Cream painted block", "White painted block", "Pale blue painted block", "Pale yellow painted block"]}
+      }
+    },
+    {
+      "name": "right wall",
+      "at": ["=XE", "=YN", 0],
+      "x": [0, -1, 0],
+      "y": [1, 0, 0],
+      "part": "Block wall",
+      "settings": {"Seed": 4, "Length": "=D", "Height": "=H+0.05"},
+      "materials": {
+        "Block": {"choose": "=C", "from": ["Cream painted block", "White painted block", "Pale blue painted block", "Pale yellow painted block"]},
+        "Mortar": {"choose": "=C", "from": ["Cream painted block", "White painted block", "Pale blue painted block", "Pale yellow painted block"]}
+      }
+    },
+    {
+      "name": "floor",
+      "at": ["=-XE-0.0925", "=-YN-0.0925", 0],
+      "part": "Tile floor",
+      "settings": {"Length": "=W+0.185", "Width": "=D+0.185"},
+      "materials": {
+        "Tile": {"choose": "=F", "from": ["Beige vinyl tile", "Grey vinyl tile", "White vinyl tile"]},
+        "Second tile": {"choose": "=F", "from": ["Beige vinyl tile", "Grey vinyl tile", "White vinyl tile"]},
+        "Base": "Black vinyl tile"
+      }
+    },
+    {
+      "name": "ceiling",
+      "at": ["=-XE", "=-YN", "=H"],
+      "part": "Suspended ceiling",
+      "settings": {"Length": "=W", "Width": "=D"},
+      "materials": {"Panel": "Fissured ceiling tile", "Rail": "White powder coat"}
+    },
+    {"name": "base at the window", "at": ["=-XE", "=YN", 0], "part": "Cove base", "settings": {"Length": "=W"}, "materials": {"Rubber": "Black soft plastic"}},
+    {
+      "name": "base on the left",
+      "at": ["=-XE", "=-YN+0.003", 0],
+      "x": [0, 1, 0],
+      "y": [-1, 0, 0],
+      "part": "Cove base",
+      "settings": {"Length": "=D-0.006", "Seed": 2},
+      "materials": {"Rubber": "Black soft plastic"}
+    },
+    {
+      "name": "base on the right",
+      "at": ["=XE", "=YN-0.003", 0],
+      "x": [0, -1, 0],
+      "y": [1, 0, 0],
+      "part": "Cove base",
+      "settings": {"Length": "=D-0.006", "Seed": 3},
+      "materials": {"Rubber": "Black soft plastic"}
+    },
+    {
+      "name": "base on one side of the door",
+      "at": ["=XE", "=-YN", 0],
+      "x": [-1, 0, 0],
+      "y": [0, -1, 0],
+      "part": "Cove base",
+      "settings": {"Length": "=XE-0.5135", "Seed": 4},
+      "materials": {"Rubber": "Black soft plastic"}
+    },
+    {
+      "name": "base on other side of the door",
+      "at": [-0.5135, "=-YN", 0],
+      "x": [-1, 0, 0],
+      "y": [0, -1, 0],
+      "part": "Cove base",
+      "settings": {"Length": "=XE-0.5135", "Seed": 4},
+      "materials": {"Rubber": "Black soft plastic"}
+    },
+    {
+      "name": "window",
+      "at": [0, "=YN+0.0165", 0.914],
+      "part": "Sliding window",
+      "settings": {"Open": "=S"},
+      "materials": {"Frame": "Silver powder coat", "Glass": "Clear window glass", "Seal": "Black soft plastic", "Latch": "Black plastic"}
+    },
+    {
+      "name": "blind",
+      "at": [0, "=YN-0.018", 2.2],
+      "part": "Mini blind",
+      "settings": {"Width": 1.56, "Height": 1.31, "Lowered": "=L", "Tilt": "=T"},
+      "materials": {"Slats": "White powder coat", "Rails": "White powder coat", "Cords": "White plastic"}
+    },
+    {"name": "door frame", "at": [0, "=-YN", 0], "x": [-1, 0, 0], "y": [0, -1, 0], "part": "Door frame", "materials": {"Paint": "Brown powder coat"}},
+    {
+      "name": "door panel",
+      "on": "door",
+      "at": [0.0015, "=-YN+0.014+0.0115+0.0115-(-YN+0.014+0.0115)", 0],
+      "part": "Flush door",
+      "materials": {"Face": "Light oak laminate", "Edge": "Light oak edging", "Plate": "Zinc-plated steel"}
+    },
+    {
+      "name": "inside handle",
+      "on": "door",
+      "at": [0.8455, "=-YN+0.014+0.0115+0.0115-(-YN+0.014+0.0115)", 1],
+      "part": "Lever handle",
+      "settings": {"Right": true, "Thumb turn": true},
+      "materials": {"Metal": "Zinc-plated steel", "Keyhole": "Black plastic"}
+    },
+    {
+      "name": "outside handle",
+      "on": "door",
+      "at": [0.8455, "=-YN+0.014+0.0115+0.0115+0.0445-(-YN+0.014+0.0115)", 1],
+      "x": [-1, 0, 0],
+      "y": [0, -1, 0],
+      "part": "Lever handle",
+      "materials": {"Metal": "Zinc-plated steel", "Keyhole": "Black plastic"}
+    },
+    {
+      "name": "hinge 1 on the frame",
+      "at": [0.4585, "=-YN+0.014+0.0115", 0.311],
+      "x": [-1, 0, 0],
+      "y": [0, -1, 0],
+      "part": "Door hinge",
+      "settings": {"Part": "Frame side", "Width": 0.102},
+      "materials": {"Metal": "Zinc-plated steel", "Screws": "Zinc-plated steel"}
+    },
+    {
+      "name": "hinge 1 on the door",
+      "on": "door",
+      "at": [0, "=-YN+0.014+0.0115-(-YN+0.014+0.0115)", 0.303],
+      "part": "Door hinge",
+      "settings": {"Part": "Door side", "Width": 0.102},
+      "materials": {"Metal": "Zinc-plated steel", "Screws": "Zinc-plated steel"}
+    },
+    {
+      "name": "hinge 2 on the frame",
+      "at": [0.4585, "=-YN+0.014+0.0115", 1.135],
+      "x": [-1, 0, 0],
+      "y": [0, -1, 0],
+      "part": "Door hinge",
+      "settings": {"Part": "Frame side", "Width": 0.102, "Seed": 2},
+      "materials": {"Metal": "Zinc-plated steel", "Screws": "Zinc-plated steel"}
+    },
+    {
+      "name": "hinge 2 on the door",
+      "on": "door",
+      "at": [0, "=-YN+0.014+0.0115-(-YN+0.014+0.0115)", 1.127],
+      "part": "Door hinge",
+      "settings": {"Part": "Door side", "Width": 0.102, "Seed": 2},
+      "materials": {"Metal": "Zinc-plated steel", "Screws": "Zinc-plated steel"}
+    },
+    {
+      "name": "hinge 3 on the frame",
+      "at": [0.4585, "=-YN+0.014+0.0115", 1.958],
+      "x": [-1, 0, 0],
+      "y": [0, -1, 0],
+      "part": "Door hinge",
+      "settings": {"Part": "Frame side", "Width": 0.102, "Seed": 3},
+      "materials": {"Metal": "Zinc-plated steel", "Screws": "Zinc-plated steel"}
+    },
+    {
+      "name": "hinge 3 on the door",
+      "on": "door",
+      "at": [0, "=-YN+0.014+0.0115-(-YN+0.014+0.0115)", 1.95],
+      "part": "Door hinge",
+      "settings": {"Part": "Door side", "Width": 0.102, "Seed": 3},
+      "materials": {"Metal": "Zinc-plated steel", "Screws": "Zinc-plated steel"}
+    },
+    {
+      "name": "light 1",
+      "at": [0, -1.2192, "=H-0.0005"],
+      "x": [0, 1, 0],
+      "y": [-1, 0, 0],
+      "part": "Ceiling light",
+      "materials": {"Body": "White powder coat", "Cover": "Lit light cover", "Ends": "White plastic"}
+    },
+    {
+      "name": "light 2",
+      "at": [0, 1.2192, "=H-0.0005"],
+      "x": [0, 1, 0],
+      "y": [-1, 0, 0],
+      "part": "Ceiling light",
+      "settings": {"Seed": 2},
+      "materials": {"Body": "White powder coat", "Cover": "Lit light cover", "Ends": "White plastic"}
+    },
+    {
+      "name": "light switch",
+      "at": [-0.66, "=-YN", 1.2],
+      "x": [-1, 0, 0],
+      "y": [0, -1, 0],
+      "part": "Wall plate",
+      "settings": {"Type": "Switch", "On": true},
+      "materials": {"Plate": "White plastic", "Inside": "White plastic", "Slots": "Black plastic", "Screw": "White plastic"}
+    },
+    {
+      "name": "left mattress",
+      "at": ["=-(XE-0.665)", "=YN-1.115", 0.421],
+      "x": [0, 1, 0],
+      "y": [-1, 0, 0],
+      "part": "Mattress",
+      "settings": {"Length": 2.016, "Width": 0.898, "Height": 0.172, "Seed": 2},
+      "materials": {"Top cover": "Blue coated nylon", "Side cover": "Blue coated nylon", "Piping": "Blue coated nylon", "Vent": "Blue coated nylon"}
+    },
+    {
+      "name": "left sockets 1",
+      "at": ["=-XE", "=YN-2.768+-0.02", 0.4],
+      "x": [0, 1, 0],
+      "y": [-1, 0, 0],
+      "part": "Wall plate",
+      "materials": {"Plate": "White plastic", "Inside": "White plastic", "Slots": "Black plastic", "Screw": "White plastic"}
+    },
+    {
+      "name": "left sockets 2",
+      "at": ["=-XE", "=YN-2.768+0.3", 0.4],
+      "x": [0, 1, 0],
+      "y": [-1, 0, 0],
+      "part": "Wall plate",
+      "materials": {"Plate": "White plastic", "Inside": "White plastic", "Slots": "Black plastic", "Screw": "White plastic"}
+    },
+    {
+      "name": "left lamp",
+      "at": ["=-(XE-0.325+0.17)", "=YN-2.768+0.4", 0.7622],
+      "turn": [0, 0, 2.270797],
+      "part": "Desk lamp",
+      "materials": {"Paint": "Black powder coat", "Neck": "Zinc-plated steel", "Inside": "White powder coat", "Bulb": "Lit warm bulb", "Switch": "Black plastic"}
+    },
+    {
+      "name": "left phone",
+      "at": ["=-(XE-0.325+-0.06)", "=YN-2.768+0.37", 0.7622],
+      "turn": [0, 0, 1.920796],
+      "part": "Flip phone",
+      "materials": {"Case": "Silver plastic", "Inside": "Grey plastic", "Keys": "White plastic", "Screen": "Blue screen on", "Outer screen": "Blue screen on", "Trim": "Black plastic"}
+    },
+    {
+      "name": "left lamp cord",
+      "path": {
+        "points": [
+          [[0.4, 0.238, 0.768], [0.4, 0.238, 0.768], [0.4016667, 0.2503333, 0.7673333]],
+          [[0.405, 0.275, 0.766], [0.4029173, 0.262712, 0.766], [0.4062569, 0.2824157, 0.766]],
+          [[0.41, 0.297, 0.7664], [0.41, 0.2894785, 0.7664], [0.41, 0.3006691, 0.7664]],
+          [[0.41, 0.308, 0.766], [0.41, 0.3047514, 0.7677055], [0.41, 0.3107843, 0.7645382]],
+          [[0.41, 0.313, 0.758], [0.41, 0.3122976, 0.7610652], [0.41, 0.3141919, 0.7527989]],
+          [[0.41, 0.3135, 0.742], [0.41, 0.3135, 0.7473359], [0.41, 0.3135, 0.6779783]],
+          [[0.405, 0.3135, 0.55], [0.4060813, 0.3135, 0.6140125], [0.4027478, 0.3135, 0.4166702]],
+          [[0.4, 0.31, 0.15], [0.4038046, 0.3159606, 0.2831612], [0.3987923, 0.308108, 0.1077315]],
+          [[0.39, 0.29, 0.025], [0.3997535, 0.2972455, 0.06554675], [0.3874744, 0.2881238, 0.01450048]],
+          [[0.365, 0.284, 0.0045], [0.3759608, 0.284, 0.0045], [0.3516667, 0.284, 0.0045]],
+          [[0.325, 0.284, 0.0045], [0.3383333, 0.284, 0.0045], [0.312184, 0.284, 0.0045]],
+          [[0.303, 0.292, 0.035], [0.3054794, 0.2902148, 0.02255348], [0.2968369, 0.2964374, 0.06593888]],
+          [[0.3, 0.302, 0.13], [0.3, 0.302, 0.09814268], [0.3, 0.302, 0.17]],
+          [[0.3, 0.302, 0.25], [0.3, 0.302, 0.21], [0.3, 0.302, 0.2733333]],
+          [[0.3, 0.302, 0.32], [0.3, 0.302, 0.2966667], [0.3, 0.302, 0.3315]],
+          [[0.3, 0.302, 0.3545], [0.3, 0.302, 0.343], [0.3, 0.302, 0.3545]]
+        ],
+        "resolution": 12
+      },
+      "at": ["=-(XE-0.325)", "=YN-2.768", 0],
+      "x": [0, 1, 0],
+      "y": [-1, 0, 0],
+      "part": "Power cord",
+      "settings": {"Route": "Curve", "Plug": "Two pin", "Thickness": 0.0055},
+      "materials": {"Cover": "Black soft plastic", "Metal": "Zinc-plated steel"}
+    },
+    {
+      "name": "left charger",
+      "at": ["=-(XE-0.325+0.15)", "=YN-2.768+-0.045", 0],
+      "x": [-1, 0, 0],
+      "y": [0, -1, 0],
+      "part": "Power adapter",
+      "settings": {"Lead": 0},
+      "materials": {"Case": "Black textured plastic", "Socket": "Black plastic", "Light": "Bright green plastic", "Metal": "Zinc-plated steel"}
+    },
+    {
+      "name": "left webcam cable",
+      "path": {
+        "points": [
+          [[0.1885, 0.112, 0.7685], [0.1885, 0.112, 0.7685], [0.1923333, 0.1246667, 0.7675]],
+          [[0.2, 0.15, 0.7655], [0.2, 0.1367351, 0.765925], [0.2, 0.1773215, 0.7646247]],
+          [[0.15, 0.215, 0.7652], [0.1746916, 0.2032715, 0.7652], [0.1039417, 0.2368777, 0.7652]],
+          [[0, 0.245, 0.7652], [0.05099019, 0.245, 0.7652], [-0.04013865, 0.245, 0.7652]],
+          [[-0.12, 0.235, 0.7652], [-0.08172448, 0.247087, 0.7652], [-0.1473466, 0.2263642, 0.7652]],
+          [[-0.19, 0.185, 0.7665], [-0.167669, 0.2029445, 0.765184], [-0.2051174, 0.1728521, 0.7673908]],
+          [[-0.232, 0.145, 0.7718], [-0.2190128, 0.1594302, 0.7718], [-0.2431737, 0.1325848, 0.7718]],
+          [[-0.262, 0.105, 0.7685], [-0.2538039, 0.1195139, 0.7695757], [-0.2699426, 0.09093488, 0.7674575]],
+          [[-0.28, 0.06, 0.7655], [-0.28, 0.07618641, 0.7655], [-0.28, 0.0432527, 0.7655]],
+          [[-0.278, 0.01, 0.77], [-0.2827537, 0.02588161, 0.7676232], [-0.2750162, 3.148137e-05, 0.7714919]],
+          [[-0.258, -0.0135, 0.7765], [-0.2672006, -0.008657606, 0.7749504], [-0.249953, -0.01773525, 0.7778553]],
+          [[-0.2305, -0.015, 0.778], [-0.2396667, -0.0145, 0.7775], [-0.2305, -0.015, 0.778]]
+        ],
+        "resolution": 12
+      },
+      "at": ["=-(XE-0.325)", "=YN-2.768", 0],
+      "x": [0, 1, 0],
+      "y": [-1, 0, 0],
+      "part": "Computer cable",
+      "settings": {"Route": "Curve"},
+      "materials": {"Cover": "Black soft plastic", "Metal": "Zinc-plated steel", "Insert": "Blue plastic"}
+    },
+    {
+      "name": "left charger lead",
+      "path": {
+        "points": [
+          [[-0.2226, 0.0301, 0.7772], [-0.2226, 0.0301, 0.7772], [-0.2294, 0.0314, 0.7754667]],
+          [[-0.243, 0.034, 0.772], [-0.2383706, 0.02885452, 0.7737398], [-0.2502542, 0.04206274, 0.7692739]],
+          [[-0.254, 0.065, 0.7654], [-0.254, 0.05385608, 0.7663355], [-0.254, 0.08187529, 0.7639833]],
+          [[-0.245, 0.115, 0.7652], [-0.2503937, 0.09894727, 0.7652], [-0.2363008, 0.1408906, 0.7652]],
+          [[-0.212, 0.19, 0.7652], [-0.2192014, 0.1636535, 0.7652], [-0.2053711, 0.2142522, 0.7652]],
+          [[-0.204, 0.265, 0.7652], [-0.2061073, 0.2399466, 0.7652], [-0.2031052, 0.2756376, 0.7652]],
+          [[-0.203, 0.297, 0.766], [-0.203, 0.2863248, 0.766], [-0.203, 0.3006884, 0.766]],
+          [[-0.203, 0.308, 0.7648], [-0.203, 0.304701, 0.7664495], [-0.203, 0.3105164, 0.7635418]],
+          [[-0.203, 0.313, 0.758], [-0.203, 0.3123402, 0.760735], [-0.203, 0.3142513, 0.7528129]],
+          [[-0.203, 0.3135, 0.742], [-0.203, 0.3135, 0.7473359], [-0.203, 0.3135, 0.6945916]],
+          [[-0.195, 0.3135, 0.6], [-0.2009077, 0.3135, 0.6470389], [-0.1832202, 0.3135, 0.5062059]],
+          [[-0.15, 0.3135, 0.32], [-0.1703111, 0.3135, 0.4123232], [-0.133567, 0.3135, 0.2453044]],
+          [[-0.085, 0.309, 0.1], [-0.1085529, 0.3141672, 0.1725812], [-0.07576025, 0.3069729, 0.0715265]],
+          [[-0.052, 0.292, 0.018], [-0.06259385, 0.3044478, 0.04316039], [-0.04806469, 0.287376, 0.008653645]],
+          [[-0.045, 0.262, 0.005], [-0.045, 0.2731455, 0.005], [-0.045, 0.2526592, 0.005]],
+          [[-0.045, 0.235, 0.0125], [-0.045, 0.2441276, 0.01051574], [-0.045, 0.2287579, 0.01385698]],
+          [[-0.045, 0.216, 0.015], [-0.045, 0.2223333, 0.01416667], [-0.045, 0.216, 0.015]]
+        ],
+        "resolution": 12
+      },
+      "at": ["=-(XE-0.325)", "=YN-2.768", 0],
+      "x": [0, 1, 0],
+      "y": [-1, 0, 0],
+      "part": "Power cord",
+      "settings": {"Route": "Curve", "Plug": "None", "Start": "Round plug", "Thickness": 0.0042},
+      "materials": {"Cover": "Black soft plastic", "Metal": "Zinc-plated steel"}
+    },
+    {
+      "name": "left charger cord",
+      "path": {
+        "points": [
+          [[-0.045, 0.0618, 0.015], [-0.045, 0.0618, 0.015], [-0.045, 0.05286667, 0.01366667]],
+          [[-0.045, 0.035, 0.011], [-0.045, 0.04389065, 0.01259331], [-0.045, 0.02410806, 0.00904804]],
+          [[-0.03, 0.006, 0.005], [-0.04096191, 0.006, 0.006510307], [-0.0200057, 0.006, 0.003623007]],
+          [[0, 0.01, 0.0048], [-0.00637277, 0.002178873, 0.0048], [0.01093279, 0.02341751, 0.0048]],
+          [[0.014, 0.06, 0.0048], [0.014, 0.04269233, 0.0048], [0.014, 0.09334, 0.0048]],
+          [[0.012, 0.16, 0.0048], [0.01444999, 0.1267501, 0.0048], [0.00977594, 0.1901837, 0.0048]],
+          [[0, 0.25, 0.0048], [0.006467641, 0.2204336, 0.0048], [-0.003009208, 0.2637564, 0.0048]],
+          [[-0.016, 0.288, 0.014], [-0.01266958, 0.2796739, 0.00314282], [-0.02052603, 0.2993151, 0.02875487]],
+          [[-0.02, 0.3, 0.07], [-0.02, 0.297707, 0.05100094], [-0.02, 0.3023977, 0.08986694]],
+          [[-0.02, 0.302, 0.13], [-0.02, 0.302, 0.1099889], [-0.02, 0.302, 0.17]],
+          [[-0.02, 0.302, 0.25], [-0.02, 0.302, 0.21], [-0.02, 0.302, 0.2733333]],
+          [[-0.02, 0.302, 0.32], [-0.02, 0.302, 0.2966667], [-0.02, 0.302, 0.3315]],
+          [[-0.02, 0.302, 0.3545], [-0.02, 0.302, 0.343], [-0.02, 0.302, 0.3545]]
+        ],
+        "resolution": 12
+      },
+      "at": ["=-(XE-0.325)", "=YN-2.768", 0],
+      "x": [0, 1, 0],
+      "y": [-1, 0, 0],
+      "part": "Power cord",
+      "settings": {"Route": "Curve", "Start": "Appliance"},
+      "materials": {"Cover": "Black soft plastic", "Metal": "Zinc-plated steel"}
+    },
+    {
+      "name": "left laptop",
+      "at": ["=-(XE-0.325+-0.02)", "=YN-2.768+-0.035", 0.7622],
+      "turn": [0, 0, 1.650796],
+      "scale": [1, 1, 1],
+      "part": "Laptop",
+      "materials": {
+        "Case": "Black textured plastic",
+        "Deck": "Silver plastic",
+        "Keys": "Black textured plastic",
+        "Screen": "Blue screen on",
+        "Lid": "Silver plastic",
+        "Metal": "Zinc-plated steel"
+      }
+    },
+    {
+      "name": "left webcam",
+      "at": ["=-(XE-0.325+0.1)", "=YN-2.768+0.185", 0.7622],
+      "turn": [0, 0, 1.320796],
+      "part": "Webcam",
+      "settings": {"Cable": 0},
+      "materials": {"Body": "White plastic", "Ring": "Grey plastic", "Lens": "Black plastic", "Stand": "Black plastic", "Cable colour": "Black soft plastic"}
+    },
+    {
+      "name": "left mug",
+      "at": ["=-(XE-0.325+-0.12)", "=YN-2.768+0.235", 0.7622],
+      "turn": [0, 0, 2.470796],
+      "part": "Mug",
+      "materials": {"Glaze": "Navy glazed ceramic", "Foot": "Unglazed ceramic", "Drink": "Black plastic"}
+    },
+    {
+      "name": "left notebook",
+      "at": ["=-(XE-0.274+-0.02)", "=YN-3.713+-0.18", 0.7622],
+      "turn": [0, 0, 1.870796],
+      "scale": [1, 1, 1],
+      "part": "Spiral notebook",
+      "materials": {"Cover": "Red card", "Pages": "White paper", "Wire": "Zinc-plated steel"}
+    },
+    {
+      "name": "left highlighter",
+      "at": ["=-(XE-0.325+-0.22)", "=YN-2.768+0.3", 0.7622],
+      "turn": [0, 0, 2.070796],
+      "part": "Highlighter",
+      "materials": {"Body": "Bright yellow plastic", "Cap colour": "Bright yellow plastic", "Tip": "Bright yellow plastic"}
+    },
+    {
+      "name": "left pen",
+      "at": ["=-(XE-0.274)", "=YN-3.713+-0.17", 0.7747],
+      "turn": [0, 0, 2.670796],
+      "part": "Ballpoint pen",
+      "materials": {"Barrel": "White plastic", "Colour": "Blue plastic", "Metal": "Zinc-plated steel"}
+    },
+    {
+      "name": "left book 1",
+      "at": ["=-(XE-0.325)", "=YN-2.768+-0.415", 0.7622],
+      "turn": [0, 0, 1.670796],
+      "part": "Hardback book",
+      "settings": {"Thickness": 0.04, "Seed": 6},
+      "materials": {"Cover": "Blue book cover", "Pages": "Page edges", "Spine label": "White card"}
+    },
+    {
+      "name": "left book 2",
+      "at": ["=-(XE-0.325+0.01)", "=YN-2.768+-0.41", 0.8026],
+      "turn": [0, 0, 1.810796],
+      "part": "Hardback book",
+      "settings": {"Height": 0.235, "Width": 0.18, "Thickness": 0.03, "Seed": 7},
+      "materials": {"Cover": "Grey book cover", "Pages": "Page edges", "Spine label": "White card"}
+    },
+    {
+      "name": "left book 3",
+      "at": ["=-(XE-0.325)", "=YN-2.768+-0.42", 0.833],
+      "turn": [0, 0, 1.520796],
+      "part": "Hardback book",
+      "settings": {"Height": 0.21, "Width": 0.14, "Thickness": 0.024, "Seed": 8},
+      "materials": {"Cover": "Orange book cover", "Pages": "Page edges", "Spine label": "White card"}
+    },
+    {
+      "name": "left pen pot",
+      "at": ["=-(XE-0.325+0.235)", "=YN-2.768+-0.26", 0.7622],
+      "x": [0, 1, 0],
+      "y": [-1, 0, 0],
+      "part": "Mug",
+      "settings": {"Height": 0.1, "Width": 0.078, "Wall": 0.0025, "Handle size": 0},
+      "materials": {"Glaze": "White glazed ceramic", "Foot": "Unglazed ceramic", "Drink": "Black plastic"}
+    },
+    {
+      "name": "left pot pencil 1",
+      "at": ["=-(XE-0.325+0.235)+0.014276+0.010448", "=YN-2.768+-0.26+0.006036+0.004417", 0.8624364],
+      "turn": [3.209819e-07, -1.440796, 0.3999998],
+      "part": "Pencil",
+      "settings": {"Length": 0.175},
+      "materials": {"Paint": "Yellow plastic", "Wood": "Pine", "Lead": "Black plastic", "Metal": "Zinc-plated steel", "Rubber": "Pink rubber"}
+    },
+    {
+      "name": "left pot ballpoint pen 2",
+      "at": ["=-(XE-0.325+0.235)+-0.01143+-0.007122", "=YN-2.768+-0.26+0.01047+0.006523", 0.855046],
+      "turn": [0, -1.440796, 2.4],
+      "part": "Ballpoint pen",
+      "materials": {"Barrel": "White plastic", "Colour": "Red plastic", "Metal": "Zinc-plated steel"}
+    },
+    {
+      "name": "left pot pencil 3",
+      "at": ["=-(XE-0.325+0.235)+-0.006212+-0.003897", "=YN-2.768+-0.26+-0.014201+-0.008907", 0.8500418],
+      "turn": [1.583333e-07, -1.440796, -1.983186],
+      "part": "Pencil",
+      "settings": {"Length": 0.15},
+      "materials": {"Paint": "Yellow plastic", "Wood": "Pine", "Lead": "Black plastic", "Metal": "Zinc-plated steel", "Rubber": "Pink rubber"}
+    },
+    {
+      "name": "left bin",
+      "at": ["=-(XE-0.325+0.165)", "=YN-2.768+0.2", 0],
+      "x": [0, 1, 0],
+      "y": [-1, 0, 0],
+      "part": "Wastebasket",
+      "materials": {"Plastic": "Black textured plastic"}
+    },
+    {
+      "name": "left poster 1",
+      "at": ["=-(XE-0.0012)", "=YN-1.115+0.1", 1.62],
+      "turn": [0, 0.008, 1.570796],
+      "part": "Poster",
+      "settings": {"Seed": 2},
+      "materials": {"Picture": "Sunset poster", "Back": "White paper", "Tape strip": "Masking tape"}
+    },
+    {
+      "name": "left poster 2",
+      "at": ["=-(XE-0.0012)", "=YN-3.713", 1.55],
+      "turn": [0, -0.012, 1.570796],
+      "part": "Poster",
+      "settings": {"Width": 0.5, "Height": 0.75, "Seed": 3},
+      "materials": {"Picture": "Rings poster", "Back": "White paper", "Tape strip": "Clear tape"}
+    },
+    {
+      "name": "right mattress",
+      "at": ["=XE-0.665", "=YN-1.115", 0.421],
+      "x": [0, 1, 0],
+      "y": [-1, 0, 0],
+      "part": "Mattress",
+      "settings": {"Length": 2.016, "Width": 0.898, "Height": 0.172},
+      "materials": {"Top cover": "Blue coated nylon", "Side cover": "Blue coated nylon", "Piping": "Blue coated nylon", "Vent": "Blue coated nylon"},
+      "show": "=N-1"
+    },
+    {
+      "name": "right sockets 1",
+      "at": ["=XE", "=YN-2.768+0.02", 0.4],
+      "x": [0, -1, 0],
+      "y": [1, 0, 0],
+      "part": "Wall plate",
+      "materials": {"Plate": "White plastic", "Inside": "White plastic", "Slots": "Black plastic", "Screw": "White plastic"},
+      "show": "=N-1"
+    },
+    {
+      "name": "right sockets 2",
+      "at": ["=XE", "=YN-2.768+-0.3", 0.4],
+      "x": [0, -1, 0],
+      "y": [1, 0, 0],
+      "part": "Wall plate",
+      "materials": {"Plate": "White plastic", "Inside": "White plastic", "Slots": "Black plastic", "Screw": "White plastic"},
+      "show": "=N-1"
+    },
+    {
+      "name": "right lamp",
+      "at": ["=XE-0.325+0.17", "=YN-2.768+0.4", 0.7622],
+      "turn": [0, 0, -2.170796],
+      "part": "Desk lamp",
+      "materials": {"Paint": "Black powder coat", "Neck": "Zinc-plated steel", "Inside": "White powder coat", "Bulb": "Unlit warm bulb", "Switch": "Black plastic"},
+      "show": "=N-1"
+    },
+    {
+      "name": "right phone",
+      "at": ["=XE-0.325+-0.09", "=YN-2.768+0.165", 0.7622],
+      "turn": [0, 0, -1.770796],
+      "part": "Flip phone",
+      "settings": {"Open": 2.7},
+      "materials": {"Case": "Blue plastic", "Inside": "Silver plastic", "Keys": "White plastic", "Screen": "Blue screen on", "Outer screen": "Blue screen on", "Trim": "Black plastic"},
+      "show": "=N-1"
+    },
+    {
+      "name": "right lamp cord",
+      "path": {
+        "points": [
+          [[-0.4, 0.238, 0.768], [-0.4, 0.238, 0.768], [-0.4, 0.2503333, 0.7673333]],
+          [[-0.4, 0.275, 0.766], [-0.4, 0.2626487, 0.766], [-0.4, 0.2823345, 0.766]],
+          [[-0.4, 0.297, 0.7664], [-0.4, 0.2896655, 0.7664], [-0.4, 0.3006691, 0.7664]],
+          [[-0.4, 0.308, 0.766], [-0.4, 0.3047514, 0.7677055], [-0.4, 0.3107843, 0.7645382]],
+          [[-0.4, 0.313, 0.758], [-0.4, 0.3122976, 0.7610652], [-0.4, 0.3141919, 0.7527989]],
+          [[-0.4, 0.3135, 0.742], [-0.4, 0.3135, 0.7473359], [-0.4, 0.3135, 0.6668084]],
+          [[-0.36, 0.3135, 0.52], [-0.3794779, 0.3135, 0.592625], [-0.3326943, 0.3135, 0.4181888]],
+          [[-0.26, 0.3135, 0.22], [-0.3012735, 0.3135, 0.3169928], [-0.2342339, 0.3135, 0.1594496]],
+          [[-0.16, 0.305, 0.05], [-0.1999101, 0.3111679, 0.1019557], [-0.1436746, 0.302477, 0.02874732]],
+          [[-0.095, 0.288, 0.0052], [-0.1215196, 0.2926121, 0.0052], [-0.07855027, 0.2851392, 0.0052]],
+          [[-0.045, 0.285, 0.0052], [-0.06169664, 0.285, 0.0052], [-0.0309523, 0.285, 0.0052]],
+          [[-0.023, 0.294, 0.04], [-0.02573494, 0.2921402, 0.02634719], [-0.01713306, 0.2979895, 0.06928778]],
+          [[-0.02, 0.302, 0.13], [-0.02, 0.302, 0.09986512], [-0.02, 0.302, 0.17]],
+          [[-0.02, 0.302, 0.25], [-0.02, 0.302, 0.21], [-0.02, 0.302, 0.2733333]],
+          [[-0.02, 0.302, 0.32], [-0.02, 0.302, 0.2966667], [-0.02, 0.302, 0.3315]],
+          [[-0.02, 0.302, 0.3545], [-0.02, 0.302, 0.343], [-0.02, 0.302, 0.3545]]
+        ],
+        "resolution": 12
+      },
+      "at": ["=XE-0.325", "=YN-2.768", 0],
+      "x": [0, -1, 0],
+      "y": [1, 0, 0],
+      "part": "Power cord",
+      "settings": {"Route": "Curve", "Plug": "Two pin", "Thickness": 0.0055},
+      "materials": {"Cover": "Black soft plastic", "Metal": "Zinc-plated steel"},
+      "show": "=N-1"
+    },
+    {
+      "name": "right music player",
+      "at": ["=XE-0.274+-0.13", "=YN-3.713+-0.03", 0.7622],
+      "x": [-1, 0, 0],
+      "y": [0, -1, 0],
+      "part": "Music player",
+      "materials": {"Front": "White plastic", "Back": "Zinc-plated steel", "Buttons": "Grey plastic", "Screen": "Screen off", "Trim": "Black plastic"},
+      "show": "=N-1"
+    },
+    {
+      "name": "right earphones",
+      "at": ["=XE-0.274+-0.114", "=YN-3.713+-0.0825", 0.7672],
+      "x": [-1, 0, 0],
+      "y": [0, -1, 0],
+      "part": "Earphones",
+      "settings": {"Reach": 0.22, "Spread": 0.025, "Apart": 0.05},
+      "materials": {"Cable": "White plastic", "Ear piece": "White plastic", "Pad": "Black soft plastic", "Metal": "Zinc-plated steel"},
+      "show": "=N-1"
+    },
+    {
+      "name": "right monitor",
+      "at": ["=XE-0.325+0.055", "=YN-2.768+-0.15", 0.7622],
+      "x": [0, -1, 0],
+      "y": [1, 0, 0],
+      "part": "CRT monitor",
+      "materials": {"Case": "Black textured plastic", "Back": "Black textured plastic", "Screen": "Blue screen on", "Buttons": "Grey plastic", "Light": "Bright green plastic"},
+      "show": "=N-1"
+    },
+    {
+      "name": "right keyboard",
+      "at": ["=XE-0.325+-0.215", "=YN-2.768+-0.15", 0.7622],
+      "x": [0, -1, 0],
+      "y": [1, 0, 0],
+      "part": "Computer keyboard",
+      "materials": {"Case": "Black textured plastic", "Keys": "Black textured plastic", "Trim": "Black plastic", "Lights": "Bright green plastic"},
+      "show": "=N-1"
+    },
+    {
+      "name": "right mouse",
+      "at": ["=XE-0.325+-0.2", "=YN-2.768+-0.45", 0.7622],
+      "x": [0, 1, 0],
+      "y": [-1, 0, 0],
+      "part": "Computer mouse",
+      "materials": {"Top": "Black textured plastic", "Base": "Black plastic", "Wheel": "Black soft plastic"},
+      "show": "=N-1"
+    },
+    {
+      "name": "right tower",
+      "at": ["=XE-0.325+-0.06", "=YN-2.768+-0.4", 0],
+      "x": [0, -1, 0],
+      "y": [1, 0, 0],
+      "part": "Computer tower",
+      "materials": {
+        "Case": "Black textured plastic",
+        "Front": "Silver plastic",
+        "Trim": "Black plastic",
+        "Buttons": "Grey plastic",
+        "Metal": "Zinc-plated steel",
+        "Light": "Bright green plastic"
+      },
+      "show": "=N-1"
+    },
+    {
+      "name": "right power strip",
+      "at": ["=XE-0.325+0.245", "=YN-2.768+-0.13", 0],
+      "x": [0, -1, 0],
+      "y": [1, 0, 0],
+      "part": "Power strip",
+      "materials": {"Case": "White plastic", "Inside": "White plastic", "Slots": "Black plastic", "Switch": "Red plastic"},
+      "show": "=N-1"
+    },
+    {
+      "name": "right monitor cable",
+      "path": {
+        "points": [
+          [[0.19, 0.262, 0.905], [0.19, 0.262, 0.905], [0.19, 0.269, 0.9043334]],
+          [[0.19, 0.283, 0.903], [0.19, 0.2771256, 0.9068647], [0.19, 0.2909645, 0.8977602]],
+          [[0.19, 0.3, 0.88], [0.19, 0.2967469, 0.8889614], [0.19, 0.3057888, 0.8640534]],
+          [[0.19, 0.3095, 0.83], [0.19, 0.3075391, 0.8468511], [0.19, 0.3118152, 0.810104]],
+          [[0.19, 0.3128, 0.77], [0.19, 0.3128, 0.7900302], [0.19, 0.3128, 0.76]],
+          [[0.19, 0.3128, 0.74], [0.19, 0.3128, 0.75], [0.19, 0.3128, 0.6933028]],
+          [[0.195, 0.312, 0.6], [0.191363, 0.3124073, 0.6465536], [0.1997021, 0.3114734, 0.5398128]],
+          [[0.215, 0.31, 0.42], [0.2037939, 0.3152974, 0.4790868], [0.2222948, 0.3065515, 0.3815364]],
+          [[0.25, 0.286, 0.31], [0.2337459, 0.2953461, 0.34454], [0.2607752, 0.2798043, 0.2871027]],
+          [[0.295, 0.264, 0.25], [0.2773949, 0.2719223, 0.267495], [0.3045596, 0.2596982, 0.2405002]],
+          [[0.33, 0.25, 0.2305], [0.3212314, 0.2601759, 0.2349384], [0.3369152, 0.241975, 0.2269997]],
+          [[0.3355, 0.217, 0.2295], [0.3355, 0.2281567, 0.2295], [0.3355, 0.2083333, 0.2295]],
+          [[0.3355, 0.191, 0.2295], [0.3355, 0.1996667, 0.2295], [0.3355, 0.191, 0.2295]]
+        ],
+        "resolution": 12
+      },
+      "at": ["=XE-0.325", "=YN-2.768", 0],
+      "x": [0, -1, 0],
+      "y": [1, 0, 0],
+      "part": "Computer cable",
+      "settings": {"End": "Monitor", "Route": "Curve", "Thickness": 0.0065},
+      "materials": {"Cover": "Black soft plastic", "Metal": "Zinc-plated steel", "Insert": "Blue plastic"},
+      "show": "=N-1"
+    },
+    {
+      "name": "right keyboard cable",
+      "path": {
+        "points": [
+          [[0.15, -0.14, 0.785], [0.15, -0.14, 0.785], [0.15, -0.1333333, 0.784]],
+          [[0.15, -0.12, 0.782], [0.15, -0.1262349, 0.7845632], [0.15, -0.1046927, 0.775707]],
+          [[0.19, -0.095, 0.7665], [0.1753075, -0.1023462, 0.7685202], [0.2158412, -0.08207941, 0.7629468]],
+          [[0.27, -0.06, 0.7655], [0.2526555, -0.08337738, 0.7655], [0.294827, -0.02653758, 0.7655]],
+          [[0.305, 0.06, 0.7655], [0.2956308, 0.01940037, 0.7655], [0.3156594, 0.1061909, 0.7655]],
+          [[0.33, 0.2, 0.7655], [0.33, 0.1525951, 0.7655], [0.33, 0.2323335, 0.7655]],
+          [[0.33, 0.297, 0.7658], [0.33, 0.2646665, 0.7658], [0.33, 0.3006763, 0.7658]],
+          [[0.33, 0.308, 0.765], [0.33, 0.3047035, 0.7666274], [0.33, 0.3105369, 0.7637476]],
+          [[0.33, 0.3128, 0.758], [0.33, 0.312199, 0.7607647], [0.33, 0.313933, 0.752788]],
+          [[0.33, 0.313, 0.742], [0.33, 0.313, 0.7473338], [0.33, 0.313, 0.6779991]],
+          [[0.33, 0.312, 0.55], [0.33, 0.31334, 0.6139868], [0.33, 0.310673, 0.4866376]],
+          [[0.33, 0.305, 0.36], [0.33, 0.3155824, 0.4224865], [0.33, 0.3012286, 0.3377308]],
+          [[0.3285, 0.27, 0.302], [0.3285, 0.2883453, 0.3151753], [0.3285, 0.2555816, 0.291645]],
+          [[0.3285, 0.217, 0.2968], [0.3285, 0.2347189, 0.2978754], [0.3285, 0.2058538, 0.2961235]],
+          [[0.3285, 0.1835, 0.29675], [0.3285, 0.1946667, 0.2967667], [0.3285, 0.1835, 0.29675]]
+        ],
+        "resolution": 12
+      },
+      "at": ["=XE-0.325", "=YN-2.768", 0],
+      "x": [0, -1, 0],
+      "y": [1, 0, 0],
+      "part": "Computer cable",
+      "settings": {"Route": "Curve"},
+      "materials": {"Cover": "Black soft plastic", "Metal": "Zinc-plated steel", "Insert": "Blue plastic"},
+      "show": "=N-1"
+    },
+    {
+      "name": "right mouse cable",
+      "path": {
+        "points": [
+          [[0.45, -0.137, 0.7679], [0.45, -0.137, 0.7679], [0.45, -0.128, 0.7672667]],
+          [[0.45, -0.11, 0.766], [0.45, -0.1190209, 0.766158], [0.45, -0.07273754, 0.7653472]],
+          [[0.43, 0, 0.7655], [0.4383801, -0.03631378, 0.7655], [0.4183641, 0.05042206, 0.7655]],
+          [[0.39, 0.15, 0.7655], [0.4012256, 0.099485, 0.7655], [0.3812031, 0.1895861, 0.7655]],
+          [[0.37, 0.27, 0.7655], [0.37, 0.2294482, 0.7655], [0.37, 0.2790006, 0.7655]],
+          [[0.37, 0.297, 0.7658], [0.37, 0.2879995, 0.7658], [0.37, 0.3006763, 0.7658]],
+          [[0.37, 0.308, 0.765], [0.37, 0.3047035, 0.7666274], [0.37, 0.3105369, 0.7637476]],
+          [[0.37, 0.3128, 0.758], [0.37, 0.312199, 0.7607647], [0.37, 0.313933, 0.752788]],
+          [[0.37, 0.313, 0.742], [0.37, 0.313, 0.7473338], [0.37, 0.313, 0.6779774]],
+          [[0.365, 0.312, 0.55], [0.3691801, 0.3133376, 0.6138719], [0.3608393, 0.3106686, 0.4864239]],
+          [[0.345, 0.305, 0.36], [0.3535711, 0.3125144, 0.4226983], [0.3412958, 0.3017525, 0.3329038]],
+          [[0.3285, 0.28, 0.283], [0.3285, 0.299585, 0.3023624], [0.3285, 0.2648792, 0.268051]],
+          [[0.3285, 0.217, 0.273], [0.3285, 0.238144, 0.2752459], [0.3285, 0.2058955, 0.2718205]],
+          [[0.3285, 0.1835, 0.27275], [0.3285, 0.1946667, 0.2728333], [0.3285, 0.1835, 0.27275]]
+        ],
+        "resolution": 12
+      },
+      "at": ["=XE-0.325", "=YN-2.768", 0],
+      "x": [0, -1, 0],
+      "y": [1, 0, 0],
+      "part": "Computer cable",
+      "settings": {"Route": "Curve"},
+      "materials": {"Cover": "Black soft plastic", "Metal": "Zinc-plated steel", "Insert": "Blue plastic"},
+      "show": "=N-1"
+    },
+    {
+      "name": "right monitor cord",
+      "path": {
+        "points": [
+          [[0.11, 0.262, 0.905], [0.11, 0.262, 0.905], [0.11, 0.269, 0.9043334]],
+          [[0.11, 0.283, 0.903], [0.11, 0.2772679, 0.9070728], [0.11, 0.291215, 0.897163]],
+          [[0.11, 0.3, 0.878], [0.11, 0.2965613, 0.8874726], [0.11, 0.3055655, 0.8626686]],
+          [[0.11, 0.3095, 0.83], [0.11, 0.3076248, 0.8462022], [0.11, 0.3118023, 0.8101078]],
+          [[0.11, 0.3125, 0.77], [0.11, 0.3125, 0.790025], [0.11, 0.3125, 0.76]],
+          [[0.11, 0.3125, 0.74], [0.11, 0.3125, 0.75], [0.11, 0.3125, 0.6766445]],
+          [[0.115, 0.312, 0.55], [0.1126263, 0.3131869, 0.6132998], [0.1176271, 0.3106864, 0.4799434]],
+          [[0.125, 0.305, 0.34], [0.1206795, 0.3127979, 0.4095491], [0.1275497, 0.3003981, 0.2989565]],
+          [[0.1355, 0.275, 0.22], [0.1355, 0.2877898, 0.2593532], [0.1355, 0.2681563, 0.1989426]],
+          [[0.1355, 0.2465, 0.16], [0.1355, 0.2528623, 0.1812078], [0.1355, 0.242666, 0.14722]],
+          [[0.1355, 0.245, 0.12], [0.1355, 0.245, 0.1333427], [0.1355, 0.245, 0.1065667]],
+          [[0.1355, 0.245, 0.0797], [0.1355, 0.245, 0.09313333], [0.1355, 0.245, 0.0797]]
+        ],
+        "resolution": 12
+      },
+      "at": ["=XE-0.325", "=YN-2.768", 0],
+      "x": [0, -1, 0],
+      "y": [1, 0, 0],
+      "part": "Power cord",
+      "settings": {"Route": "Curve", "Plug": "Straight", "Thickness": 0.0062},
+      "materials": {"Cover": "Black soft plastic", "Metal": "Zinc-plated steel"},
+      "show": "=N-1"
+    },
+    {
+      "name": "right tower cord",
+      "path": {
+        "points": [
+          [[0.348, 0.1896, 0.374], [0.348, 0.1896, 0.374], [0.348, 0.1964, 0.3733333]],
+          [[0.348, 0.21, 0.372], [0.348, 0.2047145, 0.3763299], [0.348, 0.218068, 0.3653906]],
+          [[0.353, 0.225, 0.345], [0.3514536, 0.2232327, 0.3551618], [0.3562435, 0.2287068, 0.3236858]],
+          [[0.362, 0.226, 0.28], [0.362, 0.2250131, 0.3018536], [0.362, 0.2273578, 0.2499345]],
+          [[0.358, 0.232, 0.19], [0.3698985, 0.2287966, 0.217458], [0.3504664, 0.2340283, 0.1726149]],
+          [[0.31, 0.24, 0.16], [0.3289306, 0.2378221, 0.16], [0.2883483, 0.2424909, 0.16]],
+          [[0.245, 0.245, 0.165], [0.2667945, 0.245, 0.165], [0.2291877, 0.245, 0.165]],
+          [[0.2195, 0.245, 0.125], [0.2195, 0.245, 0.1408123], [0.2195, 0.245, 0.1099]],
+          [[0.2195, 0.245, 0.0797], [0.2195, 0.245, 0.0948], [0.2195, 0.245, 0.0797]]
+        ],
+        "resolution": 12
+      },
+      "at": ["=XE-0.325", "=YN-2.768", 0],
+      "x": [0, -1, 0],
+      "y": [1, 0, 0],
+      "part": "Power cord",
+      "settings": {"Route": "Curve", "Plug": "Straight", "Start": "Appliance"},
+      "materials": {"Cover": "Black soft plastic", "Metal": "Zinc-plated steel"},
+      "show": "=N-1"
+    },
+    {
+      "name": "right strip cord",
+      "path": {
+        "points": [
+          [[0.3, 0.245, 0.0153], [0.3, 0.245, 0.0153], [0.3083333, 0.2453333, 0.0142]],
+          [[0.325, 0.246, 0.012], [0.3170862, 0.2437138, 0.01370587], [0.3325844, 0.248191, 0.01036515]],
+          [[0.345, 0.258, 0.0056], [0.345, 0.249938, 0.0056], [0.345, 0.2656373, 0.0056]],
+          [[0.345, 0.28, 0.012], [0.345, 0.2749278, 0.006290186], [0.345, 0.2890141, 0.02214731]],
+          [[0.325, 0.293, 0.045], [0.3316707, 0.2896647, 0.03365982], [0.3182972, 0.2963514, 0.05639476]],
+          [[0.305, 0.3, 0.08], [0.3088285, 0.2986217, 0.06698298], [0.3002943, 0.3016941, 0.09599956]],
+          [[0.3, 0.302, 0.13], [0.3, 0.302, 0.1132369], [0.3, 0.302, 0.17]],
+          [[0.3, 0.302, 0.25], [0.3, 0.302, 0.21], [0.3, 0.302, 0.2733333]],
+          [[0.3, 0.302, 0.32], [0.3, 0.302, 0.2966667], [0.3, 0.302, 0.3315]],
+          [[0.3, 0.302, 0.3545], [0.3, 0.302, 0.343], [0.3, 0.302, 0.3545]]
+        ],
+        "resolution": 12
+      },
+      "at": ["=XE-0.325", "=YN-2.768", 0],
+      "x": [0, -1, 0],
+      "y": [1, 0, 0],
+      "part": "Power cord",
+      "settings": {"Route": "Curve"},
+      "materials": {"Cover": "Black soft plastic", "Metal": "Zinc-plated steel"},
+      "show": "=N-1"
+    },
+    {
+      "name": "right notebook",
+      "at": ["=XE-0.325+-0.15", "=YN-2.768+0.375", 0.7622],
+      "turn": [0, 0, -1.770796],
+      "part": "Spiral notebook",
+      "settings": {"Thickness": 0.012},
+      "materials": {"Cover": "Green card", "Pages": "White paper", "Wire": "Zinc-plated steel"},
+      "show": "=N-1"
+    },
+    {
+      "name": "right pencil",
+      "at": ["=XE-0.325+-0.15", "=YN-2.768+0.36", 0.7775],
+      "turn": [0, 0, -0.8707963],
+      "part": "Pencil",
+      "settings": {"Length": 0.155, "Sharp": 0.6, "Rubber left": 0.5},
+      "materials": {"Paint": "Yellow plastic", "Wood": "Pine", "Lead": "Black plastic", "Metal": "Zinc-plated steel", "Rubber": "Pink rubber"},
+      "show": "=N-1"
+    },
+    {
+      "name": "right mug",
+      "at": ["=XE-0.274+0.04", "=YN-3.713+-0.22", 0.7622],
+      "turn": [0, 0, 0.6292037],
+      "part": "Mug",
+      "materials": {"Glaze": "Red glazed ceramic", "Foot": "Unglazed ceramic", "Drink": "Black plastic"},
+      "show": "=N-1"
+    },
+    {
+      "name": "right highlighter",
+      "at": ["=XE-0.325+0.1", "=YN-2.768+0.155", 0.7622],
+      "turn": [0, 0, -1.370796],
+      "part": "Highlighter",
+      "materials": {"Body": "Bright pink plastic", "Cap colour": "Bright pink plastic", "Tip": "Bright pink plastic"},
+      "show": "=N-1"
+    },
+    {
+      "name": "right book 1",
+      "at": ["=XE-0.274+0.02", "=YN-3.713+0.2", 0.7622],
+      "turn": [0, 0, -0.09999999],
+      "part": "Hardback book",
+      "settings": {"Thickness": 0.045},
+      "materials": {"Cover": "Green book cover", "Pages": "Page edges", "Spine label": "White card"},
+      "show": "=N-1"
+    },
+    {
+      "name": "right book 2",
+      "at": ["=XE-0.274+0.02", "=YN-3.713+0.19", 0.8076],
+      "turn": [0, 0, 0.09999999],
+      "part": "Hardback book",
+      "settings": {"Height": 0.24, "Width": 0.19, "Thickness": 0.032, "Seed": 2},
+      "materials": {"Cover": "Red book cover", "Pages": "Page edges", "Spine label": "White card"},
+      "show": "=N-1"
+    },
+    {
+      "name": "right book 3",
+      "at": ["=XE-0.274+0.03", "=YN-3.713+0.2", 0.84],
+      "turn": [0, 0, -0.3],
+      "scale": [1, 1, 1],
+      "part": "Hardback book",
+      "settings": {"Height": 0.28, "Width": 0.216, "Thickness": 0.014, "Round back": 0, "Seed": 3},
+      "materials": {"Cover": "Plain black book cover", "Pages": "Page edges", "Spine label": "White card"},
+      "show": "=N-1"
+    },
+    {
+      "name": "right pen pot",
+      "at": ["=XE-0.325+0.2", "=YN-2.768+0.17", 0.7622],
+      "x": [0, -1, 0],
+      "y": [1, 0, 0],
+      "part": "Mug",
+      "settings": {"Height": 0.1, "Width": 0.078, "Wall": 0.0025, "Handle size": 0},
+      "materials": {"Glaze": "White glazed ceramic", "Foot": "Unglazed ceramic", "Drink": "Black plastic"},
+      "show": "=N-1"
+    },
+    {
+      "name": "right pot pencil 1",
+      "at": ["=XE-0.325+0.2+0.014276+0.010448", "=YN-2.768+0.17+0.006036+0.004417", 0.8624364],
+      "turn": [3.209819e-07, -1.440796, 0.3999998],
+      "part": "Pencil",
+      "settings": {"Length": 0.175},
+      "materials": {"Paint": "Yellow plastic", "Wood": "Pine", "Lead": "Black plastic", "Metal": "Zinc-plated steel", "Rubber": "Pink rubber"},
+      "show": "=N-1"
+    },
+    {
+      "name": "right pot ballpoint pen 2",
+      "at": ["=XE-0.325+0.2+-0.01143+-0.007122", "=YN-2.768+0.17+0.01047+0.006523", 0.855046],
+      "turn": [0, -1.440796, 2.4],
+      "part": "Ballpoint pen",
+      "materials": {"Barrel": "White plastic", "Colour": "Blue plastic", "Metal": "Zinc-plated steel"},
+      "show": "=N-1"
+    },
+    {
+      "name": "right pot pencil 3",
+      "at": ["=XE-0.325+0.2+-0.006212+-0.003897", "=YN-2.768+0.17+-0.014201+-0.008907", 0.8500418],
+      "turn": [1.583333e-07, -1.440796, -1.983186],
+      "part": "Pencil",
+      "settings": {"Length": 0.15},
+      "materials": {"Paint": "Yellow plastic", "Wood": "Pine", "Lead": "Black plastic", "Metal": "Zinc-plated steel", "Rubber": "Pink rubber"},
+      "show": "=N-1"
+    },
+    {
+      "name": "right bin",
+      "at": ["=XE-0.325+0.045", "=YN-2.768+-0.13", 0],
+      "x": [0, -1, 0],
+      "y": [1, 0, 0],
+      "part": "Wastebasket",
+      "settings": {"Squareness": 0, "Depth": 0.27},
+      "materials": {"Plastic": "Grey plastic"},
+      "show": "=N-1"
+    },
+    {
+      "name": "right poster 1",
+      "at": ["=XE-0.0012", "=YN-1.115+0.05", 1.6],
+      "turn": [0, 0.008, -1.570796],
+      "part": "Poster",
+      "settings": {"Seed": 0},
+      "materials": {"Picture": "Hills poster", "Back": "White paper", "Tape strip": "Masking tape"},
+      "show": "=N-1"
+    },
+    {
+      "name": "right poster 2",
+      "at": ["=XE-0.0012", "=YN-3.713+-0.02", 1.5],
+      "turn": [0, -0.012, -1.570796],
+      "part": "Poster",
+      "settings": {"Width": 0.55, "Height": 0.55},
+      "materials": {"Picture": "Blocks poster", "Back": "White paper", "Tape strip": "Clear tape"},
+      "show": "=N-1"
+    },
+    {
+      "name": "fridge mug",
+      "at": [-0.1, "=YN-0.33", 0.6462],
+      "part": "Mug",
+      "materials": {"Glaze": "White glazed ceramic", "Foot": "Unglazed ceramic", "Drink": "Black plastic"}
+    }
+  ],
+  "assemblies": [
+    {"name": "left bed", "from": "dorm-bed/Dorm bed", "at": ["=-(XE-0.665)", "=YN-1.115", 0], "x": [0, 1, 0], "y": [-1, 0, 0]},
+    {"name": "left bedding", "from": "bedding/Bedding", "at": ["=-(XE-0.665)", "=YN-1.115", 0.4215], "x": [0, 1, 0], "y": [-1, 0, 0]},
+    {"name": "left desk", "from": "dorm-desk/Dorm desk", "at": ["=-(XE-0.325)", "=YN-2.768", 0], "x": [0, 1, 0], "y": [-1, 0, 0]},
+    {"name": "left chair", "from": "dorm-chair/Dorm chair", "at": ["=-(XE-0.8)", "=YN-2.768+0.15", 0], "turn": [0, 0, -1.350796]},
+    {"name": "left dresser", "from": "dorm-dresser/Dorm dresser", "at": ["=-(XE-0.274)", "=YN-3.713", 0], "x": [0, 1, 0], "y": [-1, 0, 0]},
+    {"name": "left wardrobe", "from": "dorm-wardrobe/Dorm wardrobe", "at": ["=-(XE-0.325)", "=YN-4.582", 0], "x": [0, 1, 0], "y": [-1, 0, 0]},
+    {"name": "right bed", "from": "dorm-bed/Dorm bed", "at": ["=XE-0.665", "=YN-1.115", 0], "x": [0, -1, 0], "y": [1, 0, 0], "show": "=N-1"},
+    {
+      "name": "right bedding",
+      "from": "bedding/Bedding",
+      "at": ["=XE-0.665", "=YN-1.115", 0.4215],
+      "x": [0, 1, 0],
+      "y": [-1, 0, 0],
+      "settings": {"Turned back": 1.05, "Rumpled": 1.1, "Crooked": 0.8, "Pillows": 2, "Comforter colour": 2, "Sheet colour": 1},
+      "show": "=N-1"
+    },
+    {"name": "right desk", "from": "dorm-desk/Dorm desk", "at": ["=XE-0.325", "=YN-2.768", 0], "x": [0, -1, 0], "y": [1, 0, 0], "show": "=N-1"},
+    {"name": "right chair", "from": "dorm-chair/Dorm chair", "at": ["=XE-0.95", "=YN-2.768+-0.15", 0], "turn": [0, 0, 1.020796], "show": "=N-1"},
+    {"name": "right dresser", "from": "dorm-dresser/Dorm dresser", "at": ["=XE-0.274", "=YN-3.713", 0], "x": [0, -1, 0], "y": [1, 0, 0], "show": "=N-1"},
+    {"name": "right wardrobe", "from": "dorm-wardrobe/Dorm wardrobe", "at": ["=XE-0.325", "=YN-4.582", 0], "x": [0, -1, 0], "y": [1, 0, 0], "show": "=N-1"},
+    {"name": "mini fridge", "from": "mini-fridge/Mini fridge", "at": [-0.18, "=YN-0.335", 0]}
+  ],
+  "ready_made": [{"name": "Dorm room"}, {"name": "Dorm room half furnished", "settings": {"People": 1, "Wall colour": 1, "Floor colour": 1, "Blind tilt": 0.0}}]
+}

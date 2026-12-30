@@ -10,7 +10,7 @@ An adjustable, fully furnished college dorm room for Blender, as it might have l
 - **Things move:** the door on its hinges, the window and the blind
 - **Plugged in:** the lamps, the computers and the webcam have cords and cables that really connect
 - **Every piece is separate,** so you can move, change or delete any of them
-- **Three detail levels:** for 4K close-ups, normal shots and backgrounds
+- **Three detail levels:** for 4K close-ups, normal shots and backgrounds, built when you need them
 - **CC0:** free for anything, with no credit needed
 
 ## Quick start
@@ -23,14 +23,7 @@ git clone https://github.com/StoryUniverseStudio/dorm-room
 python3 asset-format/asset_tool.py fetch dorm-room
 ```
 
-Then append the collection with the room's name from the file you need.
-
-| Room | What's different | Faces: Hero, Standard, Background |
-|---|---|---|
-| Dorm room | For two, with cream walls | 6.8 million, 1.1 million, 100,000 |
-| Dorm room half furnished | For one, with white walls and a grey floor | 5.6 million, 930,000, 70,000 |
-
-Each has Hero, Standard and Background files, such as `Dorm room - Standard.blend`.
+Then link or append the **Dorm room** collection from `Dorm room.blend`. It has no scripts inside.
 
 It's 3.66 × 5.18 m (12 × 17 ft) and 2.44 m (8 ft) high. Move or turn it with its **Dorm room** empty, in the middle of the floor. **The ceiling lights really shine,** but for daylight, add a sun and a sky outside the window. Made and tested in Blender 5.3. Older versions haven't been tested.
 
@@ -92,11 +85,23 @@ It isn't a copy of a real room. The vinyl tile floor and painted block walls are
 
 ## Rebuilding it
 
-`python3 asset-format/asset_tool.py fetch dorm-room --build` gets everything needed. Then, from this folder, run:
+You only need this if you change the design. The room is described in one file, `Dorm room.json`, which lists its settings, its parts and where each piece goes. There are no scripts here. The shared compiler in [asset-format](https://github.com/StoryUniverseStudio/asset-format) builds the Blender files from it:
 
 ```
-blender -b --factory-startup --python-exit-code 1 -P source/build.py
+python3 asset-format/asset_tool.py fetch dorm-room --build
+blender -b --factory-startup --python-exit-code 1 -P asset-format/compile.py -- "dorm-room/Dorm room.json" --make adjustable
 ```
+
+## Ready-made versions
+
+These are plain meshes that can't be adjusted, for finished scenes. They aren't stored here. Build one with `--make`, such as `--make "Dorm room half furnished:Standard"`, or leave out `--make` to build everything.
+
+| Room | What's different | Faces: Hero, Standard, Background |
+|---|---|---|
+| Dorm room | For two, with cream walls | 6.8 million, 1.1 million, 100,000 |
+| Dorm room half furnished | For one, with white walls and a grey floor | 5.6 million, 930,000, 70,000 |
+
+How recipes work is explained in [RECIPES.md](https://github.com/StoryUniverseStudio/asset-format/blob/v1.4.0/RECIPES.md).
 
 Notes for AI agents are in [AGENTS.md](AGENTS.md). The version and other details are in [asset.json](asset.json), in a [format](https://github.com/StoryUniverseStudio/asset-format) that programs can read.
 
@@ -108,7 +113,7 @@ None. Nothing here uses any image files.
 
 This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https://www.anthropic.com/) (model ID `claude-opus-5-6`) in [Claude Code](https://claude.com/claude-code).
 
-- **What the AI did:** wrote the Blender Python scripts that generate the models and materials, rendered the previews and wrote this readme.
+- **What the AI did:** wrote the recipe, the parts and the program that builds it, rendered the previews and wrote this readme.
 - **What a person did:** directed the work, set the quality target and reviewed the results.
 
 ## Licence
@@ -117,6 +122,7 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 
 ## Versions
 
+- **2.0.0:** now built from a recipe, `Dorm room.json`, instead of its own scripts. The ready-made files are no longer stored here, because the recipe can build them. The adjustable room looks and works the same. The old files and scripts are in version 1.3.0
 - **1.3.0:** links to its parts instead of holding copies, so it needs their folders beside it too. Every piece of furniture keeps its own settings, which you can change from inside the room. New **Shown** setting, which hides everything. It looks the same as before
 - **1.2.0:** added a desktop computer with a CRT monitor, in place of the second laptop, and a power strip. The webcam is plugged in
 - **1.1.0:** added door hinges, lamp cords, a laptop charger, two phones, a music player and earphones. The sockets moved into the space under each desk, and there are two of them
