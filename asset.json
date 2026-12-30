@@ -4,7 +4,7 @@
   "name": "dorm-room",
   "title": "Dorm room",
   "description": "An adjustable, fully furnished college dorm room for Blender, as it might have looked in about 2005.",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "type": "assembly",
   "license": "CC0-1.0",
   "repository": "https://github.com/StoryUniverseStudio/dorm-room",
@@ -54,7 +54,12 @@
       "StoryUniverseStudio/ceiling-light": "1.0.0",
       "StoryUniverseStudio/ceiling-tile": "1.0.0",
       "StoryUniverseStudio/coated-fabric": "1.0.0",
+      "StoryUniverseStudio/computer-cable": "1.0.0",
+      "StoryUniverseStudio/computer-keyboard": "1.0.0",
+      "StoryUniverseStudio/computer-mouse": "1.0.0",
+      "StoryUniverseStudio/computer-tower": "1.0.0",
       "StoryUniverseStudio/cove-base": "1.0.0",
+      "StoryUniverseStudio/crt-monitor": "1.0.0",
       "StoryUniverseStudio/desk-lamp": "1.0.0",
       "StoryUniverseStudio/door-frame": "1.0.0",
       "StoryUniverseStudio/door-hinge": "1.0.0",
@@ -86,6 +91,7 @@
       "StoryUniverseStudio/powder-coat": "1.1.0",
       "StoryUniverseStudio/power-adapter": "1.0.0",
       "StoryUniverseStudio/power-cord": "1.1.0",
+      "StoryUniverseStudio/power-strip": "1.0.0",
       "StoryUniverseStudio/screen": "1.0.0",
       "StoryUniverseStudio/sliding-window": "1.0.0",
       "StoryUniverseStudio/spiral-notebook": "1.0.0",
@@ -104,12 +110,12 @@
   },
   "release_files": {
     "Dorm room - Hero.blend": {
-      "size": 197406205,
-      "sha256": "e3507565a4300228ccc2fa7fbfe6953e8169893f208fd7904d423db49a0b165b"
+      "size": 202390617,
+      "sha256": "b09c3b7bf272f280d7c513bde0bea6d413f6e8abb5eb47c88a9e21c9a8d9959c"
     },
     "Dorm room half furnished - Hero.blend": {
-      "size": 160431899,
-      "sha256": "dbc17852ccb07e6f726a635cf646a663c83c72696cd617c8d26017ed0fee4f24"
+      "size": 160920193,
+      "sha256": "b0a89d72afed6927570371b3208c304c81cbf1fb84ac14c287cc7a3e94b0511c"
     }
   }
 }
