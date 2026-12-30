@@ -1,0 +1,112 @@
+# Dorm room
+
+An adjustable, fully furnished college dorm room for Blender, as it might have looked in about 2005.
+
+![A dorm room with two beds, desks, laptops, lamps and posters, with light coming through the blinds](images/preview.jpg)
+
+- **For one person or two:** beds, bedding, desks, chairs, dressers, wardrobes and a shared fridge
+- **Lived in:** laptops, a webcam, books, notebooks, pens, highlighters, mugs, lamps, bins and posters
+- **The room is adjustable:** width, length, height and colours, and the furniture stays against the walls
+- **Things move:** the door, the window and the blind
+- **Every piece is separate,** so you can move, change or delete any of them
+- **Three detail levels:** for 4K close-ups, normal shots and backgrounds
+- **CC0:** free for anything, with no credit needed
+
+## Quick start
+
+The materials come from other repositories, so those folders have to sit beside this one. This gets everything, at the right versions:
+
+```
+git clone https://github.com/StoryUniverseStudio/asset-format
+git clone https://github.com/StoryUniverseStudio/dorm-room
+python3 asset-format/asset_tool.py fetch dorm-room
+```
+
+Then append the collection with the room's name from the file you need.
+
+| Room | What's different | Faces: Hero, Standard, Background |
+|---|---|---|
+| Dorm room | For two, with cream walls | 6.5 million, 1 million, 70,000 |
+| Dorm room half furnished | For one, with white walls and a grey floor | 5.5 million, 900,000, 60,000 |
+
+Each has Hero, Standard and Background files, such as `Dorm room - Standard.blend`. The Hero files are too big for git, so they're attached to the [release](https://github.com/StoryUniverseStudio/dorm-room/releases). `fetch` puts them in place.
+
+It's 3.66 × 5.18 m (12 × 17 ft) and 2.44 m (8 ft) high. Move or turn it with its **Dorm room** empty, in the middle of the floor. **The ceiling lights really shine,** but for daylight, add a sun and a sky outside the window. Made and tested in Blender 5.3. Older versions haven't been tested.
+
+![Looking back towards the door](images/door.jpg)
+
+![The left side, with a laptop on the desk](images/left.jpg)
+
+## Changing it
+
+Open `Dorm room.blend`, select the **Dorm room** empty and change its custom properties:
+
+| Setting | What it does | Range |
+|---|---|---|
+| Width, Length, Height | The size of the room | 3.5 to 8 m, 5.1 to 12 m, 2.3 to 4 m |
+| People | 1 furnishes the left side, 2 both | 1 or 2 |
+| Door open | Into the room | 0 to 100° |
+| Window open | How far it has slid | 0 to 1 |
+| Blind lowered | 0 is fully raised | 0 to 1 |
+| Blind tilt | 0 lets in the most light | -77 to 77° |
+| Wall colour | 0 cream, 1 white, 2 pale blue, 3 pale yellow | 0 to 3 |
+| Floor colour | 0 beige, 1 grey, 2 white | 0 to 2 |
+
+- **The furniture has fixed shapes here.** To open a drawer or change a colour, use the adjustable file from that furniture's own repository.
+- **The door has no hinges yet,** and there's nothing outside the window.
+- **The ready-made rooms can't be resized.** Use `Dorm room.blend` for that.
+
+![The right side, with a striped comforter](images/right.jpg)
+
+![Close-up of the desk](images/desk.jpg)
+
+![Close-up of the bed](images/bed.jpg)
+
+## Where the design comes from
+
+It isn't a copy of a real room. The finishes are ones that American colleges really use: [vinyl tile floors](https://www.dasny.org/sites/default/files/inline-files/DASNY_College_and_University_Residence_Hall_Design_Guidelines.pdf) and [painted block walls](https://www.shsu.edu/dept/facilities-management/ae-guidelines/ae-guidelines-2017/Division%209%20Finishes%202-17-17.pdf). The size and layout of the room are estimates. The sources for each item are in its own repository.
+
+## What it's made from
+
+| Part | Repository |
+|---|---|
+| Beds and bedding | [Dorm bed](https://github.com/StoryUniverseStudio/dorm-bed), [Mattress](https://github.com/StoryUniverseStudio/mattress) and [Bedding](https://github.com/StoryUniverseStudio/bedding) |
+| Furniture | [Dorm desk](https://github.com/StoryUniverseStudio/dorm-desk), [Dorm chair](https://github.com/StoryUniverseStudio/dorm-chair), [Dorm dresser](https://github.com/StoryUniverseStudio/dorm-dresser) and [Dorm wardrobe](https://github.com/StoryUniverseStudio/dorm-wardrobe) |
+| Fridge | [Mini fridge](https://github.com/StoryUniverseStudio/mini-fridge) |
+| Walls, floor and ceiling | [Block wall](https://github.com/StoryUniverseStudio/block-wall), [Tile floor](https://github.com/StoryUniverseStudio/tile-floor), [Suspended ceiling](https://github.com/StoryUniverseStudio/suspended-ceiling) and [Cove base](https://github.com/StoryUniverseStudio/cove-base) |
+| Door | [Door frame](https://github.com/StoryUniverseStudio/door-frame), [Flush door](https://github.com/StoryUniverseStudio/flush-door) and [Lever handle](https://github.com/StoryUniverseStudio/lever-handle) |
+| Window | [Sliding window](https://github.com/StoryUniverseStudio/sliding-window) and [Mini blind](https://github.com/StoryUniverseStudio/mini-blind) |
+| Lights and sockets | [Ceiling light](https://github.com/StoryUniverseStudio/ceiling-light), [Desk lamp](https://github.com/StoryUniverseStudio/desk-lamp) and [Wall plate](https://github.com/StoryUniverseStudio/wall-plate) |
+| Computers | [Laptop](https://github.com/StoryUniverseStudio/laptop) and [Webcam](https://github.com/StoryUniverseStudio/webcam) |
+| Books and stationery | [Hardback book](https://github.com/StoryUniverseStudio/hardback-book), [Spiral notebook](https://github.com/StoryUniverseStudio/spiral-notebook), [Pencil](https://github.com/StoryUniverseStudio/pencil), [Ballpoint pen](https://github.com/StoryUniverseStudio/ballpoint-pen) and [Highlighter](https://github.com/StoryUniverseStudio/highlighter) |
+| Other things | [Mug](https://github.com/StoryUniverseStudio/mug), [Wastebasket](https://github.com/StoryUniverseStudio/wastebasket) and [Poster](https://github.com/StoryUniverseStudio/poster) |
+| Materials | [Book cover](https://github.com/StoryUniverseStudio/book-cover), [Ceiling tile](https://github.com/StoryUniverseStudio/ceiling-tile), [Coated fabric](https://github.com/StoryUniverseStudio/coated-fabric), [Cotton fabric](https://github.com/StoryUniverseStudio/cotton-fabric), [Frost](https://github.com/StoryUniverseStudio/frost), [Glazed ceramic](https://github.com/StoryUniverseStudio/glazed-ceramic), [Laminate](https://github.com/StoryUniverseStudio/laminate), [Light cover](https://github.com/StoryUniverseStudio/light-cover), [Modern paper](https://github.com/StoryUniverseStudio/modern-paper), [Plastic](https://github.com/StoryUniverseStudio/plastic), [Poster art](https://github.com/StoryUniverseStudio/poster-art), [Powder coat](https://github.com/StoryUniverseStudio/powder-coat), [Screen](https://github.com/StoryUniverseStudio/screen), [Sticky tape](https://github.com/StoryUniverseStudio/sticky-tape), [Upholstery fabric](https://github.com/StoryUniverseStudio/upholstery-fabric), [Vinyl tile](https://github.com/StoryUniverseStudio/vinyl-tile), [Wall paint](https://github.com/StoryUniverseStudio/wall-paint), [Window glass](https://github.com/StoryUniverseStudio/window-glass), [Varnished oak](https://github.com/StoryUniverseStudio/wood-oak-varnished), [Pine wood](https://github.com/StoryUniverseStudio/wood-pine) and [Zinc-plated steel](https://github.com/StoryUniverseStudio/zinc-plated-steel) |
+
+## Rebuilding it
+
+`python3 asset-format/asset_tool.py fetch dorm-room --build` gets everything needed. Then, from this folder, run:
+
+```
+blender -b --factory-startup --python-exit-code 1 -P source/build.py
+```
+
+Notes for AI agents are in [AGENTS.md](AGENTS.md). The version and other details are in [asset.json](asset.json), in a [format](https://github.com/StoryUniverseStudio/asset-format) that programs can read.
+
+## Textures
+
+None. Nothing here uses any image files.
+
+## Made with AI assistance
+
+This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https://www.anthropic.com/) (model ID `claude-opus-5-6`) in [Claude Code](https://claude.com/claude-code).
+
+- **What the AI did:** wrote the Blender Python scripts that generate the models and materials, rendered the previews and wrote this readme.
+- **What a person did:** directed the work, set the quality target and reviewed the results.
+
+## Licence
+
+[CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/). You can copy, change and use this for anything, including commercial work, without asking or giving credit. The full text is in [LICENSE](LICENSE).
+
+## Versions
+
+- **1.0.0:** first version
