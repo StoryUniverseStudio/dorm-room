@@ -1,10 +1,10 @@
 {
-  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.4.0/asset.schema.json",
+  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.6.0/asset.schema.json",
   "schema": 1,
   "name": "dorm-room",
   "title": "Dorm room",
   "description": "An adjustable, fully furnished college dorm room for Blender, as it might have looked in about 2005.",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "type": "assembly",
   "license": "CC0-1.0",
   "repository": "https://github.com/StoryUniverseStudio/dorm-room",
@@ -14,7 +14,7 @@
   "dependencies": {
     "open": {
       "StoryUniverseStudio/ballpoint-pen": "1.0.0",
-      "StoryUniverseStudio/bedding": "2.0.0",
+      "StoryUniverseStudio/bedding": "2.1.0",
       "StoryUniverseStudio/block-wall": "1.0.0",
       "StoryUniverseStudio/book-cover": "1.0.0",
       "StoryUniverseStudio/ceiling-light": "1.0.0",
@@ -29,11 +29,11 @@
       "StoryUniverseStudio/desk-lamp": "1.0.0",
       "StoryUniverseStudio/door-frame": "1.0.0",
       "StoryUniverseStudio/door-hinge": "1.0.0",
-      "StoryUniverseStudio/dorm-bed": "2.0.0",
-      "StoryUniverseStudio/dorm-chair": "2.0.0",
-      "StoryUniverseStudio/dorm-desk": "2.0.0",
-      "StoryUniverseStudio/dorm-dresser": "2.0.0",
-      "StoryUniverseStudio/dorm-wardrobe": "2.0.0",
+      "StoryUniverseStudio/dorm-bed": "2.1.0",
+      "StoryUniverseStudio/dorm-chair": "2.1.0",
+      "StoryUniverseStudio/dorm-desk": "2.1.1",
+      "StoryUniverseStudio/dorm-dresser": "2.1.0",
+      "StoryUniverseStudio/dorm-wardrobe": "2.1.0",
       "StoryUniverseStudio/earphones": "1.0.0",
       "StoryUniverseStudio/flip-phone": "1.0.0",
       "StoryUniverseStudio/flush-door": "1.0.0",
@@ -46,7 +46,7 @@
       "StoryUniverseStudio/light-cover": "1.0.0",
       "StoryUniverseStudio/mattress": "1.0.0",
       "StoryUniverseStudio/mini-blind": "1.0.0",
-      "StoryUniverseStudio/mini-fridge": "2.0.0",
+      "StoryUniverseStudio/mini-fridge": "2.1.0",
       "StoryUniverseStudio/modern-paper": "1.0.0",
       "StoryUniverseStudio/mug": "1.0.0",
       "StoryUniverseStudio/music-player": "1.0.0",
@@ -74,9 +74,9 @@
       "StoryUniverseStudio/zinc-plated-steel": "1.0.0"
     },
     "build": {
-      "StoryUniverseStudio/asset-format": "1.4.0",
+      "StoryUniverseStudio/asset-format": "1.6.1",
       "StoryUniverseStudio/ballpoint-pen": "1.0.0",
-      "StoryUniverseStudio/bedding": "2.0.0",
+      "StoryUniverseStudio/bedding": "2.1.0",
       "StoryUniverseStudio/block-wall": "1.0.0",
       "StoryUniverseStudio/book-cover": "1.0.0",
       "StoryUniverseStudio/ceiling-light": "1.0.0",
@@ -91,11 +91,11 @@
       "StoryUniverseStudio/desk-lamp": "1.0.0",
       "StoryUniverseStudio/door-frame": "1.0.0",
       "StoryUniverseStudio/door-hinge": "1.0.0",
-      "StoryUniverseStudio/dorm-bed": "2.0.0",
-      "StoryUniverseStudio/dorm-chair": "2.0.0",
-      "StoryUniverseStudio/dorm-desk": "2.0.0",
-      "StoryUniverseStudio/dorm-dresser": "2.0.0",
-      "StoryUniverseStudio/dorm-wardrobe": "2.0.0",
+      "StoryUniverseStudio/dorm-bed": "2.1.0",
+      "StoryUniverseStudio/dorm-chair": "2.1.0",
+      "StoryUniverseStudio/dorm-desk": "2.1.1",
+      "StoryUniverseStudio/dorm-dresser": "2.1.0",
+      "StoryUniverseStudio/dorm-wardrobe": "2.1.0",
       "StoryUniverseStudio/earphones": "1.0.0",
       "StoryUniverseStudio/flip-phone": "1.0.0",
       "StoryUniverseStudio/flush-door": "1.0.0",
@@ -108,7 +108,7 @@
       "StoryUniverseStudio/light-cover": "1.0.0",
       "StoryUniverseStudio/mattress": "1.0.0",
       "StoryUniverseStudio/mini-blind": "1.0.0",
-      "StoryUniverseStudio/mini-fridge": "2.0.0",
+      "StoryUniverseStudio/mini-fridge": "2.1.0",
       "StoryUniverseStudio/modern-paper": "1.0.0",
       "StoryUniverseStudio/mug": "1.0.0",
       "StoryUniverseStudio/music-player": "1.0.0",
@@ -173,7 +173,8 @@
             "default": 2,
             "min": 1,
             "max": 2,
-            "description": "Furniture on one side of the room, or both"
+            "choices": ["Left side", "Both sides"],
+            "description": "Where the furniture is. 1 Left side, 2 Both sides"
           },
           {
             "name": "Wall colour",
@@ -181,9 +182,18 @@
             "default": 0,
             "min": 0,
             "max": 3,
-            "description": "0 cream, 1 white, 2 pale blue, 3 pale yellow"
+            "choices": ["Cream", "White", "Pale blue", "Pale yellow"],
+            "description": "0 Cream, 1 White, 2 Pale blue, 3 Pale yellow"
           },
-          {"name": "Floor colour", "type": "integer", "default": 0, "min": 0, "max": 2, "description": "0 beige, 1 grey, 2 white"},
+          {
+            "name": "Floor colour",
+            "type": "integer",
+            "default": 0,
+            "min": 0,
+            "max": 2,
+            "choices": ["Beige", "Grey", "White"],
+            "description": "0 Beige, 1 Grey, 2 White"
+          },
           {"name": "Shown", "type": "integer", "default": 1, "min": 0, "max": 1, "description": "0 hides all of it"}
         ]
       }

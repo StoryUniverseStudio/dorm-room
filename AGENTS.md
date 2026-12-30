@@ -16,7 +16,7 @@ An assembly of separate objects that follow one control object. The pieces come 
 
 - **Origin:** the **Dorm room** empty is in the middle of the floor. The window is towards +Y and the door towards -Y.
 - **Collections:** `Dorm room`. Ready-made versions are named after themselves, such as `Dorm room half furnished`. Each piece of furniture has its own collection inside, such as `Dorm room, left bed`.
-- **The door turns** with the empty `Dorm room, door`, also in ready-made versions. The empty is on the hinge pins, and carries the door side of each hinge.
+- **The door turns** with the empty `Dorm room, door`, also in ready-made versions. The empty is on the hinge pins, and carries the door side of each hinge. In ready-made versions, its `motion` property gives the limits.
 - **Pieces:** `Dorm room, <thing>`, such as `Dorm room, left laptop`. Pieces of furniture are `Dorm room, <furniture>, <part>`.
 - **Move furniture** with the empty in its collection, such as `Dorm room, left desk`.
 

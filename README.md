@@ -38,13 +38,13 @@ Open `Dorm room.blend`, select the **Dorm room** empty and change its custom pro
 | Setting | What it does | Range |
 |---|---|---|
 | Width, Length, Height | The size of the room | 3.5 to 8 m, 5.1 to 12 m, 2.3 to 4 m |
-| People | 1 furnishes the left side, 2 both | 1 or 2 |
+| People | Where the furniture is | 1 left side, 2 both sides |
 | Door open | Into the room | 0 to 100° |
 | Window open | How far it has slid | 0 to 1 |
 | Blind lowered | 0 is fully raised | 0 to 1 |
 | Blind tilt | 0 lets in the most light | -77 to 77° |
-| Wall colour | 0 cream, 1 white, 2 pale blue, 3 pale yellow | 0 to 3 |
-| Floor colour | 0 beige, 1 grey, 2 white | 0 to 2 |
+| Wall colour | The paint on the blocks | 0 cream, 1 white, 2 pale blue, 3 pale yellow |
+| Floor colour | The floor tiles | 0 beige, 1 grey, 2 white |
 
 - **The furniture has fixed shapes here.** To open a drawer or change a colour, use the adjustable file from that furniture's own repository.
 - **To move a cord,** edit the points of its curve in `Dorm room.blend`.
@@ -122,6 +122,7 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 
 ## Versions
 
+- **2.1.0:** the recipe says where each part comes from. The tooltip of a setting with a fixed set of choices now lists them. Ready-made versions built from it record how far each moving part can go. It looks and works the same as before
 - **2.0.0:** now built from a recipe, `Dorm room.json`, instead of its own scripts. The ready-made files are no longer stored here, because the recipe can build them. The adjustable room looks and works the same. The old files and scripts are in version 1.3.0
 - **1.3.0:** links to its parts instead of holding copies, so it needs their folders beside it too. Every piece of furniture keeps its own settings, which you can change from inside the room. New **Shown** setting, which hides everything. It looks the same as before
 - **1.2.0:** added a desktop computer with a CRT monitor, in place of the second laptop, and a power strip. The webcam is plugged in
