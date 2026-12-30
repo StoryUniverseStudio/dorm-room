@@ -6,7 +6,7 @@ Run from the repository folder:
 It needs the repositories listed in asset.json in folders beside this one.
 Change sizes and where things go in dorm_room.py. Don't edit the .blend files by hand.
 """
-import bmesh, bpy, importlib, json, os, sys
+import ast, bmesh, bpy, importlib, json, math, os, sys
 from mathutils import Matrix
 HERE = os.path.dirname(os.path.abspath(__file__)); OUT = os.environ.get('OUT', os.path.dirname(HERE)); sys.path.insert(0, HERE)
 import live
@@ -39,10 +39,10 @@ def materials(level):   # linked, so the pictures are only stored once
 SHAPES = {}   # the curves that turned pieces follow
 def groups(mats):
     got = {}
-    for path, names in model.GROUPS.items(): got |= load(path, 'node_groups', names, False)
-    SHAPES.clear(); [SHAPES.update(load(path, 'objects', names, False)) for path, names in model.OUTLINES.items()]; [o.asset_clear() for o in SHAPES.values() if o.asset_data]
+    for path, names in model.GROUPS.items(): got |= load(path, 'node_groups', names, True)
+    SHAPES.clear(); [SHAPES.update(load(path, 'objects', names, True)) for path, names in model.OUTLINES.items()]
     got |= {o.name: o for o in model.own_groups(got, mats)}
-    [g.asset_clear() for g in got.values() if g.asset_data]; return got
+    return got
 
 
 def modifier(o, group, **k):
@@ -62,15 +62,27 @@ def settle(o, at, up):   # keeps a piece in the right place when the sizes chang
         if ROOT and isinstance(v, live.Live): live.drive(o, 'location', i, v, ROOT)
 
 
-KEPT = {}   # furniture that is already loaded, so a second one shares its meshes
-def whole_item(p, level, col, mid):   # a finished asset from another repository. Every piece of it stays a separate object
-    path = p['file']; end = f' - {level}'; title = os.path.basename(path); part = bpy.data.collections.new(f'{NAME}, {p["name"]}'); col.children.link(part)
-    if path not in KEPT: names = [c for c in inside(path + end)]; KEPT[path] = load(path + end, 'collections', names, False)[names[0]]; KEPT[path].asset_clear()
-    first = KEPT[path]; new = {}
-    for o in first.all_objects: c = o.copy(); part.objects.link(c); c.name = f'{NAME}, {p["name"]}' + (', ' + o.name.split(', ', 1)[1] if ', ' in o.name else ''); new[o] = c
-    for o, c in new.items(): c.parent = new.get(o.parent, mid); c.matrix_parent_inverse = o.matrix_parent_inverse.copy()
-    [c.animation_data_clear() for c in new.values()]; top = [c for o, c in new.items() if not o.parent]; here, where = spot(p['at']); top[0].matrix_local = here; top[0].location = [live.number(v) for v in where]; settle(top[0], where, (0., 0., 0.)); [top[0].__delitem__(k) for k in list(top[0].keys())]
-    if ROOT and isinstance(p.get('show'), live.Live): [live.drive(c, a, -1, 1 - p['show'], mid) for c in new.values() for a in ('hide_render', 'hide_viewport')]
+KEPT = {}   # furniture that is already linked, so a second one shares it
+def settings_of(path):   # what a ready-made file of another repository changes, read from that repository's own list
+    folder, title = path.split('/'); tree = ast.parse(open(os.path.join(BESIDE, folder, 'source', 'build.py')).read());
+    code = next(n.value for n in tree.body if isinstance(n, ast.Assign) and n.targets[0].id == 'READY'); mine = next(v for k, v in zip(code.keys, code.values) if k.value == title); return f'{folder}/{code.keys[0].value}', {a.value: number_in(b) for a, b in zip(mine.keys, mine.values)}
+def number_in(n): return n.args[0].value * math.pi / 180 if isinstance(n, ast.Call) else ast.literal_eval(n)   # a plain number, or turn(degrees)
+def whole_item(p, level, col, mid):   # a finished asset from another repository. It is linked, and every piece of it stays a separate object
+    path, given = settings_of(p['file']) if ROOT else (f'{p["file"]} - {level}', {}); title = f'{NAME}, {p["name"]}'; scene, view = bpy.context.scene, bpy.context.view_layer
+    if path not in KEPT: names = inside(path); KEPT[path] = load(path, 'collections', names, True)[names[0]]
+    first = KEPT[path]; called = lambda o: title + (', ' + o.name.split(', ', 1)[1] if ', ' in o.name else '')
+    if ROOT:   # the adjustable furniture, with all its own controls
+        had = set(bpy.data.collections); scene.collection.children.link(first); first.override_hierarchy_create(scene, view, do_fully_editable=True); part = next(c for c in bpy.data.collections if c not in had and c.override_library and c.override_library.reference == first)
+        for up in [scene.collection, *bpy.data.collections]: [up.children.unlink(c) for c in list(up.children) if c in (first, part) and not up.library]
+        col.children.link(part); part.name = title; new = {o.override_library.reference: o for o in part.all_objects}; [setattr(o, 'name', called(old)) for old, o in new.items()]
+    else:   # fixed shapes: objects of this file's own, with the linked meshes
+        part = bpy.data.collections.new(title); col.children.link(part); new = {o: o.copy() for o in first.all_objects}
+        for o, c in new.items(): part.objects.link(c); c.name = called(o)
+        for o, c in new.items(): c.parent = new.get(o.parent, mid); c.matrix_parent_inverse = o.matrix_parent_inverse.copy(); c.animation_data_clear()
+    top = next(c for o, c in new.items() if not o.parent); top.parent = mid; here, where = spot(p['at']); top.matrix_local = here; top.location = [live.number(v) for v in where]; settle(top, where, (0., 0., 0.))
+    if not ROOT: [top.__delitem__(k) for k in list(top.keys())]
+    for k, v in given.items(): top[k] = v
+    if ROOT: live.drive(top, '["Shown"]', -1, p.get('show', 1) * live.SHOWN, mid)
 def inside(path):
     with bpy.data.libraries.load(os.path.join(BESIDE, path + '.blend')) as (a, b): return list(a.collections)
 
@@ -93,13 +105,12 @@ def assemble(s, level, m, g, adjustable=False):
         modifier(o, g[p['group']], **k, **{a: m[b] for a, b in p['mat'].items()})
         [modifier(o, g[e], **w) for e, w in p.get('then', ())]
         if cutter: o.hide_render = True; o.display_type = 'WIRE'; o.hide_set(True)
-        elif adjustable and isinstance(p.get('show'), live.Live): [live.drive(o, a, -1, 1 - p['show'], mid) for a in ('hide_render', 'hide_viewport')]
+        elif adjustable: [live.drive(o, a, -1, 1 - p.get('show', 1) * live.SHOWN, mid) for a in ('hide_render', 'hide_viewport')]
         shared[o.name] = None if p.get('cut') or 'path' in p else (p['group'], str(sorted(k.items(), key=lambda a: a[0])), str(p['mat']))
     for p in todo:
         o = bpy.data.objects[f'{NAME}, {p["name"]}']
         for c in p.get('cut', ()):
             if level != 'Background': b = o.modifiers.new(c.capitalize(), 'BOOLEAN'); b.object = bpy.data.objects[f'{NAME}, {c}']; b.solver = 'EXACT'; b.material_mode = 'TRANSFER'
-    for c in KEPT.values(): bpy.data.collections.remove(c)
     return col, shared
 
 
@@ -124,6 +135,12 @@ def draw(name, points):   # a curve that a cord follows. Move its points in Blen
     return c
 
 
+def reuse(me, group, level, title):   # links to the same shape if a part's repository or an earlier file here has it
+    files = [os.path.join(OUT, f'{x} - {level}.blend') for x in list(READY)[:list(READY).index(title)]] + [os.path.join(BESIDE, f'{path} - {level}.blend') for path, names in model.GROUPS.items() if group in names]; got = live.twin(me, files)
+    if not got: return me, None
+    bpy.data.meshes.remove(me); return got
+
+
 def tidy(): [bpy.data.materials.remove(x) for x in list(bpy.data.materials) if not x.library]
 
 
@@ -138,11 +155,11 @@ for level in [v for v in ('Hero', 'Standard', 'Background') if v in wanted]:   #
         start(k); s = fresh(); mats = materials(level); col, shared = assemble(s, level, mats, groups(mats)); col.name = title; bpy.context.view_layer.update(); made = {}; swaps = []
         for o in [o for o in col.objects if o.type in ('MESH', 'CURVE') and o.display_type != 'WIRE']:   # identical pieces share one mesh
             same = shared[o.name] or o.name
-            if same not in made: made[same] = bake(o)
+            if same not in made: made[same] = reuse(bake(o), o.modifiers[0].node_group.name, level, title)
             swaps.append((o, made[same]))
         cords = [s for s in swaps if s[0].type == 'CURVE']; swaps = [s for s in swaps if s[0].type == 'MESH']
-        for o, me in cords:   # a curve can't hold a mesh, so another object takes its place
-            n = bpy.data.objects.new('new', me); col.objects.link(n); n.parent = o.parent; n.matrix_parent_inverse = o.matrix_parent_inverse.copy(); n.matrix_basis = o.matrix_basis.copy(); name, old = o.name, o.data; bpy.data.objects.remove(o); bpy.data.curves.remove(old); n.name = name
-        for o, me in swaps: old = o.data; o.modifiers.clear(); o.data = me; bpy.data.meshes.remove(old) if not old.users else None
+        for o, (me, own) in cords:   # a curve can't hold a mesh, so another object takes its place
+            n = bpy.data.objects.new('new', me); col.objects.link(n); n.parent = o.parent; n.matrix_parent_inverse = o.matrix_parent_inverse.copy(); n.matrix_basis = o.matrix_basis.copy(); name, old = o.name, o.data; bpy.data.objects.remove(o); bpy.data.curves.remove(old); n.name = name; live.wear_mesh(n, me, own)
+        for o, (me, own) in swaps: old = o.data; o.modifiers.clear(); live.wear_mesh(o, me, own); bpy.data.meshes.remove(old) if not old.users else None
         for x in [x for x in bpy.data.node_groups if not x.library]: bpy.data.node_groups.remove(x)
-        tidy(); bpy.data.orphans_purge(do_recursive=True); col.asset_mark(); mesh = [o for o in col.all_objects if o.type == 'MESH']; print('BUILT', level, title, '|', len(mesh), 'pieces,', len({o.data.name for o in mesh}), 'different shapes,', sum(len(d.polygons) for d in {o.data for o in mesh}), 'faces stored'); save(f'{title} - {level}')
+        tidy(); live.drop_unused(); col.asset_mark(); mesh = [o for o in col.all_objects if o.type == 'MESH']; print('BUILT', level, title, '|', len(mesh), 'pieces,', len({o.data.name for o in mesh}), 'different shapes,', len({o.data for o in mesh if not o.data.library}), 'of them stored here'); save(f'{title} - {level}')

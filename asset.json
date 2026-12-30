@@ -1,54 +1,20 @@
 {
-  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.2.0/asset.schema.json",
+  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.3.0/asset.schema.json",
   "schema": 1,
   "name": "dorm-room",
   "title": "Dorm room",
   "description": "An adjustable, fully furnished college dorm room for Blender, as it might have looked in about 2005.",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "type": "assembly",
   "license": "CC0-1.0",
   "repository": "https://github.com/StoryUniverseStudio/dorm-room",
-  "tags": [
-    "2000s",
-    "bedroom",
-    "college",
-    "dorm",
-    "interior",
-    "modern",
-    "room",
-    "school"
-  ],
+  "tags": ["2000s", "bedroom", "college", "dorm", "interior", "modern", "room", "school"],
   "thumbnail": "images/thumbnail.jpg",
-  "blender": {
-    "tested": "5.3"
-  },
+  "blender": {"tested": "5.3"},
   "dependencies": {
     "open": {
-      "StoryUniverseStudio/book-cover": "1.0.0",
-      "StoryUniverseStudio/ceiling-tile": "1.0.0",
-      "StoryUniverseStudio/coated-fabric": "1.0.0",
-      "StoryUniverseStudio/cotton-fabric": "1.0.0",
-      "StoryUniverseStudio/frost": "1.0.0",
-      "StoryUniverseStudio/glazed-ceramic": "1.0.0",
-      "StoryUniverseStudio/laminate": "1.0.0",
-      "StoryUniverseStudio/light-cover": "1.0.0",
-      "StoryUniverseStudio/modern-paper": "1.0.0",
-      "StoryUniverseStudio/plastic": "1.1.0",
-      "StoryUniverseStudio/poster-art": "1.0.0",
-      "StoryUniverseStudio/powder-coat": "1.1.0",
-      "StoryUniverseStudio/screen": "1.0.0",
-      "StoryUniverseStudio/sticky-tape": "1.0.0",
-      "StoryUniverseStudio/upholstery-fabric": "1.0.0",
-      "StoryUniverseStudio/vinyl-tile": "1.0.0",
-      "StoryUniverseStudio/wall-paint": "1.0.0",
-      "StoryUniverseStudio/window-glass": "1.0.0",
-      "StoryUniverseStudio/wood-oak-varnished": "1.0.0",
-      "StoryUniverseStudio/wood-pine": "1.0.2",
-      "StoryUniverseStudio/zinc-plated-steel": "1.0.0"
-    },
-    "build": {
       "StoryUniverseStudio/ballpoint-pen": "1.0.0",
-      "StoryUniverseStudio/bedding": "1.0.0",
+      "StoryUniverseStudio/bedding": "1.1.0",
       "StoryUniverseStudio/block-wall": "1.0.0",
       "StoryUniverseStudio/book-cover": "1.0.0",
       "StoryUniverseStudio/ceiling-light": "1.0.0",
@@ -63,11 +29,11 @@
       "StoryUniverseStudio/desk-lamp": "1.0.0",
       "StoryUniverseStudio/door-frame": "1.0.0",
       "StoryUniverseStudio/door-hinge": "1.0.0",
-      "StoryUniverseStudio/dorm-bed": "1.0.0",
-      "StoryUniverseStudio/dorm-chair": "1.0.0",
-      "StoryUniverseStudio/dorm-desk": "1.0.0",
-      "StoryUniverseStudio/dorm-dresser": "1.0.0",
-      "StoryUniverseStudio/dorm-wardrobe": "1.0.0",
+      "StoryUniverseStudio/dorm-bed": "1.1.0",
+      "StoryUniverseStudio/dorm-chair": "1.1.0",
+      "StoryUniverseStudio/dorm-desk": "1.1.0",
+      "StoryUniverseStudio/dorm-dresser": "1.1.0",
+      "StoryUniverseStudio/dorm-wardrobe": "1.1.0",
       "StoryUniverseStudio/earphones": "1.0.0",
       "StoryUniverseStudio/flip-phone": "1.0.0",
       "StoryUniverseStudio/flush-door": "1.0.0",
@@ -80,7 +46,68 @@
       "StoryUniverseStudio/light-cover": "1.0.0",
       "StoryUniverseStudio/mattress": "1.0.0",
       "StoryUniverseStudio/mini-blind": "1.0.0",
-      "StoryUniverseStudio/mini-fridge": "1.0.0",
+      "StoryUniverseStudio/mini-fridge": "1.1.0",
+      "StoryUniverseStudio/modern-paper": "1.0.0",
+      "StoryUniverseStudio/mug": "1.0.0",
+      "StoryUniverseStudio/music-player": "1.0.0",
+      "StoryUniverseStudio/pencil": "1.0.0",
+      "StoryUniverseStudio/plastic": "1.1.0",
+      "StoryUniverseStudio/poster": "1.0.0",
+      "StoryUniverseStudio/poster-art": "1.0.0",
+      "StoryUniverseStudio/powder-coat": "1.1.0",
+      "StoryUniverseStudio/power-adapter": "1.0.0",
+      "StoryUniverseStudio/power-cord": "1.1.0",
+      "StoryUniverseStudio/power-strip": "1.0.0",
+      "StoryUniverseStudio/screen": "1.0.0",
+      "StoryUniverseStudio/sliding-window": "1.0.0",
+      "StoryUniverseStudio/spiral-notebook": "1.0.0",
+      "StoryUniverseStudio/sticky-tape": "1.0.0",
+      "StoryUniverseStudio/suspended-ceiling": "1.0.0",
+      "StoryUniverseStudio/tile-floor": "1.0.0",
+      "StoryUniverseStudio/vinyl-tile": "1.0.0",
+      "StoryUniverseStudio/wall-paint": "1.0.0",
+      "StoryUniverseStudio/wall-plate": "1.0.0",
+      "StoryUniverseStudio/wastebasket": "1.0.0",
+      "StoryUniverseStudio/webcam": "1.0.0",
+      "StoryUniverseStudio/window-glass": "1.0.0",
+      "StoryUniverseStudio/wood-pine": "1.0.2",
+      "StoryUniverseStudio/zinc-plated-steel": "1.0.0"
+    },
+    "build": {
+      "StoryUniverseStudio/ballpoint-pen": "1.0.0",
+      "StoryUniverseStudio/bedding": "1.1.0",
+      "StoryUniverseStudio/block-wall": "1.0.0",
+      "StoryUniverseStudio/book-cover": "1.0.0",
+      "StoryUniverseStudio/ceiling-light": "1.0.0",
+      "StoryUniverseStudio/ceiling-tile": "1.0.0",
+      "StoryUniverseStudio/coated-fabric": "1.0.0",
+      "StoryUniverseStudio/computer-cable": "1.0.0",
+      "StoryUniverseStudio/computer-keyboard": "1.0.0",
+      "StoryUniverseStudio/computer-mouse": "1.0.0",
+      "StoryUniverseStudio/computer-tower": "1.0.0",
+      "StoryUniverseStudio/cove-base": "1.0.0",
+      "StoryUniverseStudio/crt-monitor": "1.0.0",
+      "StoryUniverseStudio/desk-lamp": "1.0.0",
+      "StoryUniverseStudio/door-frame": "1.0.0",
+      "StoryUniverseStudio/door-hinge": "1.0.0",
+      "StoryUniverseStudio/dorm-bed": "1.1.0",
+      "StoryUniverseStudio/dorm-chair": "1.1.0",
+      "StoryUniverseStudio/dorm-desk": "1.1.0",
+      "StoryUniverseStudio/dorm-dresser": "1.1.0",
+      "StoryUniverseStudio/dorm-wardrobe": "1.1.0",
+      "StoryUniverseStudio/earphones": "1.0.0",
+      "StoryUniverseStudio/flip-phone": "1.0.0",
+      "StoryUniverseStudio/flush-door": "1.0.0",
+      "StoryUniverseStudio/glazed-ceramic": "1.0.0",
+      "StoryUniverseStudio/hardback-book": "1.0.0",
+      "StoryUniverseStudio/highlighter": "1.0.0",
+      "StoryUniverseStudio/laminate": "1.0.0",
+      "StoryUniverseStudio/laptop": "1.0.0",
+      "StoryUniverseStudio/lever-handle": "1.0.0",
+      "StoryUniverseStudio/light-cover": "1.0.0",
+      "StoryUniverseStudio/mattress": "1.0.0",
+      "StoryUniverseStudio/mini-blind": "1.0.0",
+      "StoryUniverseStudio/mini-fridge": "1.1.0",
       "StoryUniverseStudio/modern-paper": "1.0.0",
       "StoryUniverseStudio/mug": "1.0.0",
       "StoryUniverseStudio/music-player": "1.0.0",
@@ -108,14 +135,76 @@
       "StoryUniverseStudio/zinc-plated-steel": "1.0.0"
     }
   },
-  "release_files": {
-    "Dorm room - Hero.blend": {
-      "size": 202390617,
-      "sha256": "b09c3b7bf272f280d7c513bde0bea6d413f6e8abb5eb47c88a9e21c9a8d9959c"
-    },
-    "Dorm room half furnished - Hero.blend": {
-      "size": 160920193,
-      "sha256": "b0a89d72afed6927570371b3208c304c81cbf1fb84ac14c287cc7a3e94b0511c"
-    }
+  "interface": {
+    "offers": [
+      {
+        "name": "Dorm room",
+        "kind": "collection",
+        "file": "Dorm room.blend",
+        "settings": [
+          {
+            "name": "Width",
+            "type": "number",
+            "unit": "m",
+            "default": 3.66,
+            "min": 3.5,
+            "max": 8.0,
+            "description": "From side wall to side wall"
+          },
+          {
+            "name": "Length",
+            "type": "number",
+            "unit": "m",
+            "default": 5.18,
+            "min": 5.1,
+            "max": 12.0,
+            "description": "From the door to the window"
+          },
+          {"name": "Height", "type": "number", "unit": "m", "default": 2.44, "min": 2.3, "max": 4.0},
+          {"name": "Door open", "type": "number", "unit": "rad", "default": 0.0, "min": 0.0, "max": 1.74533},
+          {"name": "Window open", "type": "number", "unit": "factor", "default": 0.0, "min": 0.0, "max": 1.0},
+          {"name": "Blind lowered", "type": "number", "unit": "factor", "default": 1.0, "min": 0.0, "max": 1.0},
+          {"name": "Blind tilt", "type": "number", "unit": "rad", "default": 0.35, "min": -1.35, "max": 1.35},
+          {
+            "name": "People",
+            "type": "integer",
+            "default": 2,
+            "min": 1,
+            "max": 2,
+            "description": "Furniture on one side of the room, or both"
+          },
+          {
+            "name": "Wall colour",
+            "type": "integer",
+            "default": 0,
+            "min": 0,
+            "max": 3,
+            "description": "0 cream, 1 white, 2 pale blue, 3 pale yellow"
+          },
+          {"name": "Floor colour", "type": "integer", "default": 0, "min": 0, "max": 2, "description": "0 beige, 1 grey, 2 white"},
+          {"name": "Shown", "type": "integer", "default": 1, "min": 0, "max": 1, "description": "0 hides all of it"}
+        ]
+      }
+    ],
+    "ready_made": [
+      {"file": "Dorm room - Hero.blend", "level": "Hero", "items": [{"name": "Dorm room", "size": [3.845, 5.381, 2.5122]}]},
+      {"file": "Dorm room - Standard.blend", "level": "Standard", "items": [{"name": "Dorm room", "size": [3.845, 5.381, 2.5122]}]},
+      {"file": "Dorm room - Background.blend", "level": "Background", "items": [{"name": "Dorm room", "size": [3.845, 5.381, 2.5122]}]},
+      {
+        "file": "Dorm room half furnished - Hero.blend",
+        "level": "Hero",
+        "items": [{"name": "Dorm room half furnished", "size": [3.845, 5.381, 2.5122]}]
+      },
+      {
+        "file": "Dorm room half furnished - Standard.blend",
+        "level": "Standard",
+        "items": [{"name": "Dorm room half furnished", "size": [3.845, 5.381, 2.5122]}]
+      },
+      {
+        "file": "Dorm room half furnished - Background.blend",
+        "level": "Background",
+        "items": [{"name": "Dorm room half furnished", "size": [3.845, 5.381, 2.5122]}]
+      }
+    ]
   }
 }

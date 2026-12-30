@@ -15,7 +15,7 @@ An adjustable, fully furnished college dorm room for Blender, as it might have l
 
 ## Quick start
 
-The materials come from other repositories, so those folders have to sit beside this one. This gets everything, at the right versions:
+The parts and materials come from other repositories, so those folders have to sit beside this one. This gets everything, at the right versions:
 
 ```
 git clone https://github.com/StoryUniverseStudio/asset-format
@@ -30,7 +30,7 @@ Then append the collection with the room's name from the file you need.
 | Dorm room | For two, with cream walls | 6.8 million, 1.1 million, 100,000 |
 | Dorm room half furnished | For one, with white walls and a grey floor | 5.6 million, 930,000, 70,000 |
 
-Each has Hero, Standard and Background files, such as `Dorm room - Standard.blend`. The Hero files are too big for git, so they're attached to the [release](https://github.com/StoryUniverseStudio/dorm-room/releases). `fetch` puts them in place.
+Each has Hero, Standard and Background files, such as `Dorm room - Standard.blend`.
 
 It's 3.66 × 5.18 m (12 × 17 ft) and 2.44 m (8 ft) high. Move or turn it with its **Dorm room** empty, in the middle of the floor. **The ceiling lights really shine,** but for daylight, add a sun and a sky outside the window. Made and tested in Blender 5.3. Older versions haven't been tested.
 
@@ -117,6 +117,7 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 
 ## Versions
 
+- **1.3.0:** links to its parts instead of holding copies, so it needs their folders beside it too. Every piece of furniture keeps its own settings, which you can change from inside the room. New **Shown** setting, which hides everything. It looks the same as before
 - **1.2.0:** added a desktop computer with a CRT monitor, in place of the second laptop, and a power strip. The webcam is plugged in
 - **1.1.0:** added door hinges, lamp cords, a laptop charger, two phones, a music player and earphones. The sockets moved into the space under each desk, and there are two of them
 - **1.0.0:** first version
