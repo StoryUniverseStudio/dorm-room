@@ -64,7 +64,7 @@ Open `Dorm room.blend`, select the **Dorm room** empty and change its custom pro
 
 ## Where the design comes from
 
-It isn't a copy of a real room. The finishes are ones that American colleges really use: [vinyl tile floors](https://www.dasny.org/sites/default/files/inline-files/DASNY_College_and_University_Residence_Hall_Design_Guidelines.pdf) and [painted block walls](https://www.shsu.edu/dept/facilities-management/ae-guidelines/ae-guidelines-2017/Division%209%20Finishes%202-17-17.pdf). The size and layout of the room are estimates. The sources for each item are in its own repository.
+It isn't a copy of a real room. The vinyl tile floor and painted block walls are both in New York's [residence hall guidelines](https://www.dasny.org/sites/default/files/inline-files/DASNY_College_and_University_Residence_Hall_Design_Guidelines.pdf). The size and layout of the room are estimates. The sources for each item are in its own repository.
 
 ## What it's made from
 
