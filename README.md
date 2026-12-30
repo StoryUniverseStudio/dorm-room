@@ -5,9 +5,10 @@ An adjustable, fully furnished college dorm room for Blender, as it might have l
 ![A dorm room with two beds, desks, laptops, lamps and posters, with light coming through the blinds](images/preview.jpg)
 
 - **For one person or two:** beds, bedding, desks, chairs, dressers, wardrobes and a shared fridge
-- **Lived in:** laptops, a webcam, books, notebooks, pens, highlighters, mugs, lamps, bins and posters
+- **Lived in:** laptops, a webcam, phones, a music player, books, notebooks, pens, highlighters, mugs, lamps, bins and posters
 - **The room is adjustable:** width, length, height and colours, and the furniture stays against the walls
-- **Things move:** the door, the window and the blind
+- **Things move:** the door on its hinges, the window and the blind
+- **Plugged in:** the lamps and a laptop have cords that run to the wall
 - **Every piece is separate,** so you can move, change or delete any of them
 - **Three detail levels:** for 4K close-ups, normal shots and backgrounds
 - **CC0:** free for anything, with no credit needed
@@ -26,8 +27,8 @@ Then append the collection with the room's name from the file you need.
 
 | Room | What's different | Faces: Hero, Standard, Background |
 |---|---|---|
-| Dorm room | For two, with cream walls | 6.5 million, 1 million, 70,000 |
-| Dorm room half furnished | For one, with white walls and a grey floor | 5.5 million, 900,000, 60,000 |
+| Dorm room | For two, with cream walls | 6.7 million, 1.1 million, 90,000 |
+| Dorm room half furnished | For one, with white walls and a grey floor | 5.6 million, 930,000, 70,000 |
 
 Each has Hero, Standard and Background files, such as `Dorm room - Standard.blend`. The Hero files are too big for git, so they're attached to the [release](https://github.com/StoryUniverseStudio/dorm-room/releases). `fetch` puts them in place.
 
@@ -53,12 +54,17 @@ Open `Dorm room.blend`, select the **Dorm room** empty and change its custom pro
 | Floor colour | 0 beige, 1 grey, 2 white | 0 to 2 |
 
 - **The furniture has fixed shapes here.** To open a drawer or change a colour, use the adjustable file from that furniture's own repository.
-- **The door has no hinges yet,** and there's nothing outside the window.
+- **To move a cord,** edit the points of its curve in `Dorm room.blend`.
+- **There's nothing outside the window.**
 - **The ready-made rooms can't be resized.** Use `Dorm room.blend` for that.
 
 ![The right side, with a striped comforter](images/right.jpg)
 
 ![Close-up of the desk](images/desk.jpg)
+
+![A phone, a notebook and a pen pot on the other desk](images/phone.jpg)
+
+![A music player and earphones on a dresser](images/player.jpg)
 
 ![Close-up of the bed](images/bed.jpg)
 
@@ -74,10 +80,11 @@ It isn't a copy of a real room. The vinyl tile floor and painted block walls are
 | Furniture | [Dorm desk](https://github.com/StoryUniverseStudio/dorm-desk), [Dorm chair](https://github.com/StoryUniverseStudio/dorm-chair), [Dorm dresser](https://github.com/StoryUniverseStudio/dorm-dresser) and [Dorm wardrobe](https://github.com/StoryUniverseStudio/dorm-wardrobe) |
 | Fridge | [Mini fridge](https://github.com/StoryUniverseStudio/mini-fridge) |
 | Walls, floor and ceiling | [Block wall](https://github.com/StoryUniverseStudio/block-wall), [Tile floor](https://github.com/StoryUniverseStudio/tile-floor), [Suspended ceiling](https://github.com/StoryUniverseStudio/suspended-ceiling) and [Cove base](https://github.com/StoryUniverseStudio/cove-base) |
-| Door | [Door frame](https://github.com/StoryUniverseStudio/door-frame), [Flush door](https://github.com/StoryUniverseStudio/flush-door) and [Lever handle](https://github.com/StoryUniverseStudio/lever-handle) |
+| Door | [Door frame](https://github.com/StoryUniverseStudio/door-frame), [Flush door](https://github.com/StoryUniverseStudio/flush-door), [Door hinge](https://github.com/StoryUniverseStudio/door-hinge) and [Lever handle](https://github.com/StoryUniverseStudio/lever-handle) |
 | Window | [Sliding window](https://github.com/StoryUniverseStudio/sliding-window) and [Mini blind](https://github.com/StoryUniverseStudio/mini-blind) |
 | Lights and sockets | [Ceiling light](https://github.com/StoryUniverseStudio/ceiling-light), [Desk lamp](https://github.com/StoryUniverseStudio/desk-lamp) and [Wall plate](https://github.com/StoryUniverseStudio/wall-plate) |
-| Computers | [Laptop](https://github.com/StoryUniverseStudio/laptop) and [Webcam](https://github.com/StoryUniverseStudio/webcam) |
+| Electronics | [Laptop](https://github.com/StoryUniverseStudio/laptop), [Power adapter](https://github.com/StoryUniverseStudio/power-adapter), [Webcam](https://github.com/StoryUniverseStudio/webcam), [Flip phone](https://github.com/StoryUniverseStudio/flip-phone), [Music player](https://github.com/StoryUniverseStudio/music-player) and [Earphones](https://github.com/StoryUniverseStudio/earphones) |
+| Cords | [Power cord](https://github.com/StoryUniverseStudio/power-cord) |
 | Books and stationery | [Hardback book](https://github.com/StoryUniverseStudio/hardback-book), [Spiral notebook](https://github.com/StoryUniverseStudio/spiral-notebook), [Pencil](https://github.com/StoryUniverseStudio/pencil), [Ballpoint pen](https://github.com/StoryUniverseStudio/ballpoint-pen) and [Highlighter](https://github.com/StoryUniverseStudio/highlighter) |
 | Other things | [Mug](https://github.com/StoryUniverseStudio/mug), [Wastebasket](https://github.com/StoryUniverseStudio/wastebasket) and [Poster](https://github.com/StoryUniverseStudio/poster) |
 | Materials | [Book cover](https://github.com/StoryUniverseStudio/book-cover), [Ceiling tile](https://github.com/StoryUniverseStudio/ceiling-tile), [Coated fabric](https://github.com/StoryUniverseStudio/coated-fabric), [Cotton fabric](https://github.com/StoryUniverseStudio/cotton-fabric), [Frost](https://github.com/StoryUniverseStudio/frost), [Glazed ceramic](https://github.com/StoryUniverseStudio/glazed-ceramic), [Laminate](https://github.com/StoryUniverseStudio/laminate), [Light cover](https://github.com/StoryUniverseStudio/light-cover), [Modern paper](https://github.com/StoryUniverseStudio/modern-paper), [Plastic](https://github.com/StoryUniverseStudio/plastic), [Poster art](https://github.com/StoryUniverseStudio/poster-art), [Powder coat](https://github.com/StoryUniverseStudio/powder-coat), [Screen](https://github.com/StoryUniverseStudio/screen), [Sticky tape](https://github.com/StoryUniverseStudio/sticky-tape), [Upholstery fabric](https://github.com/StoryUniverseStudio/upholstery-fabric), [Vinyl tile](https://github.com/StoryUniverseStudio/vinyl-tile), [Wall paint](https://github.com/StoryUniverseStudio/wall-paint), [Window glass](https://github.com/StoryUniverseStudio/window-glass), [Varnished oak](https://github.com/StoryUniverseStudio/wood-oak-varnished), [Pine wood](https://github.com/StoryUniverseStudio/wood-pine) and [Zinc-plated steel](https://github.com/StoryUniverseStudio/zinc-plated-steel) |
@@ -109,4 +116,5 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 
 ## Versions
 
+- **1.1.0:** added door hinges, lamp cords, a laptop charger, two phones, a music player and earphones. The sockets moved into the space under each desk, and there are two of them
 - **1.0.0:** first version

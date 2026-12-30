@@ -88,13 +88,13 @@ def assemble(s, level, m, g, adjustable=False):
     for p in [p for p in todo if 'file' in p]: whole_item(p, level, col, mid)
     todo = [p for p in todo if 'file' not in p]
     for p in todo:
-        o = bpy.data.objects.new(f'{NAME}, {p["name"]}', bpy.data.meshes.new(f'{NAME} {p["name"]}')); col.objects.link(o); here, where = spot(p['at']); holder, base = holders.get(p.get('on'), (mid, (0., 0., 0.))); o.parent = holder; o.matrix_local = here; o.location = [live.number(a - b) for a, b in zip(where, base)]; settle(o, where, base); k = dict(p['set']); cutter = p['group'] == 'Hole row'
+        o = bpy.data.objects.new(f'{NAME}, {p["name"]}', draw(f'{NAME} {p["name"]}', p['path']) if 'path' in p else bpy.data.meshes.new(f'{NAME} {p["name"]}')); col.objects.link(o); here, where = spot(p['at']); holder, base = holders.get(p.get('on'), (mid, (0., 0., 0.))); o.parent = holder; o.matrix_local = here; o.location = [live.number(a - b) for a, b in zip(where, base)]; settle(o, where, base); k = dict(p['set']); cutter = p['group'] == 'Hole row'
         if not cutter: k['Detail'] = level
         modifier(o, g[p['group']], **k, **{a: m[b] for a, b in p['mat'].items()})
         [modifier(o, g[e], **w) for e, w in p.get('then', ())]
         if cutter: o.hide_render = True; o.display_type = 'WIRE'; o.hide_set(True)
         elif adjustable and isinstance(p.get('show'), live.Live): [live.drive(o, a, -1, 1 - p['show'], mid) for a in ('hide_render', 'hide_viewport')]
-        shared[o.name] = None if p.get('cut') else (p['group'], str(sorted(k.items(), key=lambda a: a[0])), str(p['mat']))
+        shared[o.name] = None if p.get('cut') or 'path' in p else (p['group'], str(sorted(k.items(), key=lambda a: a[0])), str(p['mat']))
     for p in todo:
         o = bpy.data.objects[f'{NAME}, {p["name"]}']
         for c in p.get('cut', ()):
@@ -115,6 +115,15 @@ def bake(o):   # swaps an object for the mesh its modifiers make
 def save(name): bpy.context.preferences.filepaths.save_version = 0; bpy.ops.wm.save_as_mainfile(filepath=os.path.join(OUT, name + '.blend'), compress=True, relative_remap=True)
 
 
+def draw(name, points):   # a curve that a cord follows. Move its points in Blender to lay the cord another way
+    c = bpy.data.curves.new(name, 'CURVE'); c.dimensions = '3D'; s = c.splines.new('BEZIER'); s.bezier_points.add(len(points) - 1)
+    P = [points[0], *points, points[-1]]; gap = lambda a, b: sum((x - y) ** 2 for x, y in zip(a, b)) ** .5
+    for b, last, p, after in zip(s.bezier_points, P, P[1:], P[2:]):   # level where it turns back or lies flat, so it never dips into the floor
+        way = [0. if last is not p and after is not p and (v - u) * (w - v) <= 1e-12 else w - u for u, v, w in zip(last, p, after)]; long = gap(way, (0, 0, 0)) or 1.; b.co = p; b.handle_left_type = b.handle_right_type = 'FREE'
+        b.handle_left = [v - k / long * gap(last, p) / 3 for v, k in zip(p, way)]; b.handle_right = [v + k / long * gap(p, after) / 3 for v, k in zip(p, way)]
+    return c
+
+
 def tidy(): [bpy.data.materials.remove(x) for x in list(bpy.data.materials) if not x.library]
 
 
@@ -127,10 +136,13 @@ for level in [v for v in ('Hero', 'Standard', 'Background') if v in wanted]:   #
     for title, k in READY.items():
         if os.environ.get('ONLY', title) != title: continue
         start(k); s = fresh(); mats = materials(level); col, shared = assemble(s, level, mats, groups(mats)); col.name = title; bpy.context.view_layer.update(); made = {}; swaps = []
-        for o in [o for o in col.objects if o.type == 'MESH' and o.display_type != 'WIRE']:   # identical pieces share one mesh
+        for o in [o for o in col.objects if o.type in ('MESH', 'CURVE') and o.display_type != 'WIRE']:   # identical pieces share one mesh
             same = shared[o.name] or o.name
             if same not in made: made[same] = bake(o)
             swaps.append((o, made[same]))
+        cords = [s for s in swaps if s[0].type == 'CURVE']; swaps = [s for s in swaps if s[0].type == 'MESH']
+        for o, me in cords:   # a curve can't hold a mesh, so another object takes its place
+            n = bpy.data.objects.new('new', me); col.objects.link(n); n.parent = o.parent; n.matrix_parent_inverse = o.matrix_parent_inverse.copy(); n.matrix_basis = o.matrix_basis.copy(); name, old = o.name, o.data; bpy.data.objects.remove(o); bpy.data.curves.remove(old); n.name = name
         for o, me in swaps: old = o.data; o.modifiers.clear(); o.data = me; bpy.data.meshes.remove(old) if not old.users else None
         for x in [x for x in bpy.data.node_groups if not x.library]: bpy.data.node_groups.remove(x)
         tidy(); bpy.data.orphans_purge(do_recursive=True); col.asset_mark(); mesh = [o for o in col.all_objects if o.type == 'MESH']; print('BUILT', level, title, '|', len(mesh), 'pieces,', len({o.data.name for o in mesh}), 'different shapes,', sum(len(d.polygons) for d in {o.data for o in mesh}), 'faces stored'); save(f'{title} - {level}')

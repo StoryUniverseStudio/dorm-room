@@ -38,7 +38,7 @@ bpy.context.view_layer.update()
 
 - **Origin:** the **Dorm room** empty is in the middle of the floor. The window is towards +Y and the door towards -Y.
 - **Collections:** named after the room. Each piece of furniture has its own collection inside, such as `Dorm room, left bed`.
-- **The door turns** with the empty `Dorm room, door`, also in the ready-made files.
+- **The door turns** with the empty `Dorm room, door`, also in the ready-made files. The empty is on the hinge pins, and carries the door side of each hinge.
 - **Pieces:** `Dorm room, <thing>`, such as `Dorm room, left laptop`. Pieces of furniture are `Dorm room, <furniture>, <part>`.
 - **Move furniture** with the empty in its collection, such as `Dorm room, left desk`.
 
@@ -46,7 +46,8 @@ bpy.context.view_layer.update()
 
 - **Angles are in radians** in scripts.
 - **In `Dorm room.blend`, drivers place the furniture.** Delete the location drivers of a piece before you move it.
-- **Bedding rests on the bed's steel frame,** so they touch.
+- **Bedding rests on the bed's steel frame,** so they touch. So do hinges and the door, and anything plugged in.
+- **Cords are curve objects** in `Dorm room.blend`, and meshes in the ready-made files.
 - **Unused pieces are hidden, not deleted.** In `Dorm room.blend`, drivers set `hide_render` and `hide_viewport`.
 - **Two in one scene** need the second one's names, because Blender adds `.001`.
 - **Drivers must stay simple,** or they stop working on other computers.
