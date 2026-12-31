@@ -113,8 +113,8 @@ These are plain meshes that can't be adjusted, for finished scenes. They aren't 
 
 | Room | What's different | Faces: Hero, Standard, Background |
 |---|---|---|
-| Dorm room | For two, with cream walls | 14.5 million, 2.5 million, 220,000 |
-| Dorm room half furnished | For one, with white walls and a grey floor | 8.0 million, 1.4 million, 130,000 |
+| Dorm room | For two, with cream walls | 14.5 million, 2.5 million, 240,000 |
+| Dorm room half furnished | For one, with white walls and a grey floor | 8.0 million, 1.4 million, 150,000 |
 
 The rug's pile adds up to 1.2 million strands.
 
@@ -139,6 +139,7 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 
 ## Versions
 
+- **2.9.2:** at Background, the window, rug and posters now match Hero. Hero and Standard are the same as before
 - **2.9.1:** uses the newest Dorm bed. It looks and works the same as before
 - **2.9.0:** added **Solid rug**. The room is the same as before until you turn it on
 - **2.8.0:** the left backpack is partly open, and the right one lies on its back with its straps loose. Nothing else has changed
