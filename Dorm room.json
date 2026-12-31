@@ -7,9 +7,9 @@
     {"name": "Length", "as": "D", "default": 5.18, "min": 5.1, "max": 12, "unit": "m", "about": "From the door to the window"},
     {"name": "Height", "as": "H", "default": 2.44, "min": 2.3, "max": 4, "unit": "m"},
     {"name": "Door open", "as": "A", "default": 0.0, "min": 0, "max": 1.745329, "unit": "rad", "motion": true},
-    {"name": "Window open", "as": "S", "default": 0.0, "min": 0, "max": 1, "unit": "share"},
-    {"name": "Blind lowered", "as": "L", "default": 1.0, "min": 0, "max": 1, "unit": "share"},
-    {"name": "Blind tilt", "as": "T", "default": 0.35, "min": -1.35, "max": 1.35, "unit": "rad"},
+    {"name": "Window open", "as": "S", "default": 0.0, "min": 0, "max": 1, "unit": "share", "motion": true},
+    {"name": "Blind lowered", "as": "L", "default": 1.0, "min": 0, "max": 1, "unit": "share", "motion_lost": true},
+    {"name": "Blind tilt", "as": "T", "default": 0.35, "min": -1.35, "max": 1.35, "unit": "rad", "motion_lost": true},
     {"name": "People", "as": "N", "default": 2, "min": 1, "max": 2, "about": "Where the furniture is", "choices": [{"value": 1, "name": "Left side"}, {"value": 2, "name": "Both sides"}]},
     {"name": "Wall colour", "as": "C", "default": 0, "min": 0, "max": 3, "choices": [{"value": 0, "name": "Cream"}, {"value": 1, "name": "White"}, {"value": 2, "name": "Pale blue"}, {"value": 3, "name": "Pale yellow"}]},
     {"name": "Floor colour", "as": "F", "default": 0, "min": 0, "max": 2, "choices": [{"value": 0, "name": "Beige"}, {"value": 1, "name": "Grey"}, {"value": 2, "name": "White"}]}
@@ -173,7 +173,10 @@
     "Hills poster": "poster-art/Poster art",
     "Blocks poster": "poster-art/Poster art"
   },
-  "places": [{"name": "door", "at": [0.4585, "=-YN+0.014+0.0115", 0.008], "turn": [0, 0, "=3.141593-A"]}],
+  "places": [
+    {"name": "door", "at": [0.4585, "=-YN+0.014+0.0115", 0.008], "turn": [0, 0, "=3.141593-A"]},
+    {"name": "window pane", "at": ["=-S*0.92*0.6797", "=YN+0.0165", 0.914]}
+  ],
   "pieces": [
     {
       "name": "window wall",
@@ -295,6 +298,7 @@
     },
     {
       "name": "window",
+      "splits": {"setting": "Open", "on": "window pane", "name": "pane"},
       "at": [0, "=YN+0.0165", 0.914],
       "part": "Sliding window",
       "settings": {"Open": "=S"},
