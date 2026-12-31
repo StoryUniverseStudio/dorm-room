@@ -49,17 +49,39 @@
       "about": "On the mini-fridge. It shows the same time as the alarm clock"
     },
     {"name": "Rug", "as": "U", "default": 1, "min": 0, "max": 1, "about": "Between the beds", "on_off": true},
-    {"name": "Solid rug", "as": "SR", "default": 0, "min": 0, "max": 1, "about": "Solid tufts on the rug, for exports that can't use hair", "on_off": true}
+    {
+      "name": "Solid rug",
+      "as": "SR",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "about": "Solid tufts on the rug, for exports that can't use hair",
+      "on_off": true
+    },
+    {"name": "Printer", "as": "P", "default": 1, "min": 0, "max": 1, "on_off": true, "about": "On the left dresser, joined to the laptop"},
+    {"name": "Speakers", "as": "E", "default": 1, "min": 0, "max": 1, "on_off": true, "about": "Either side of the monitor on the right desk"},
+    {"name": "Mouse mat", "as": "M", "default": 1, "min": 0, "max": 1, "on_off": true, "about": "On the right desk"},
+    {
+      "name": "Stationery",
+      "as": "O",
+      "default": 1,
+      "min": 0,
+      "max": 1,
+      "on_off": true,
+      "about": "A stapler, sticky notes, paper clips, sticky tape and scissors"
+    }
   ],
   "worked_out": {"YN": "=D/2", "XE": "=W/2"},
   "uses": {
-    "microwave": "github:StoryUniverseStudio/microwave",
-    "led-display": "github:StoryUniverseStudio/led-display",
     "alarm-clock": "github:StoryUniverseStudio/alarm-clock",
+    "aluminium": "github:StoryUniverseStudio/aluminium",
+    "backpack": "github:StoryUniverseStudio/backpack",
     "ballpoint-pen": "github:StoryUniverseStudio/ballpoint-pen",
     "bedding": "github:StoryUniverseStudio/bedding",
     "block-wall": "github:StoryUniverseStudio/block-wall",
     "book-cover": "github:StoryUniverseStudio/book-cover",
+    "can-print": "github:StoryUniverseStudio/can-print",
+    "cd-case": "github:StoryUniverseStudio/cd-case",
     "ceiling-light": "github:StoryUniverseStudio/ceiling-light",
     "ceiling-tile": "github:StoryUniverseStudio/ceiling-tile",
     "coated-fabric": "github:StoryUniverseStudio/coated-fabric",
@@ -70,6 +92,7 @@
     "cove-base": "github:StoryUniverseStudio/cove-base",
     "crt-monitor": "github:StoryUniverseStudio/crt-monitor",
     "desk-lamp": "github:StoryUniverseStudio/desk-lamp",
+    "desktop-speakers": "github:StoryUniverseStudio/desktop-speakers",
     "door-frame": "github:StoryUniverseStudio/door-frame",
     "door-hinge": "github:StoryUniverseStudio/door-hinge",
     "dorm-bed": "github:StoryUniverseStudio/dorm-bed",
@@ -77,23 +100,29 @@
     "dorm-desk": "github:StoryUniverseStudio/dorm-desk",
     "dorm-dresser": "github:StoryUniverseStudio/dorm-dresser",
     "dorm-wardrobe": "github:StoryUniverseStudio/dorm-wardrobe",
+    "drink-can": "github:StoryUniverseStudio/drink-can",
     "earphones": "github:StoryUniverseStudio/earphones",
     "flip-phone": "github:StoryUniverseStudio/flip-phone",
     "flush-door": "github:StoryUniverseStudio/flush-door",
+    "foam-rubber": "github:StoryUniverseStudio/foam-rubber",
     "framed-mirror": "github:StoryUniverseStudio/framed-mirror",
     "glazed-ceramic": "github:StoryUniverseStudio/glazed-ceramic",
     "hardback-book": "github:StoryUniverseStudio/hardback-book",
     "highlighter": "github:StoryUniverseStudio/highlighter",
     "laminate": "github:StoryUniverseStudio/laminate",
     "laptop": "github:StoryUniverseStudio/laptop",
+    "led-display": "github:StoryUniverseStudio/led-display",
     "lever-handle": "github:StoryUniverseStudio/lever-handle",
     "light-cover": "github:StoryUniverseStudio/light-cover",
     "mattress": "github:StoryUniverseStudio/mattress",
+    "microwave": "github:StoryUniverseStudio/microwave",
     "mini-blind": "github:StoryUniverseStudio/mini-blind",
     "mini-fridge": "github:StoryUniverseStudio/mini-fridge",
     "modern-paper": "github:StoryUniverseStudio/modern-paper",
+    "mouse-mat": "github:StoryUniverseStudio/mouse-mat",
     "mug": "github:StoryUniverseStudio/mug",
     "music-player": "github:StoryUniverseStudio/music-player",
+    "paper-clip": "github:StoryUniverseStudio/paper-clip",
     "pencil": "github:StoryUniverseStudio/pencil",
     "plastic": "github:StoryUniverseStudio/plastic",
     "poster": "github:StoryUniverseStudio/poster",
@@ -102,11 +131,18 @@
     "power-adapter": "github:StoryUniverseStudio/power-adapter",
     "power-cord": "github:StoryUniverseStudio/power-cord",
     "power-strip": "github:StoryUniverseStudio/power-strip",
+    "printer": "github:StoryUniverseStudio/printer",
+    "rug": "github:StoryUniverseStudio/rug",
+    "scissors": "github:StoryUniverseStudio/scissors",
     "screen": "github:StoryUniverseStudio/screen",
     "sliding-window": "github:StoryUniverseStudio/sliding-window",
     "spiral-notebook": "github:StoryUniverseStudio/spiral-notebook",
+    "stapler": "github:StoryUniverseStudio/stapler",
+    "steel": "github:StoryUniverseStudio/steel",
+    "sticky-notes": "github:StoryUniverseStudio/sticky-notes",
     "sticky-tape": "github:StoryUniverseStudio/sticky-tape",
     "suspended-ceiling": "github:StoryUniverseStudio/suspended-ceiling",
+    "tape-dispenser": "github:StoryUniverseStudio/tape-dispenser",
     "tile-floor": "github:StoryUniverseStudio/tile-floor",
     "vinyl-tile": "github:StoryUniverseStudio/vinyl-tile",
     "wall-paint": "github:StoryUniverseStudio/wall-paint",
@@ -115,13 +151,7 @@
     "webcam": "github:StoryUniverseStudio/webcam",
     "window-glass": "github:StoryUniverseStudio/window-glass",
     "wood-pine": "github:StoryUniverseStudio/wood-pine",
-    "zinc-plated-steel": "github:StoryUniverseStudio/zinc-plated-steel",
-    "drink-can": "github:StoryUniverseStudio/drink-can",
-    "can-print": "github:StoryUniverseStudio/can-print",
-    "aluminium": "github:StoryUniverseStudio/aluminium",
-    "rug": "github:StoryUniverseStudio/rug",
-    "backpack": "github:StoryUniverseStudio/backpack",
-    "cd-case": "github:StoryUniverseStudio/cd-case"
+    "zinc-plated-steel": "github:StoryUniverseStudio/zinc-plated-steel"
   },
   "parts": {
     "Alarm clock": "alarm-clock/Alarm clock",
@@ -159,7 +189,13 @@
     "Computer mouse": "computer-mouse/Computer mouse",
     "Computer tower": "computer-tower/Computer tower",
     "Power strip": "power-strip/Power strip",
-    "Drink can": "drink-can/Drink can"
+    "Drink can": "drink-can/Drink can",
+    "Mouse mat": "mouse-mat/Mouse mat",
+    "Stapler": "stapler/Stapler",
+    "Tape dispenser": "tape-dispenser/Tape dispenser",
+    "Scissors": "scissors/Scissors",
+    "Sticky notes": "sticky-notes/Sticky notes",
+    "Paper clip": "paper-clip/Paper clip"
   },
   "materials": {
     "Display window": "led-display/LED display",
@@ -227,7 +263,11 @@
     "Lemon-lime can print": "can-print/Can print",
     "Root beer can print": "can-print/Can print",
     "White can lettering": "can-print/Can print",
-    "Bright aluminium": "aluminium/Aluminium"
+    "Bright aluminium": "aluminium/Aluminium",
+    "Black foam rubber": "foam-rubber/Foam rubber",
+    "Navy cloth on foam": "foam-rubber/Foam rubber",
+    "Yellow note paper": "modern-paper/Modern paper",
+    "Sharpened steel": "steel/Sharpened steel"
   },
   "places": [
     {"name": "door", "at": [0.4585, "=-YN+0.014+0.0115", 0.008], "turn": [0, 0, "=3.141593-A"]},
@@ -659,8 +699,8 @@
     },
     {
       "name": "left notebook",
-      "at": ["=-(XE-0.274+-0.02)", "=YN-3.713+-0.18", 0.7622],
-      "turn": [0, 0, 1.870796],
+      "at": ["=-(XE-0.325+0)", "=YN-2.768+-0.416", 0.7628],
+      "turn": [0, 0, 1.670796],
       "scale": [1, 1, 1],
       "part": "Spiral notebook",
       "materials": {"Cover": "Red card", "Pages": "White paper", "Wire": "Zinc-plated steel"}
@@ -674,14 +714,14 @@
     },
     {
       "name": "left pen",
-      "at": ["=-(XE-0.274)", "=YN-3.713+-0.17", 0.7747],
-      "turn": [0, 0, 2.670796],
+      "at": ["=-(XE-0.325+-0.245)", "=YN-2.768+-0.02", 0.7622],
+      "turn": [0, 0, 1.45],
       "part": "Ballpoint pen",
       "materials": {"Barrel": "White plastic", "Colour": "Blue plastic", "Metal": "Zinc-plated steel"}
     },
     {
       "name": "left book 1",
-      "at": ["=-(XE-0.325)", "=YN-2.768+-0.415", 0.7622],
+      "at": ["=-(XE-0.325)", "=YN-2.768+-0.415", 0.7769],
       "turn": [0, 0, 1.670796],
       "part": "Hardback book",
       "settings": {"Thickness": 0.04, "Seed": 6},
@@ -689,7 +729,7 @@
     },
     {
       "name": "left book 2",
-      "at": ["=-(XE-0.325+0.01)", "=YN-2.768+-0.41", 0.8026],
+      "at": ["=-(XE-0.325+0.01)", "=YN-2.768+-0.41", 0.8173],
       "turn": [0, 0, 1.810796],
       "part": "Hardback book",
       "settings": {"Height": 0.235, "Width": 0.18, "Thickness": 0.03, "Seed": 7},
@@ -697,7 +737,7 @@
     },
     {
       "name": "left book 3",
-      "at": ["=-(XE-0.325)", "=YN-2.768+-0.42", 0.833],
+      "at": ["=-(XE-0.325)", "=YN-2.768+-0.42", 0.8477],
       "turn": [0, 0, 1.520796],
       "part": "Hardback book",
       "settings": {"Height": 0.21, "Width": 0.14, "Thickness": 0.024, "Seed": 8},
@@ -803,7 +843,7 @@
     },
     {
       "name": "right phone",
-      "at": ["=XE-0.325+-0.09", "=YN-2.768+0.165", 0.7622],
+      "at": ["=XE-0.325+0.064", "=YN-2.768+0.26", 0.7622],
       "turn": [0, 0, -1.770796],
       "part": "Flip phone",
       "settings": {"Open": 2.7},
@@ -884,7 +924,7 @@
     },
     {
       "name": "right keyboard",
-      "at": ["=XE-0.325+-0.215", "=YN-2.768+-0.15", 0.7622],
+      "at": ["=XE-0.325+-0.215", "=YN-2.768+-0.075", 0.7622],
       "x": [0, -1, 0],
       "y": [1, 0, 0],
       "part": "Computer keyboard",
@@ -893,7 +933,7 @@
     },
     {
       "name": "right mouse",
-      "at": ["=XE-0.325+-0.2", "=YN-2.768+-0.45", 0.7622],
+      "at": ["=XE-0.325+-0.2", "=YN-2.768+-0.45", "=0.7622+0.006*M"],
       "x": [0, 1, 0],
       "y": [-1, 0, 0],
       "part": "Computer mouse",
@@ -957,10 +997,10 @@
       "name": "right keyboard cable",
       "path": {
         "points": [
-          [[0.15, -0.14, 0.785], [0.15, -0.14, 0.785], [0.15, -0.1333333, 0.784]],
-          [[0.15, -0.12, 0.782], [0.15, -0.1262349, 0.7845632], [0.15, -0.1046927, 0.775707]],
-          [[0.19, -0.095, 0.7665], [0.1753075, -0.1023462, 0.7685202], [0.2158412, -0.08207941, 0.7629468]],
-          [[0.27, -0.06, 0.7655], [0.2526555, -0.08337738, 0.7655], [0.294827, -0.02653758, 0.7655]],
+          [[0.075, -0.14, 0.785], [0.075, -0.14, 0.785], [0.075, -0.13333, 0.784]],
+          [[0.075, -0.12, 0.782], [0.075, -0.12623, 0.78456], [0.075, -0.10469, 0.77571]],
+          [[0.115, -0.095, 0.7665], [0.10031, -0.10235, 0.76852], [0.14084, -0.08208, 0.76295]],
+          [[0.23, -0.06, 0.7655], [0.21266, -0.08338, 0.7655], [0.25483, -0.02654, 0.7655]],
           [[0.305, 0.06, 0.7655], [0.2956308, 0.01940037, 0.7655], [0.3156594, 0.1061909, 0.7655]],
           [[0.33, 0.2, 0.7655], [0.33, 0.1525951, 0.7655], [0.33, 0.2323335, 0.7655]],
           [[0.33, 0.297, 0.7658], [0.33, 0.2646665, 0.7658], [0.33, 0.3006763, 0.7658]],
@@ -987,21 +1027,28 @@
       "name": "right mouse cable",
       "path": {
         "points": [
-          [[0.45, -0.137, 0.7679], [0.45, -0.137, 0.7679], [0.45, -0.128, 0.7672667]],
-          [[0.45, -0.11, 0.766], [0.45, -0.1190209, 0.766158], [0.45, -0.07273754, 0.7653472]],
-          [[0.43, 0, 0.7655], [0.4383801, -0.03631378, 0.7655], [0.4183641, 0.05042206, 0.7655]],
-          [[0.39, 0.15, 0.7655], [0.4012256, 0.099485, 0.7655], [0.3812031, 0.1895861, 0.7655]],
-          [[0.37, 0.27, 0.7655], [0.37, 0.2294482, 0.7655], [0.37, 0.2790006, 0.7655]],
-          [[0.37, 0.297, 0.7658], [0.37, 0.2879995, 0.7658], [0.37, 0.3006763, 0.7658]],
-          [[0.37, 0.308, 0.765], [0.37, 0.3047035, 0.7666274], [0.37, 0.3105369, 0.7637476]],
-          [[0.37, 0.3128, 0.758], [0.37, 0.312199, 0.7607647], [0.37, 0.313933, 0.752788]],
-          [[0.37, 0.313, 0.742], [0.37, 0.313, 0.7473338], [0.37, 0.313, 0.6779774]],
-          [[0.365, 0.312, 0.55], [0.3691801, 0.3133376, 0.6138719], [0.3608393, 0.3106686, 0.4864239]],
-          [[0.345, 0.305, 0.36], [0.3535711, 0.3125144, 0.4226983], [0.3412958, 0.3017525, 0.3329038]],
-          [[0.3285, 0.28, 0.283], [0.3285, 0.299585, 0.3023624], [0.3285, 0.2648792, 0.268051]],
-          [[0.3285, 0.217, 0.273], [0.3285, 0.238144, 0.2752459], [0.3285, 0.2058955, 0.2718205]],
-          [[0.3285, 0.1835, 0.27275], [0.3285, 0.1946667, 0.2728333], [0.3285, 0.1835, 0.27275]]
+          [0.45, -0.137, "=0.7679+0.006*M"],
+          [0.4497, -0.122, "=0.7670+0.006*M"],
+          [0.444, -0.105, "=0.7660+0.006*M"],
+          [0.428, -0.084, "=0.7655+0.003*M"],
+          [0.396, -0.062, 0.7655],
+          [0.379, -0.03, 0.7655],
+          [0.374, 0.03, 0.7655],
+          [0.371, 0.12, 0.7655],
+          [0.37, 0.22, 0.7655],
+          [0.37, 0.285, 0.766],
+          [0.37, 0.305, 0.7685],
+          [0.37, 0.315, 0.759],
+          [0.37, 0.315, 0.735],
+          [0.367, 0.312, 0.6],
+          [0.355, 0.309, 0.43],
+          [0.338, 0.295, 0.315],
+          [0.3285, 0.255, 0.272],
+          [0.3285, 0.217, 0.2727],
+          [0.3285, 0.2, 0.27275],
+          [0.3285, 0.1835, 0.27275]
         ],
+        "smooth": true,
         "resolution": 12
       },
       "at": ["=XE-0.325", "=YN-2.768", 0],
@@ -1116,7 +1163,7 @@
     },
     {
       "name": "right highlighter",
-      "at": ["=XE-0.325+0.1", "=YN-2.768+0.155", 0.7622],
+      "at": ["=XE-0.325+-0.045", "=YN-2.768+0.39", 0.7793],
       "turn": [0, 0, -1.370796],
       "part": "Highlighter",
       "materials": {"Body": "Bright pink plastic", "Cap colour": "Bright pink plastic", "Tip": "Bright pink plastic"},
@@ -1249,7 +1296,7 @@
     },
     {
       "name": "right can",
-      "at": ["=XE-0.56", "=YN-2.61", 0.7622],
+      "at": ["=XE-0.56", "=YN-2.567", 0.7622],
       "turn": [0, 0, -1.2],
       "part": "Drink can",
       "open": true,
@@ -1356,6 +1403,263 @@
       "settings": {"Route": "Curve"},
       "materials": {"Cover": "Black soft plastic", "Metal": "Zinc-plated steel"},
       "show": "=B"
+    },
+    {
+      "name": "right mouse mat",
+      "at": ["=XE-0.325+-0.195", "=YN-2.768+-0.422", 0.7622],
+      "turn": [0, 0, -1.570796],
+      "part": "Mouse mat",
+      "settings": {"Width": 0.215, "Depth": 0.18},
+      "materials": {"Top": "Navy cloth on foam", "Base": "Black foam rubber"},
+      "show": "=M*(N-1)"
+    },
+    {
+      "name": "left stapler",
+      "at": ["=-(XE-0.325+-0.225)", "=YN-2.768+-0.452", 0.7622],
+      "turn": [0, 0, 1.5],
+      "part": "Stapler",
+      "settings": {},
+      "materials": {
+        "Body": "Black plastic",
+        "Metal": "Zinc-plated steel",
+        "Staples": "Zinc-plated steel",
+        "Pusher": "Black textured plastic",
+        "Pad": "Black foam rubber"
+      },
+      "show": "=O"
+    },
+    {
+      "name": "left sticky notes",
+      "at": ["=-(XE-0.325+-0.235)", "=YN-2.768+0.448", 0.7622],
+      "turn": [0, 0, 1.75],
+      "part": "Sticky notes",
+      "settings": {"Sheets": 70},
+      "materials": {"Paper": "Yellow note paper"},
+      "show": "=O"
+    },
+    {
+      "name": "left paper clip 1",
+      "at": ["=-(XE-0.325+-0.165)", "=YN-2.768+0.435", 0.7622],
+      "turn": [0, 0, 0.4],
+      "part": "Paper clip",
+      "settings": {"Seed": 1},
+      "materials": {"Wire": "Zinc-plated steel"},
+      "show": "=O"
+    },
+    {
+      "name": "left paper clip 2",
+      "at": ["=-(XE-0.325+-0.172)", "=YN-2.768+0.462", 0.7622],
+      "turn": [0, 0, 2.1],
+      "part": "Paper clip",
+      "settings": {"Seed": 2},
+      "materials": {"Wire": "Zinc-plated steel"},
+      "show": "=O"
+    },
+    {
+      "name": "left paper clip 3",
+      "at": ["=-(XE-0.325+-0.15)", "=YN-2.768+0.482", 0.7622],
+      "turn": [0, 0, 1.2],
+      "part": "Paper clip",
+      "settings": {"Seed": 3},
+      "materials": {"Wire": "Zinc-plated steel"},
+      "show": "=O"
+    },
+    {
+      "name": "right tape dispenser",
+      "at": ["=XE-0.325+0.047", "=YN-2.768+0.388", 0.7622],
+      "turn": [0, 0, 0.0],
+      "part": "Tape dispenser",
+      "settings": {},
+      "materials": {"Body": "Black plastic", "Hub": "Black textured plastic", "Tape": "Clear tape", "Cutter": "Sharpened steel", "Pad": "Black foam rubber"},
+      "show": "=O*(N-1)"
+    },
+    {
+      "name": "right scissors",
+      "at": ["=XE-0.215", "=YN-3.765", 0.7637],
+      "turn": [0, 0, 1.2],
+      "part": "Scissors",
+      "settings": {"Open": 0.25},
+      "materials": {"Blades": "Sharpened steel", "Handles": "Black plastic", "Pivot": "Zinc-plated steel"},
+      "show": "=O*(N-1)"
+    },
+    {
+      "name": "right speaker link",
+      "path": {
+        "points": [
+          [0.4442, 0.061, 0.7967],
+          [0.443, 0.073, 0.7955],
+          [0.438, 0.092, 0.78],
+          [0.43, 0.115, 0.7665],
+          [0.42, 0.17, 0.7637],
+          [0.408, 0.235, 0.7637],
+          [0.395, 0.276, 0.7655],
+          [0.372, 0.29, 0.7712],
+          [0.35, 0.291, 0.7718],
+          [0.328, 0.291, 0.7712],
+          [0.298, 0.291, 0.765],
+          [0.25, 0.291, 0.7637],
+          [0.1, 0.291, 0.7637],
+          [0, 0.291, 0.7637],
+          [-0.06, 0.283, 0.7637],
+          [-0.092, 0.25, 0.7637],
+          [-0.104, 0.19, 0.7637],
+          [-0.118, 0.13, 0.765],
+          [-0.136, 0.095, 0.779],
+          [-0.144, 0.073, 0.7955],
+          [-0.1452, 0.061, 0.7967]
+        ],
+        "smooth": true,
+        "resolution": 12
+      },
+      "at": ["=XE-0.325", "=YN-2.768", 0],
+      "x": [0, -1, 0],
+      "y": [1, 0, 0],
+      "part": "Computer cable",
+      "settings": {"Route": "Curve", "End": "Plain", "Thickness": 0.0026},
+      "materials": {"Cover": "Black soft plastic", "Metal": "Zinc-plated steel", "Insert": "White plastic"},
+      "show": "=E*(N-1)"
+    },
+    {
+      "name": "right sound lead",
+      "path": {
+        "points": [
+          [0.468, 0.0582, 0.7967],
+          [0.469, 0.072, 0.7955],
+          [0.474, 0.095, 0.78],
+          [0.476, 0.125, 0.766],
+          [0.473, 0.18, 0.7636],
+          [0.465, 0.25, 0.7636],
+          [0.458, 0.288, 0.765],
+          [0.456, 0.305, 0.7675],
+          [0.455, 0.3145, 0.758],
+          [0.455, 0.314, 0.735],
+          [0.452, 0.313, 0.6],
+          [0.44, 0.308, 0.42],
+          [0.425, 0.302, 0.325],
+          [0.402, 0.272, 0.278],
+          [0.378, 0.228, 0.266],
+          [0.36, 0.202, 0.276],
+          [0.349, 0.192, 0.288],
+          [0.347, 0.184, 0.289],
+          [0.347, 0.1755, 0.289]
+        ],
+        "smooth": true,
+        "resolution": 12
+      },
+      "at": ["=XE-0.325", "=YN-2.768", 0],
+      "x": [0, -1, 0],
+      "y": [1, 0, 0],
+      "part": "Computer cable",
+      "settings": {"Route": "Curve", "End": "Audio", "Thickness": 0.0028},
+      "materials": {"Cover": "Black soft plastic", "Metal": "Zinc-plated steel", "Insert": "White plastic"},
+      "show": "=E*(N-1)"
+    },
+    {
+      "name": "right speaker cord",
+      "path": {
+        "points": [
+          [0.4561, 0.0596, 0.8142],
+          [0.4565, 0.075, 0.8125],
+          [0.457, 0.1, 0.795],
+          [0.457, 0.125, 0.772],
+          [0.454, 0.16, 0.7646],
+          [0.444, 0.23, 0.7646],
+          [0.433, 0.285, 0.7655],
+          [0.431, 0.305, 0.7685],
+          [0.43, 0.315, 0.759],
+          [0.43, 0.315, 0.735],
+          [0.425, 0.3125, 0.5],
+          [0.41, 0.311, 0.3],
+          [0.36, 0.295, 0.205],
+          [0.3, 0.283, 0.185],
+          [0.23, 0.272, 0.19],
+          [0.185, 0.255, 0.175],
+          [0.1775, 0.246, 0.145],
+          [0.1775, 0.245, 0.12],
+          [0.1775, 0.245, 0.1],
+          [0.1775, 0.245, 0.0797]
+        ],
+        "smooth": true,
+        "resolution": 12
+      },
+      "at": ["=XE-0.325", "=YN-2.768", 0],
+      "x": [0, -1, 0],
+      "y": [1, 0, 0],
+      "part": "Power cord",
+      "settings": {"Route": "Curve", "Plug": "Straight", "Thickness": 0.0045},
+      "materials": {"Cover": "Black soft plastic", "Metal": "Zinc-plated steel"},
+      "show": "=E*(N-1)"
+    },
+    {
+      "name": "left printer cord",
+      "path": {
+        "points": [
+          [-0.919, 0.2445, 0.7952],
+          [-0.919, 0.262, 0.795],
+          [-0.918, 0.285, 0.789],
+          [-0.915, 0.306, 0.777],
+          [-0.911, 0.3155, 0.758],
+          [-0.908, 0.3155, 0.73],
+          [-0.902, 0.314, 0.66],
+          [-0.897, 0.311, 0.56],
+          [-0.895, 0.304, 0.5],
+          [-0.895, 0.302, 0.475],
+          [-0.895, 0.302, 0.46],
+          [-0.895, 0.302, 0.4455]
+        ],
+        "smooth": true,
+        "resolution": 12
+      },
+      "at": ["=-(XE-0.325)", "=YN-2.768", 0],
+      "x": [0, 1, 0],
+      "y": [-1, 0, 0],
+      "part": "Power cord",
+      "settings": {"Route": "Curve", "Start": "Round plug", "Plug": "Two pin", "Thickness": 0.005},
+      "materials": {"Cover": "Black soft plastic", "Metal": "Zinc-plated steel"},
+      "show": "=P"
+    },
+    {
+      "name": "left printer cable",
+      "path": {
+        "points": [
+          [-1.2647, 0.2555, 0.7962],
+          [-1.2647, 0.268, 0.796],
+          [-1.2647, 0.282, 0.792],
+          [-1.262, 0.296, 0.781],
+          [-1.245, 0.3, 0.769],
+          [-1.215, 0.292, 0.7645],
+          [-1.12, 0.287, 0.7643],
+          [-1.0, 0.286, 0.7643],
+          [-0.9, 0.288, 0.7643],
+          [-0.845, 0.29, 0.766],
+          [-0.815, 0.29, 0.7712],
+          [-0.8, 0.29, 0.7718],
+          [-0.78, 0.29, 0.7705],
+          [-0.75, 0.289, 0.765],
+          [-0.64, 0.287, 0.7643],
+          [-0.52, 0.284, 0.7643],
+          [-0.43, 0.268, 0.7643],
+          [-0.36, 0.232, 0.7643],
+          [-0.31, 0.18, 0.7643],
+          [-0.293, 0.13, 0.7643],
+          [-0.2925, 0.075, 0.7646],
+          [-0.2925, 0.045, 0.768],
+          [-0.289, 0.022, 0.775],
+          [-0.279, 0.01, 0.7778],
+          [-0.262, 0.0067, 0.7778],
+          [-0.247, 0.0055, 0.778],
+          [-0.2321, 0.005, 0.778]
+        ],
+        "smooth": true,
+        "resolution": 12
+      },
+      "at": ["=-(XE-0.325)", "=YN-2.768", 0],
+      "x": [0, 1, 0],
+      "y": [-1, 0, 0],
+      "part": "Computer cable",
+      "settings": {"Route": "Curve", "Start": "USB square", "End": "USB", "Thickness": 0.0042},
+      "materials": {"Cover": "Black soft plastic", "Metal": "Zinc-plated steel", "Insert": "White plastic"},
+      "show": "=P"
     }
   ],
   "assemblies": [
@@ -1404,7 +1708,15 @@
       "settings": {"Left number": "=I+12-12*floor((I+11)/12)", "Right number": "=J", "Power cord": 0},
       "show": "=B"
     },
-    {"name": "rug", "from": "rug/Rug", "at": [0, "=YN-1.79", 0.0012], "x": [0, 1, 0], "y": [-1, 0, 0], "show": "=U", "settings": {"Solid pile": "=SR"}},
+    {
+      "name": "rug",
+      "from": "rug/Rug",
+      "at": [0, "=YN-1.79", 0.0012],
+      "x": [0, 1, 0],
+      "y": [-1, 0, 0],
+      "show": "=U",
+      "settings": {"Solid pile": "=SR"}
+    },
     {
       "name": "left backpack",
       "from": "backpack/Backpack",
@@ -1436,6 +1748,22 @@
       "turn": [0, 0, -1.3],
       "settings": {"Cover": 2},
       "show": "=N-1"
+    },
+    {
+      "name": "left printer",
+      "from": "printer/Printer",
+      "at": ["=-(XE-0.2)", "=YN-3.862", 0.7622],
+      "turn": [0, 0, 1.570796],
+      "settings": {"Power cord": 0, "USB cable": 0},
+      "show": "=P"
+    },
+    {
+      "name": "right speakers",
+      "from": "desktop-speakers/Desktop speakers",
+      "at": ["=XE-0.32", "=YN-2.9175", 0.7622],
+      "turn": [0, 0, -1.570796],
+      "settings": {"Apart": 0.6, "Cables": 0},
+      "show": "=E*(N-1)"
     }
   ],
   "ready_made": [{"name": "Dorm room"}, {"name": "Dorm room half furnished", "settings": {"People": 1, "Wall colour": 1, "Floor colour": 1, "Blind tilt": 0.0}}]

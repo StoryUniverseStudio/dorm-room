@@ -4,11 +4,11 @@ An adjustable, fully furnished college dorm room for Blender, as it might have l
 
 ![A dorm room with two beds, desks, computers, lamps and posters, with light coming through the blinds](images/preview.jpg)
 
-- **For one person or two:** beds, bedding, desks, chairs, dressers, wardrobes a shared fridge and a microwave
-- **Lived in:** a laptop, a desktop computer, a webcam, phones, a music player, books, notebooks, pens, highlighters, mugs, lamps, bins and posters
+- **For one person or two:** beds, bedding, desks, chairs, dressers, wardrobes, a shared fridge and a microwave
+- **Lived in:** a laptop, a desktop computer with speakers and a mouse mat, a printer, a webcam, phones, a music player, books, notebooks, stationery, mugs, lamps, bins and posters
 - **The room is adjustable:** width, length, height and colours, and the furniture stays against the walls
 - **Things move:** the door on its hinges, the window and the blind
-- **Plugged in:** the lamps, the computers and the webcam have cords and cables that really connect
+- **Plugged in:** the lamps, computers, printer, speakers and webcam have cords and cables that really connect
 - **Every piece is separate,** so you can move, change or delete any of them
 - **Three detail levels:** for 4K close-ups, normal shots and backgrounds, built when you need them
 - **CC0:** free for anything, with no credit needed
@@ -49,6 +49,10 @@ Open `Dorm room.blend`, select the **Dorm room** empty and change its custom pro
 | Alarm clock | A clock radio on the left dresser | 0 off, 1 on |
 | Clock hour, Clock minute | The time on the clock and the microwave. 13 shows 1, with the PM light on the clock | 0 to 23, 0 to 59 |
 | Microwave | On top of the fridge. The mug and cans move down when it's off | 0 off, 1 on |
+| Printer | On the left dresser, joined to the laptop | 0 off, 1 on |
+| Speakers | On each side of the monitor on the right desk | 0 off, 1 on |
+| Mouse mat | On the right desk | 0 off, 1 on |
+| Stationery | A stapler, sticky notes and paper clips on the left. Sticky tape and scissors on the right | 0 off, 1 on |
 | Rug | Between the beds | 0 off, 1 on |
 | Solid rug | Solid tufts on the rug, for exports that can't use hair strands. They add 8 million faces at Hero | 0 off, 1 on |
 
@@ -61,15 +65,15 @@ Open `Dorm room.blend`, select the **Dorm room** empty and change its custom pro
 
 ![Close-up of the desk](images/desk.jpg)
 
-![A desktop computer with a CRT monitor on the other desk](images/computer.jpg)
+![A desktop computer on the other desk, with speakers and a mouse mat](images/computer.jpg)
 
-![A music player and earphones on a dresser](images/player.jpg)
+![A music player, earphones and scissors on a dresser](images/player.jpg)
 
-![An alarm clock with red digits on the left dresser](images/clock.jpg)
+![The printer and an alarm clock on the left dresser](images/clock.jpg)
 
 ![A white microwave on the mini fridge, under the window](images/microwave.jpg)
 
-![CD cases, an alarm clock and a can of cola on the left side](images/clutter.jpg)
+![The printer, an alarm clock, CD cases, books and a stapler on the left side](images/clutter.jpg)
 
 ![Close-up of the bed](images/bed.jpg)
 
@@ -89,14 +93,14 @@ It isn't a copy of a real room. The vinyl tile floor and painted block walls are
 | Mirror | [Framed mirror](https://github.com/StoryUniverseStudio/framed-mirror) |
 | Window | [Sliding window](https://github.com/StoryUniverseStudio/sliding-window) and [Mini blind](https://github.com/StoryUniverseStudio/mini-blind) |
 | Lights and sockets | [Ceiling light](https://github.com/StoryUniverseStudio/ceiling-light), [Desk lamp](https://github.com/StoryUniverseStudio/desk-lamp) and [Wall plate](https://github.com/StoryUniverseStudio/wall-plate) |
-| Computers | [CRT monitor](https://github.com/StoryUniverseStudio/crt-monitor), [Computer tower](https://github.com/StoryUniverseStudio/computer-tower), [Computer keyboard](https://github.com/StoryUniverseStudio/computer-keyboard) and [Computer mouse](https://github.com/StoryUniverseStudio/computer-mouse) |
+| Computers | [CRT monitor](https://github.com/StoryUniverseStudio/crt-monitor), [Computer tower](https://github.com/StoryUniverseStudio/computer-tower), [Computer keyboard](https://github.com/StoryUniverseStudio/computer-keyboard), [Computer mouse](https://github.com/StoryUniverseStudio/computer-mouse), [Mouse mat](https://github.com/StoryUniverseStudio/mouse-mat), [Desktop speakers](https://github.com/StoryUniverseStudio/desktop-speakers) and [Printer](https://github.com/StoryUniverseStudio/printer) |
 | Electronics | [Laptop](https://github.com/StoryUniverseStudio/laptop), [Power adapter](https://github.com/StoryUniverseStudio/power-adapter), [Webcam](https://github.com/StoryUniverseStudio/webcam), [Flip phone](https://github.com/StoryUniverseStudio/flip-phone), [Music player](https://github.com/StoryUniverseStudio/music-player), [Earphones](https://github.com/StoryUniverseStudio/earphones) and [Alarm clock](https://github.com/StoryUniverseStudio/alarm-clock) |
 | Cords | [Power cord](https://github.com/StoryUniverseStudio/power-cord), [Computer cable](https://github.com/StoryUniverseStudio/computer-cable) and [Power strip](https://github.com/StoryUniverseStudio/power-strip) |
-| Books and stationery | [Hardback book](https://github.com/StoryUniverseStudio/hardback-book), [Spiral notebook](https://github.com/StoryUniverseStudio/spiral-notebook), [Pencil](https://github.com/StoryUniverseStudio/pencil), [Ballpoint pen](https://github.com/StoryUniverseStudio/ballpoint-pen) and [Highlighter](https://github.com/StoryUniverseStudio/highlighter) |
+| Books and stationery | [Hardback book](https://github.com/StoryUniverseStudio/hardback-book), [Spiral notebook](https://github.com/StoryUniverseStudio/spiral-notebook), [Pencil](https://github.com/StoryUniverseStudio/pencil), [Ballpoint pen](https://github.com/StoryUniverseStudio/ballpoint-pen), [Highlighter](https://github.com/StoryUniverseStudio/highlighter), [Stapler](https://github.com/StoryUniverseStudio/stapler), [Tape dispenser](https://github.com/StoryUniverseStudio/tape-dispenser), [Scissors](https://github.com/StoryUniverseStudio/scissors), [Sticky notes](https://github.com/StoryUniverseStudio/sticky-notes) and [Paper clip](https://github.com/StoryUniverseStudio/paper-clip) |
 | Rug and backpacks | [Rug](https://github.com/StoryUniverseStudio/rug) and [Backpack](https://github.com/StoryUniverseStudio/backpack) |
 | Drinks and music | [Drink can](https://github.com/StoryUniverseStudio/drink-can) and [CD case](https://github.com/StoryUniverseStudio/cd-case) |
 | Other things | [Mug](https://github.com/StoryUniverseStudio/mug), [Wastebasket](https://github.com/StoryUniverseStudio/wastebasket) and [Poster](https://github.com/StoryUniverseStudio/poster) |
-| Materials | [Aluminium](https://github.com/StoryUniverseStudio/aluminium), [Book cover](https://github.com/StoryUniverseStudio/book-cover), [Can print](https://github.com/StoryUniverseStudio/can-print), [Ceiling tile](https://github.com/StoryUniverseStudio/ceiling-tile), [Coated fabric](https://github.com/StoryUniverseStudio/coated-fabric), [Cotton fabric](https://github.com/StoryUniverseStudio/cotton-fabric), [Frost](https://github.com/StoryUniverseStudio/frost), [Glazed ceramic](https://github.com/StoryUniverseStudio/glazed-ceramic), [Laminate](https://github.com/StoryUniverseStudio/laminate), [LED display](https://github.com/StoryUniverseStudio/led-display), [Light cover](https://github.com/StoryUniverseStudio/light-cover), [Modern paper](https://github.com/StoryUniverseStudio/modern-paper), [Plastic](https://github.com/StoryUniverseStudio/plastic), [Poster art](https://github.com/StoryUniverseStudio/poster-art), [Powder coat](https://github.com/StoryUniverseStudio/powder-coat), [Screen](https://github.com/StoryUniverseStudio/screen), [Sticky tape](https://github.com/StoryUniverseStudio/sticky-tape), [Upholstery fabric](https://github.com/StoryUniverseStudio/upholstery-fabric), [Vinyl tile](https://github.com/StoryUniverseStudio/vinyl-tile), [Wall paint](https://github.com/StoryUniverseStudio/wall-paint), [Window glass](https://github.com/StoryUniverseStudio/window-glass), [Varnished oak](https://github.com/StoryUniverseStudio/wood-oak-varnished), [Pine wood](https://github.com/StoryUniverseStudio/wood-pine) and [Zinc-plated steel](https://github.com/StoryUniverseStudio/zinc-plated-steel) |
+| Materials | [Aluminium](https://github.com/StoryUniverseStudio/aluminium), [Book cover](https://github.com/StoryUniverseStudio/book-cover), [Can print](https://github.com/StoryUniverseStudio/can-print), [Ceiling tile](https://github.com/StoryUniverseStudio/ceiling-tile), [Coated fabric](https://github.com/StoryUniverseStudio/coated-fabric), [Cotton fabric](https://github.com/StoryUniverseStudio/cotton-fabric), [Foam rubber](https://github.com/StoryUniverseStudio/foam-rubber), [Frost](https://github.com/StoryUniverseStudio/frost), [Glazed ceramic](https://github.com/StoryUniverseStudio/glazed-ceramic), [Laminate](https://github.com/StoryUniverseStudio/laminate), [LED display](https://github.com/StoryUniverseStudio/led-display), [Light cover](https://github.com/StoryUniverseStudio/light-cover), [Modern paper](https://github.com/StoryUniverseStudio/modern-paper), [Plastic](https://github.com/StoryUniverseStudio/plastic), [Poster art](https://github.com/StoryUniverseStudio/poster-art), [Powder coat](https://github.com/StoryUniverseStudio/powder-coat), [Screen](https://github.com/StoryUniverseStudio/screen), [Sharpened steel](https://github.com/StoryUniverseStudio/steel), [Sticky tape](https://github.com/StoryUniverseStudio/sticky-tape), [Upholstery fabric](https://github.com/StoryUniverseStudio/upholstery-fabric), [Vinyl tile](https://github.com/StoryUniverseStudio/vinyl-tile), [Wall paint](https://github.com/StoryUniverseStudio/wall-paint), [Window glass](https://github.com/StoryUniverseStudio/window-glass), [Varnished oak](https://github.com/StoryUniverseStudio/wood-oak-varnished), [Pine wood](https://github.com/StoryUniverseStudio/wood-pine) and [Zinc-plated steel](https://github.com/StoryUniverseStudio/zinc-plated-steel) |
 
 ## Rebuilding it
 
@@ -113,7 +117,7 @@ These are plain meshes that can't be adjusted, for finished scenes. They aren't 
 
 | Room | What's different | Faces: Hero, Standard, Background |
 |---|---|---|
-| Dorm room | For two, with cream walls | 14.5 million, 2.5 million, 240,000 |
+| Dorm room | For two, with cream walls | 15.3 million, 2.6 million, 250,000 |
 | Dorm room half furnished | For one, with white walls and a grey floor | 8.0 million, 1.4 million, 150,000 |
 
 The rug's pile adds up to 1.2 million strands.
@@ -139,6 +143,7 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 
 ## Versions
 
+- **2.10.0:** added a printer, a pair of speakers, a mouse mat and stationery. Each has its own setting, and 0 leaves it out. To make room, the red notebook is now under the left books, and the keyboard, phone, can, pen and a highlighter have moved a little
 - **2.9.2:** at Background, the window, rug and posters now match Hero. Hero and Standard are the same as before
 - **2.9.1:** uses the newest Dorm bed. It looks and works the same as before
 - **2.9.0:** added **Solid rug**. The room is the same as before until you turn it on
