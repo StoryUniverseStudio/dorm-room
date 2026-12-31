@@ -139,6 +139,7 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 
 ## Versions
 
+- **2.9.1:** uses the newest Dorm bed. It looks and works the same as before
 - **2.9.0:** added **Solid rug**. The room is the same as before until you turn it on
 - **2.8.0:** the left backpack is partly open, and the right one lies on its back with its straps loose. Nothing else has changed
 - **2.7.0:** added a rug between the beds, a backpack on each side, four drink cans and four CD cases. **Rug** at 0 leaves the rug out. Nothing else has changed
