@@ -1404,13 +1404,19 @@
       "show": "=B"
     },
     {"name": "rug", "from": "rug/Rug", "at": [0, "=YN-1.79", 0.0012], "x": [0, 1, 0], "y": [-1, 0, 0], "show": "=U"},
-    {"name": "left backpack", "from": "backpack/Backpack", "at": ["=-(XE-0.635)", "=YN-3.7", 0.004], "turn": [-0.05, 0, 1.570796]},
+    {
+      "name": "left backpack",
+      "from": "backpack/Backpack",
+      "at": ["=-(XE-0.635)", "=YN-3.7", 0.0015],
+      "turn": [-0.05, 0, 1.570796],
+      "settings": {"Main open": 0.85, "Strap length": 0.18}
+    },
     {
       "name": "right backpack",
       "from": "backpack/Backpack",
-      "at": ["=XE-0.635", "=YN-3.82", 0.004],
-      "turn": [-0.05, 0, -1.570796],
-      "settings": {"Colour": 1, "Suede base": 0, "Fullness": 0.2, "Slouch": 0.8},
+      "at": ["=XE-0.94", "=YN-3.86", 0],
+      "turn": [0, 0, 2.0],
+      "settings": {"Colour": 1, "Suede base": 0, "Fullness": 0.35, "Position": 1, "Strap length": 0.2},
       "show": "=N-1"
     },
     {"name": "left CD case 1", "from": "cd-case/CD case", "at": ["=-(XE-0.43)", "=YN-3.44", 0.7622], "turn": [0, 0, 1.62], "settings": {"Cover": 0}},

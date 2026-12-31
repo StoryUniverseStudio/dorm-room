@@ -29,7 +29,7 @@ It's 3.66 × 5.18 m (12 × 17 ft) and 2.44 m (8 ft) high. Move or turn it with i
 
 ![Looking back towards the door](images/door.jpg)
 
-![The left side, with a laptop on the desk](images/left.jpg)
+![The left side, with a laptop on the desk and an open backpack on the floor](images/left.jpg)
 
 ## Changing it
 
@@ -56,7 +56,7 @@ Open `Dorm room.blend`, select the **Dorm room** empty and change its custom pro
 - **There's nothing outside the window.**
 - **The ready-made rooms can't be resized.** Use `Dorm room.blend` for that.
 
-![The right side, with a striped comforter](images/right.jpg)
+![The right side, with a striped comforter and a backpack lying on its back](images/right.jpg)
 
 ![Close-up of the desk](images/desk.jpg)
 
@@ -112,8 +112,8 @@ These are plain meshes that can't be adjusted, for finished scenes. They aren't 
 
 | Room | What's different | Faces: Hero, Standard, Background |
 |---|---|---|
-| Dorm room | For two, with cream walls | 14.3 million, 2.5 million, 220,000 |
-| Dorm room half furnished | For one, with white walls and a grey floor | 7.8 million, 1.4 million, 130,000 |
+| Dorm room | For two, with cream walls | 14.5 million, 2.5 million, 220,000 |
+| Dorm room half furnished | For one, with white walls and a grey floor | 8.0 million, 1.4 million, 130,000 |
 
 The rug's pile adds up to 1.2 million strands.
 
@@ -138,6 +138,7 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 
 ## Versions
 
+- **2.8.0:** the left backpack is partly open, and the right one lies on its back with its straps loose. Nothing else has changed
 - **2.7.0:** added a rug between the beds, a backpack on each side, four drink cans and four CD cases. **Rug** at 0 leaves the rug out. Nothing else has changed
 - **2.6.0:** the two ceiling lights now have real tubes and sockets behind a milky cover, and are 20 mm longer. Nothing else has changed
 - **2.5.0:** added a microwave on the fridge, plugged into a new wall socket beside it. The mug that was on the fridge is now on the microwave. **Microwave** at 0 leaves it out and puts the mug back. Nothing else has changed
