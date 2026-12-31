@@ -46,6 +46,8 @@ Open `Dorm room.blend`, select the **Dorm room** empty and change its custom pro
 | Wall colour | The paint on the blocks | 0 cream, 1 white, 2 pale blue, 3 pale yellow |
 | Floor colour | The floor tiles | 0 beige, 1 grey, 2 white |
 | Door mirror | A long mirror on the inside of the door | 0 off, 1 on |
+| Alarm clock | A clock radio on the left dresser | 0 off, 1 on |
+| Clock hour, Clock minute | The time it shows. 13 shows 1 with the PM light on | 0 to 23, 0 to 59 |
 
 - **The furniture has fixed shapes here.** To open a drawer or change a colour, use the adjustable file from that furniture's own repository.
 - **To move a cord,** edit the points of its curve in `Dorm room.blend`.
@@ -59,6 +61,8 @@ Open `Dorm room.blend`, select the **Dorm room** empty and change its custom pro
 ![A desktop computer with a CRT monitor on the other desk](images/computer.jpg)
 
 ![A music player and earphones on a dresser](images/player.jpg)
+
+![An alarm clock with red digits on the left dresser](images/clock.jpg)
 
 ![Close-up of the bed](images/bed.jpg)
 
@@ -79,11 +83,11 @@ It isn't a copy of a real room. The vinyl tile floor and painted block walls are
 | Window | [Sliding window](https://github.com/StoryUniverseStudio/sliding-window) and [Mini blind](https://github.com/StoryUniverseStudio/mini-blind) |
 | Lights and sockets | [Ceiling light](https://github.com/StoryUniverseStudio/ceiling-light), [Desk lamp](https://github.com/StoryUniverseStudio/desk-lamp) and [Wall plate](https://github.com/StoryUniverseStudio/wall-plate) |
 | Computers | [CRT monitor](https://github.com/StoryUniverseStudio/crt-monitor), [Computer tower](https://github.com/StoryUniverseStudio/computer-tower), [Computer keyboard](https://github.com/StoryUniverseStudio/computer-keyboard) and [Computer mouse](https://github.com/StoryUniverseStudio/computer-mouse) |
-| Electronics | [Laptop](https://github.com/StoryUniverseStudio/laptop), [Power adapter](https://github.com/StoryUniverseStudio/power-adapter), [Webcam](https://github.com/StoryUniverseStudio/webcam), [Flip phone](https://github.com/StoryUniverseStudio/flip-phone), [Music player](https://github.com/StoryUniverseStudio/music-player) and [Earphones](https://github.com/StoryUniverseStudio/earphones) |
+| Electronics | [Laptop](https://github.com/StoryUniverseStudio/laptop), [Power adapter](https://github.com/StoryUniverseStudio/power-adapter), [Webcam](https://github.com/StoryUniverseStudio/webcam), [Flip phone](https://github.com/StoryUniverseStudio/flip-phone), [Music player](https://github.com/StoryUniverseStudio/music-player), [Earphones](https://github.com/StoryUniverseStudio/earphones) and [Alarm clock](https://github.com/StoryUniverseStudio/alarm-clock) |
 | Cords | [Power cord](https://github.com/StoryUniverseStudio/power-cord), [Computer cable](https://github.com/StoryUniverseStudio/computer-cable) and [Power strip](https://github.com/StoryUniverseStudio/power-strip) |
 | Books and stationery | [Hardback book](https://github.com/StoryUniverseStudio/hardback-book), [Spiral notebook](https://github.com/StoryUniverseStudio/spiral-notebook), [Pencil](https://github.com/StoryUniverseStudio/pencil), [Ballpoint pen](https://github.com/StoryUniverseStudio/ballpoint-pen) and [Highlighter](https://github.com/StoryUniverseStudio/highlighter) |
 | Other things | [Mug](https://github.com/StoryUniverseStudio/mug), [Wastebasket](https://github.com/StoryUniverseStudio/wastebasket) and [Poster](https://github.com/StoryUniverseStudio/poster) |
-| Materials | [Book cover](https://github.com/StoryUniverseStudio/book-cover), [Ceiling tile](https://github.com/StoryUniverseStudio/ceiling-tile), [Coated fabric](https://github.com/StoryUniverseStudio/coated-fabric), [Cotton fabric](https://github.com/StoryUniverseStudio/cotton-fabric), [Frost](https://github.com/StoryUniverseStudio/frost), [Glazed ceramic](https://github.com/StoryUniverseStudio/glazed-ceramic), [Laminate](https://github.com/StoryUniverseStudio/laminate), [Light cover](https://github.com/StoryUniverseStudio/light-cover), [Modern paper](https://github.com/StoryUniverseStudio/modern-paper), [Plastic](https://github.com/StoryUniverseStudio/plastic), [Poster art](https://github.com/StoryUniverseStudio/poster-art), [Powder coat](https://github.com/StoryUniverseStudio/powder-coat), [Screen](https://github.com/StoryUniverseStudio/screen), [Sticky tape](https://github.com/StoryUniverseStudio/sticky-tape), [Upholstery fabric](https://github.com/StoryUniverseStudio/upholstery-fabric), [Vinyl tile](https://github.com/StoryUniverseStudio/vinyl-tile), [Wall paint](https://github.com/StoryUniverseStudio/wall-paint), [Window glass](https://github.com/StoryUniverseStudio/window-glass), [Varnished oak](https://github.com/StoryUniverseStudio/wood-oak-varnished), [Pine wood](https://github.com/StoryUniverseStudio/wood-pine) and [Zinc-plated steel](https://github.com/StoryUniverseStudio/zinc-plated-steel) |
+| Materials | [Book cover](https://github.com/StoryUniverseStudio/book-cover), [Ceiling tile](https://github.com/StoryUniverseStudio/ceiling-tile), [Coated fabric](https://github.com/StoryUniverseStudio/coated-fabric), [Cotton fabric](https://github.com/StoryUniverseStudio/cotton-fabric), [Frost](https://github.com/StoryUniverseStudio/frost), [Glazed ceramic](https://github.com/StoryUniverseStudio/glazed-ceramic), [Laminate](https://github.com/StoryUniverseStudio/laminate), [LED display](https://github.com/StoryUniverseStudio/led-display), [Light cover](https://github.com/StoryUniverseStudio/light-cover), [Modern paper](https://github.com/StoryUniverseStudio/modern-paper), [Plastic](https://github.com/StoryUniverseStudio/plastic), [Poster art](https://github.com/StoryUniverseStudio/poster-art), [Powder coat](https://github.com/StoryUniverseStudio/powder-coat), [Screen](https://github.com/StoryUniverseStudio/screen), [Sticky tape](https://github.com/StoryUniverseStudio/sticky-tape), [Upholstery fabric](https://github.com/StoryUniverseStudio/upholstery-fabric), [Vinyl tile](https://github.com/StoryUniverseStudio/vinyl-tile), [Wall paint](https://github.com/StoryUniverseStudio/wall-paint), [Window glass](https://github.com/StoryUniverseStudio/window-glass), [Varnished oak](https://github.com/StoryUniverseStudio/wood-oak-varnished), [Pine wood](https://github.com/StoryUniverseStudio/wood-pine) and [Zinc-plated steel](https://github.com/StoryUniverseStudio/zinc-plated-steel) |
 
 ## Rebuilding it
 
@@ -124,6 +128,7 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 
 ## Versions
 
+- **2.4.0:** added a clock radio on the left dresser, plugged into a new wall socket behind it. **Clock hour** and **Clock minute** set the time, and **Alarm clock** at 0 leaves it out. Nothing else has changed
 - **2.3.0:** added a long mirror on the inside of the door, which swings with it. To leave it out, set the new **Door mirror** setting to 0. Nothing else has changed
 - **2.2.0:** the window can now slide open in ready-made versions, and the dial on the fridge can turn. The recipe says that the blind stays as it was made. In the adjustable file, it looks and works the same as before
 - **2.1.1:** now lists Mattress 1.0.1 and Bedding 2.1.1. The Blender files are the same

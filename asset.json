@@ -4,7 +4,7 @@
   "name": "dorm-room",
   "title": "Dorm room",
   "description": "An adjustable, fully furnished college dorm room for Blender, as it might have looked in about 2005.",
-  "version": "2.3.0",
+  "version": "2.4.0",
   "type": "assembly",
   "license": "CC0-1.0",
   "repository": "https://github.com/StoryUniverseStudio/dorm-room",
@@ -13,6 +13,7 @@
   "blender": {"tested": "5.3"},
   "dependencies": {
     "open": {
+      "StoryUniverseStudio/alarm-clock": "1.0.1",
       "StoryUniverseStudio/ballpoint-pen": "1.1.0",
       "StoryUniverseStudio/bedding": "2.1.2",
       "StoryUniverseStudio/block-wall": "1.1.0",
@@ -43,6 +44,7 @@
       "StoryUniverseStudio/highlighter": "1.1.0",
       "StoryUniverseStudio/laminate": "1.0.1",
       "StoryUniverseStudio/laptop": "1.1.0",
+      "StoryUniverseStudio/led-display": "1.0.0",
       "StoryUniverseStudio/lever-handle": "1.1.0",
       "StoryUniverseStudio/light-cover": "1.0.1",
       "StoryUniverseStudio/mattress": "1.1.0",
@@ -75,6 +77,7 @@
       "StoryUniverseStudio/zinc-plated-steel": "1.0.1"
     },
     "build": {
+      "StoryUniverseStudio/alarm-clock": "1.0.1",
       "StoryUniverseStudio/asset-format": "1.7.2",
       "StoryUniverseStudio/ballpoint-pen": "1.1.0",
       "StoryUniverseStudio/bedding": "2.1.2",
@@ -106,6 +109,7 @@
       "StoryUniverseStudio/highlighter": "1.1.0",
       "StoryUniverseStudio/laminate": "1.0.1",
       "StoryUniverseStudio/laptop": "1.1.0",
+      "StoryUniverseStudio/led-display": "1.0.0",
       "StoryUniverseStudio/lever-handle": "1.1.0",
       "StoryUniverseStudio/light-cover": "1.0.1",
       "StoryUniverseStudio/mattress": "1.1.0",
@@ -205,6 +209,17 @@
             "choices": ["Off", "On"],
             "description": "On the inside of the door. 0 off, 1 on"
           },
+          {
+            "name": "Alarm clock",
+            "type": "integer",
+            "default": 1,
+            "min": 0,
+            "max": 1,
+            "choices": ["Off", "On"],
+            "description": "On the left dresser. 0 off, 1 on"
+          },
+          {"name": "Clock hour", "type": "integer", "default": 10, "min": 0, "max": 23, "description": "13 shows 1 with the PM light on"},
+          {"name": "Clock minute", "type": "integer", "default": 28, "min": 0, "max": 59},
           {"name": "Shown", "type": "integer", "default": 1, "min": 0, "max": 1, "description": "0 hides all of it"}
         ]
       }
