@@ -10,14 +10,45 @@
     {"name": "Window open", "as": "S", "default": 0.0, "min": 0, "max": 1, "unit": "share", "motion": true},
     {"name": "Blind lowered", "as": "L", "default": 1.0, "min": 0, "max": 1, "unit": "share", "motion_lost": true},
     {"name": "Blind tilt", "as": "T", "default": 0.35, "min": -1.35, "max": 1.35, "unit": "rad", "motion_lost": true},
-    {"name": "People", "as": "N", "default": 2, "min": 1, "max": 2, "about": "Where the furniture is", "choices": [{"value": 1, "name": "Left side"}, {"value": 2, "name": "Both sides"}]},
-    {"name": "Wall colour", "as": "C", "default": 0, "min": 0, "max": 3, "choices": [{"value": 0, "name": "Cream"}, {"value": 1, "name": "White"}, {"value": 2, "name": "Pale blue"}, {"value": 3, "name": "Pale yellow"}]},
-    {"name": "Floor colour", "as": "F", "default": 0, "min": 0, "max": 2, "choices": [{"value": 0, "name": "Beige"}, {"value": 1, "name": "Grey"}, {"value": 2, "name": "White"}]},
+    {
+      "name": "People",
+      "as": "N",
+      "default": 2,
+      "min": 1,
+      "max": 2,
+      "about": "Where the furniture is",
+      "choices": [{"value": 1, "name": "Left side"}, {"value": 2, "name": "Both sides"}]
+    },
+    {
+      "name": "Wall colour",
+      "as": "C",
+      "default": 0,
+      "min": 0,
+      "max": 3,
+      "choices": [{"value": 0, "name": "Cream"}, {"value": 1, "name": "White"}, {"value": 2, "name": "Pale blue"}, {"value": 3, "name": "Pale yellow"}]
+    },
+    {
+      "name": "Floor colour",
+      "as": "F",
+      "default": 0,
+      "min": 0,
+      "max": 2,
+      "choices": [{"value": 0, "name": "Beige"}, {"value": 1, "name": "Grey"}, {"value": 2, "name": "White"}]
+    },
     {"name": "Door mirror", "as": "G", "default": 1, "min": 0, "max": 1, "on_off": true, "about": "On the inside of the door"},
     {"name": "Alarm clock", "as": "K", "default": 1, "min": 0, "max": 1, "on_off": true, "about": "On the left dresser"},
     {"name": "Clock hour", "as": "I", "default": 10, "min": 0, "max": 23, "about": "13 shows 1 with the PM light on"},
     {"name": "Clock minute", "as": "J", "default": 28, "min": 0, "max": 59},
-    {"name": "Microwave", "as": "B", "default": 1, "min": 0, "max": 1, "on_off": true, "about": "On the mini-fridge. It shows the same time as the alarm clock"}
+    {
+      "name": "Microwave",
+      "as": "B",
+      "default": 1,
+      "min": 0,
+      "max": 1,
+      "on_off": true,
+      "about": "On the mini-fridge. It shows the same time as the alarm clock"
+    },
+    {"name": "Rug", "as": "U", "default": 1, "min": 0, "max": 1, "about": "Between the beds", "on_off": true}
   ],
   "worked_out": {"YN": "=D/2", "XE": "=W/2"},
   "uses": {
@@ -83,7 +114,13 @@
     "webcam": "github:StoryUniverseStudio/webcam",
     "window-glass": "github:StoryUniverseStudio/window-glass",
     "wood-pine": "github:StoryUniverseStudio/wood-pine",
-    "zinc-plated-steel": "github:StoryUniverseStudio/zinc-plated-steel"
+    "zinc-plated-steel": "github:StoryUniverseStudio/zinc-plated-steel",
+    "drink-can": "github:StoryUniverseStudio/drink-can",
+    "can-print": "github:StoryUniverseStudio/can-print",
+    "aluminium": "github:StoryUniverseStudio/aluminium",
+    "rug": "github:StoryUniverseStudio/rug",
+    "backpack": "github:StoryUniverseStudio/backpack",
+    "cd-case": "github:StoryUniverseStudio/cd-case"
   },
   "parts": {
     "Alarm clock": "alarm-clock/Alarm clock",
@@ -120,7 +157,8 @@
     "Computer keyboard": "computer-keyboard/Computer keyboard",
     "Computer mouse": "computer-mouse/Computer mouse",
     "Computer tower": "computer-tower/Computer tower",
-    "Power strip": "power-strip/Power strip"
+    "Power strip": "power-strip/Power strip",
+    "Drink can": "drink-can/Drink can"
   },
   "materials": {
     "Display window": "led-display/LED display",
@@ -182,7 +220,13 @@
     "Red book cover": "book-cover/Book cover",
     "Plain black book cover": "book-cover/Book cover",
     "Hills poster": "poster-art/Poster art",
-    "Blocks poster": "poster-art/Poster art"
+    "Blocks poster": "poster-art/Poster art",
+    "Cola can print": "can-print/Can print",
+    "Orange can print": "can-print/Can print",
+    "Lemon-lime can print": "can-print/Can print",
+    "Root beer can print": "can-print/Can print",
+    "White can lettering": "can-print/Can print",
+    "Bright aluminium": "aluminium/Aluminium"
   },
   "places": [
     {"name": "door", "at": [0.4585, "=-YN+0.014+0.0115", 0.008], "turn": [0, 0, "=3.141593-A"]},
@@ -270,7 +314,13 @@
       "settings": {"Length": "=W", "Width": "=D"},
       "materials": {"Panel": "Fissured ceiling tile", "Rail": "White powder coat"}
     },
-    {"name": "base at the window", "at": ["=-XE", "=YN", 0], "part": "Cove base", "settings": {"Length": "=W"}, "materials": {"Rubber": "Black soft plastic"}},
+    {
+      "name": "base at the window",
+      "at": ["=-XE", "=YN", 0],
+      "part": "Cove base",
+      "settings": {"Length": "=W"},
+      "materials": {"Rubber": "Black soft plastic"}
+    },
     {
       "name": "base on the left",
       "at": ["=-XE", "=-YN+0.003", 0],
@@ -444,7 +494,14 @@
       "at": ["=-(XE-0.325+-0.06)", "=YN-2.768+0.37", 0.7622],
       "turn": [0, 0, 1.920796],
       "part": "Flip phone",
-      "materials": {"Case": "Silver plastic", "Inside": "Grey plastic", "Keys": "White plastic", "Screen": "Blue screen on", "Outer screen": "Blue screen on", "Trim": "Black plastic"}
+      "materials": {
+        "Case": "Silver plastic",
+        "Inside": "Grey plastic",
+        "Keys": "White plastic",
+        "Screen": "Blue screen on",
+        "Outer screen": "Blue screen on",
+        "Trim": "Black plastic"
+      }
     },
     {
       "name": "left lamp cord",
@@ -734,7 +791,13 @@
       "at": ["=XE-0.325+0.17", "=YN-2.768+0.4", 0.7622],
       "turn": [0, 0, -2.170796],
       "part": "Desk lamp",
-      "materials": {"Paint": "Black powder coat", "Neck": "Zinc-plated steel", "Inside": "White powder coat", "Bulb": "Unlit warm bulb", "Switch": "Black plastic"},
+      "materials": {
+        "Paint": "Black powder coat",
+        "Neck": "Zinc-plated steel",
+        "Inside": "White powder coat",
+        "Bulb": "Unlit warm bulb",
+        "Switch": "Black plastic"
+      },
       "show": "=N-1"
     },
     {
@@ -743,7 +806,14 @@
       "turn": [0, 0, -1.770796],
       "part": "Flip phone",
       "settings": {"Open": 2.7},
-      "materials": {"Case": "Blue plastic", "Inside": "Silver plastic", "Keys": "White plastic", "Screen": "Blue screen on", "Outer screen": "Blue screen on", "Trim": "Black plastic"},
+      "materials": {
+        "Case": "Blue plastic",
+        "Inside": "Silver plastic",
+        "Keys": "White plastic",
+        "Screen": "Blue screen on",
+        "Outer screen": "Blue screen on",
+        "Trim": "Black plastic"
+      },
       "show": "=N-1"
     },
     {
@@ -802,7 +872,13 @@
       "x": [0, -1, 0],
       "y": [1, 0, 0],
       "part": "CRT monitor",
-      "materials": {"Case": "Black textured plastic", "Back": "Black textured plastic", "Screen": "Blue screen on", "Buttons": "Grey plastic", "Light": "Bright green plastic"},
+      "materials": {
+        "Case": "Black textured plastic",
+        "Back": "Black textured plastic",
+        "Screen": "Blue screen on",
+        "Buttons": "Grey plastic",
+        "Light": "Bright green plastic"
+      },
       "show": "=N-1"
     },
     {
@@ -1143,11 +1219,143 @@
       "part": "Mug",
       "materials": {"Glaze": "White glazed ceramic", "Foot": "Unglazed ceramic", "Drink": "Black plastic"}
     },
-    {"name": "left sockets 3", "at": ["=-XE", "=YN-2.768-0.895", 0.4], "x": [0, 1, 0], "y": [-1, 0, 0], "part": "Wall plate", "materials": {"Plate": "White plastic", "Inside": "White plastic", "Slots": "Black plastic", "Screw": "White plastic"}},
-    {"name": "left alarm clock", "at": ["=-(XE-0.274+0.1)", "=YN-3.713+0.22", 0.7622], "turn": [0, 0, 2.007129], "part": "Alarm clock", "open": true, "settings": {"Hour": "=I", "Minute": "=J"}, "materials": {"Case": "Black textured plastic", "Buttons": "Grey plastic", "Trim": "Black soft plastic", "Window": "Display window", "Digits": "Red digits", "Unlit": "Unlit digits", "Print": "White plastic", "Button print": "Black plastic", "Window print": "White plastic"}, "show": "=K"},
-    {"name": "left clock cord", "path": {"points": [[-0.8069, 0.1846, 0.7827], [-0.812, 0.1955, 0.7817], [-0.8196, 0.2118, 0.773], [-0.822, 0.235, 0.7654], [-0.818, 0.262, 0.7654], [-0.808, 0.285, 0.7654], [-0.8, 0.301, 0.7657], [-0.797, 0.3095, 0.767], [-0.795, 0.3135, 0.757], [-0.795, 0.314, 0.735], [-0.796, 0.314, 0.65], [-0.8, 0.314, 0.45], [-0.805, 0.313, 0.26], [-0.818, 0.31, 0.17], [-0.845, 0.306, 0.135], [-0.872, 0.303, 0.165], [-0.89, 0.302, 0.225], [-0.895, 0.302, 0.28], [-0.895, 0.302, 0.31], [-0.895, 0.302, 0.335], [-0.895, 0.302, 0.3545]], "smooth": true, "resolution": 12}, "at": ["=-(XE-0.325)", "=YN-2.768", 0], "x": [0, 1, 0], "y": [-1, 0, 0], "part": "Power cord", "settings": {"Route": "Curve", "Plug": "Two pin", "Thickness": 0.0045}, "materials": {"Cover": "Black soft plastic", "Metal": "Zinc-plated steel"}, "show": "=K"},
-    {"name": "window sockets", "at": [0.2, "=YN", 0.4], "part": "Wall plate", "materials": {"Plate": "White plastic", "Inside": "White plastic", "Slots": "Black plastic", "Screw": "White plastic"}},
-    {"name": "microwave cord", "path": {"points": [[-0.01, -0.0865, 0.6962], [-0.01, -0.072, 0.694], [-0.004, -0.058, 0.68], [0.008, -0.05, 0.64], [0.028, -0.045, 0.58], [0.05, -0.043, 0.48], [0.075, -0.041, 0.36], [0.105, -0.037, 0.24], [0.145, -0.03, 0.165], [0.18, -0.025, 0.16], [0.197, -0.023, 0.2], [0.2, -0.023, 0.25], [0.2, -0.023, 0.29], [0.2, -0.023, 0.32], [0.2, -0.023, 0.3545]], "smooth": true, "resolution": 12}, "at": [0, "=YN", 0], "part": "Power cord", "settings": {"Route": "Curve"}, "materials": {"Cover": "Black soft plastic", "Metal": "Zinc-plated steel"}, "show": "=B"}
+    {
+      "name": "left can",
+      "at": ["=-(XE-0.54)", "=YN-3.09", 0.7622],
+      "turn": [0, 0, 1.1],
+      "part": "Drink can",
+      "open": true,
+      "settings": {"Words": "COLA", "Seed": 2, "Open": true, "Tab lift": 0.12},
+      "materials": {"Print": "Cola can print", "Lettering": "White can lettering", "Metal": "Bright aluminium"}
+    },
+    {
+      "name": "fridge can 1",
+      "at": [-0.255, "=YN-0.36", "=0.6462+0.258*B"],
+      "turn": [0, 0, 0.35],
+      "part": "Drink can",
+      "open": true,
+      "settings": {"Words": "ORANGE", "Seed": 3},
+      "materials": {"Print": "Orange can print", "Lettering": "White can lettering", "Metal": "Bright aluminium"}
+    },
+    {
+      "name": "fridge can 2",
+      "at": [-0.335, "=YN-0.31", "=0.6462+0.258*B"],
+      "turn": [0, 0, -0.5],
+      "part": "Drink can",
+      "open": true,
+      "settings": {"Words": "LEMON LIME", "Seed": 4},
+      "materials": {"Print": "Lemon-lime can print", "Lettering": "White can lettering", "Metal": "Bright aluminium"}
+    },
+    {
+      "name": "right can",
+      "at": ["=XE-0.56", "=YN-2.61", 0.7622],
+      "turn": [0, 0, -1.2],
+      "part": "Drink can",
+      "open": true,
+      "settings": {"Words": "ROOT BEER", "Seed": 5, "Open": true, "Tab lift": 0.2, "Dents": 0.35},
+      "materials": {"Print": "Root beer can print", "Lettering": "White can lettering", "Metal": "Bright aluminium"},
+      "show": "=N-1"
+    },
+    {
+      "name": "left sockets 3",
+      "at": ["=-XE", "=YN-2.768-0.895", 0.4],
+      "x": [0, 1, 0],
+      "y": [-1, 0, 0],
+      "part": "Wall plate",
+      "materials": {"Plate": "White plastic", "Inside": "White plastic", "Slots": "Black plastic", "Screw": "White plastic"}
+    },
+    {
+      "name": "left alarm clock",
+      "at": ["=-(XE-0.274+0.1)", "=YN-3.713+0.22", 0.7622],
+      "turn": [0, 0, 2.007129],
+      "part": "Alarm clock",
+      "open": true,
+      "settings": {"Hour": "=I", "Minute": "=J"},
+      "materials": {
+        "Case": "Black textured plastic",
+        "Buttons": "Grey plastic",
+        "Trim": "Black soft plastic",
+        "Window": "Display window",
+        "Digits": "Red digits",
+        "Unlit": "Unlit digits",
+        "Print": "White plastic",
+        "Button print": "Black plastic",
+        "Window print": "White plastic"
+      },
+      "show": "=K"
+    },
+    {
+      "name": "left clock cord",
+      "path": {
+        "points": [
+          [-0.8069, 0.1846, 0.7827],
+          [-0.812, 0.1955, 0.7817],
+          [-0.8196, 0.2118, 0.773],
+          [-0.822, 0.235, 0.7654],
+          [-0.818, 0.262, 0.7654],
+          [-0.808, 0.285, 0.7654],
+          [-0.8, 0.301, 0.7657],
+          [-0.797, 0.3095, 0.767],
+          [-0.795, 0.3135, 0.757],
+          [-0.795, 0.314, 0.735],
+          [-0.796, 0.314, 0.65],
+          [-0.8, 0.314, 0.45],
+          [-0.805, 0.313, 0.26],
+          [-0.818, 0.31, 0.17],
+          [-0.845, 0.306, 0.135],
+          [-0.872, 0.303, 0.165],
+          [-0.89, 0.302, 0.225],
+          [-0.895, 0.302, 0.28],
+          [-0.895, 0.302, 0.31],
+          [-0.895, 0.302, 0.335],
+          [-0.895, 0.302, 0.3545]
+        ],
+        "smooth": true,
+        "resolution": 12
+      },
+      "at": ["=-(XE-0.325)", "=YN-2.768", 0],
+      "x": [0, 1, 0],
+      "y": [-1, 0, 0],
+      "part": "Power cord",
+      "settings": {"Route": "Curve", "Plug": "Two pin", "Thickness": 0.0045},
+      "materials": {"Cover": "Black soft plastic", "Metal": "Zinc-plated steel"},
+      "show": "=K"
+    },
+    {
+      "name": "window sockets",
+      "at": [0.2, "=YN", 0.4],
+      "part": "Wall plate",
+      "materials": {"Plate": "White plastic", "Inside": "White plastic", "Slots": "Black plastic", "Screw": "White plastic"}
+    },
+    {
+      "name": "microwave cord",
+      "path": {
+        "points": [
+          [-0.01, -0.0865, 0.6962],
+          [-0.01, -0.072, 0.694],
+          [-0.004, -0.058, 0.68],
+          [0.008, -0.05, 0.64],
+          [0.028, -0.045, 0.58],
+          [0.05, -0.043, 0.48],
+          [0.075, -0.041, 0.36],
+          [0.105, -0.037, 0.24],
+          [0.145, -0.03, 0.165],
+          [0.18, -0.025, 0.16],
+          [0.197, -0.023, 0.2],
+          [0.2, -0.023, 0.25],
+          [0.2, -0.023, 0.29],
+          [0.2, -0.023, 0.32],
+          [0.2, -0.023, 0.3545]
+        ],
+        "smooth": true,
+        "resolution": 12
+      },
+      "at": [0, "=YN", 0],
+      "part": "Power cord",
+      "settings": {"Route": "Curve"},
+      "materials": {"Cover": "Black soft plastic", "Metal": "Zinc-plated steel"},
+      "show": "=B"
+    }
   ],
   "assemblies": [
     {"name": "light 1", "from": "ceiling-light/Ceiling light", "at": [0, -1.2192, "=H-0.0005"], "x": [0, 1, 0], "y": [-1, 0, 0]},
@@ -1170,11 +1378,58 @@
     },
     {"name": "right desk", "from": "dorm-desk/Dorm desk", "at": ["=XE-0.325", "=YN-2.768", 0], "x": [0, -1, 0], "y": [1, 0, 0], "show": "=N-1"},
     {"name": "right chair", "from": "dorm-chair/Dorm chair", "at": ["=XE-0.95", "=YN-2.768+-0.15", 0], "turn": [0, 0, 1.020796], "show": "=N-1"},
-    {"name": "right dresser", "from": "dorm-dresser/Dorm dresser", "at": ["=XE-0.274", "=YN-3.713", 0], "x": [0, -1, 0], "y": [1, 0, 0], "show": "=N-1"},
-    {"name": "right wardrobe", "from": "dorm-wardrobe/Dorm wardrobe", "at": ["=XE-0.325", "=YN-4.582", 0], "x": [0, -1, 0], "y": [1, 0, 0], "show": "=N-1"},
+    {
+      "name": "right dresser",
+      "from": "dorm-dresser/Dorm dresser",
+      "at": ["=XE-0.274", "=YN-3.713", 0],
+      "x": [0, -1, 0],
+      "y": [1, 0, 0],
+      "show": "=N-1"
+    },
+    {
+      "name": "right wardrobe",
+      "from": "dorm-wardrobe/Dorm wardrobe",
+      "at": ["=XE-0.325", "=YN-4.582", 0],
+      "x": [0, -1, 0],
+      "y": [1, 0, 0],
+      "show": "=N-1"
+    },
     {"name": "mini fridge", "from": "mini-fridge/Mini fridge", "at": [-0.18, "=YN-0.335", 0]},
     {"name": "door mirror", "from": "framed-mirror/Framed mirror", "on": "door", "at": [0.4585, 0.0115, 1.419], "show": "=G"},
-    {"name": "microwave", "from": "microwave/Microwave", "at": [-0.18, "=YN-0.251", 0.6462], "settings": {"Left number": "=I+12-12*floor((I+11)/12)", "Right number": "=J", "Power cord": 0}, "show": "=B"}
+    {
+      "name": "microwave",
+      "from": "microwave/Microwave",
+      "at": [-0.18, "=YN-0.251", 0.6462],
+      "settings": {"Left number": "=I+12-12*floor((I+11)/12)", "Right number": "=J", "Power cord": 0},
+      "show": "=B"
+    },
+    {"name": "rug", "from": "rug/Rug", "at": [0, "=YN-1.79", 0.0012], "x": [0, 1, 0], "y": [-1, 0, 0], "show": "=U"},
+    {"name": "left backpack", "from": "backpack/Backpack", "at": ["=-(XE-0.635)", "=YN-3.7", 0.004], "turn": [-0.05, 0, 1.570796]},
+    {
+      "name": "right backpack",
+      "from": "backpack/Backpack",
+      "at": ["=XE-0.635", "=YN-3.82", 0.004],
+      "turn": [-0.05, 0, -1.570796],
+      "settings": {"Colour": 1, "Suede base": 0, "Fullness": 0.2, "Slouch": 0.8},
+      "show": "=N-1"
+    },
+    {"name": "left CD case 1", "from": "cd-case/CD case", "at": ["=-(XE-0.43)", "=YN-3.44", 0.7622], "turn": [0, 0, 1.62], "settings": {"Cover": 0}},
+    {
+      "name": "left CD case 2",
+      "from": "cd-case/CD case",
+      "at": ["=-(XE-0.432)", "=YN-3.442", 0.7726],
+      "turn": [0, 0, 1.45],
+      "settings": {"Cover": 3}
+    },
+    {"name": "left CD case 3", "from": "cd-case/CD case", "at": ["=-(XE-0.428)", "=YN-3.438", 0.783], "turn": [0, 0, 1.75], "settings": {"Cover": 1}},
+    {
+      "name": "right CD case",
+      "from": "cd-case/CD case",
+      "at": ["=XE-0.245", "=YN-3.51", 0.8546],
+      "turn": [0, 0, -1.3],
+      "settings": {"Cover": 2},
+      "show": "=N-1"
+    }
   ],
   "ready_made": [{"name": "Dorm room"}, {"name": "Dorm room half furnished", "settings": {"People": 1, "Wall colour": 1, "Floor colour": 1, "Blind tilt": 0.0}}]
 }

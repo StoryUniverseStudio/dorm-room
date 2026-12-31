@@ -48,7 +48,8 @@ Open `Dorm room.blend`, select the **Dorm room** empty and change its custom pro
 | Door mirror | A long mirror on the inside of the door | 0 off, 1 on |
 | Alarm clock | A clock radio on the left dresser | 0 off, 1 on |
 | Clock hour, Clock minute | The time on the clock and the microwave. 13 shows 1, with the PM light on the clock | 0 to 23, 0 to 59 |
-| Microwave | On top of the fridge. The mug moves down when it's off | 0 off, 1 on |
+| Microwave | On top of the fridge. The mug and cans move down when it's off | 0 off, 1 on |
+| Rug | Between the beds | 0 off, 1 on |
 
 - **The furniture has fixed shapes here.** To open a drawer or change a colour, use the adjustable file from that furniture's own repository.
 - **To move a cord,** edit the points of its curve in `Dorm room.blend`.
@@ -66,6 +67,8 @@ Open `Dorm room.blend`, select the **Dorm room** empty and change its custom pro
 ![An alarm clock with red digits on the left dresser](images/clock.jpg)
 
 ![A white microwave on the mini fridge, under the window](images/microwave.jpg)
+
+![CD cases, an alarm clock and a can of cola on the left side](images/clutter.jpg)
 
 ![Close-up of the bed](images/bed.jpg)
 
@@ -89,8 +92,10 @@ It isn't a copy of a real room. The vinyl tile floor and painted block walls are
 | Electronics | [Laptop](https://github.com/StoryUniverseStudio/laptop), [Power adapter](https://github.com/StoryUniverseStudio/power-adapter), [Webcam](https://github.com/StoryUniverseStudio/webcam), [Flip phone](https://github.com/StoryUniverseStudio/flip-phone), [Music player](https://github.com/StoryUniverseStudio/music-player), [Earphones](https://github.com/StoryUniverseStudio/earphones) and [Alarm clock](https://github.com/StoryUniverseStudio/alarm-clock) |
 | Cords | [Power cord](https://github.com/StoryUniverseStudio/power-cord), [Computer cable](https://github.com/StoryUniverseStudio/computer-cable) and [Power strip](https://github.com/StoryUniverseStudio/power-strip) |
 | Books and stationery | [Hardback book](https://github.com/StoryUniverseStudio/hardback-book), [Spiral notebook](https://github.com/StoryUniverseStudio/spiral-notebook), [Pencil](https://github.com/StoryUniverseStudio/pencil), [Ballpoint pen](https://github.com/StoryUniverseStudio/ballpoint-pen) and [Highlighter](https://github.com/StoryUniverseStudio/highlighter) |
+| Rug and backpacks | [Rug](https://github.com/StoryUniverseStudio/rug) and [Backpack](https://github.com/StoryUniverseStudio/backpack) |
+| Drinks and music | [Drink can](https://github.com/StoryUniverseStudio/drink-can) and [CD case](https://github.com/StoryUniverseStudio/cd-case) |
 | Other things | [Mug](https://github.com/StoryUniverseStudio/mug), [Wastebasket](https://github.com/StoryUniverseStudio/wastebasket) and [Poster](https://github.com/StoryUniverseStudio/poster) |
-| Materials | [Book cover](https://github.com/StoryUniverseStudio/book-cover), [Ceiling tile](https://github.com/StoryUniverseStudio/ceiling-tile), [Coated fabric](https://github.com/StoryUniverseStudio/coated-fabric), [Cotton fabric](https://github.com/StoryUniverseStudio/cotton-fabric), [Frost](https://github.com/StoryUniverseStudio/frost), [Glazed ceramic](https://github.com/StoryUniverseStudio/glazed-ceramic), [Laminate](https://github.com/StoryUniverseStudio/laminate), [LED display](https://github.com/StoryUniverseStudio/led-display), [Light cover](https://github.com/StoryUniverseStudio/light-cover), [Modern paper](https://github.com/StoryUniverseStudio/modern-paper), [Plastic](https://github.com/StoryUniverseStudio/plastic), [Poster art](https://github.com/StoryUniverseStudio/poster-art), [Powder coat](https://github.com/StoryUniverseStudio/powder-coat), [Screen](https://github.com/StoryUniverseStudio/screen), [Sticky tape](https://github.com/StoryUniverseStudio/sticky-tape), [Upholstery fabric](https://github.com/StoryUniverseStudio/upholstery-fabric), [Vinyl tile](https://github.com/StoryUniverseStudio/vinyl-tile), [Wall paint](https://github.com/StoryUniverseStudio/wall-paint), [Window glass](https://github.com/StoryUniverseStudio/window-glass), [Varnished oak](https://github.com/StoryUniverseStudio/wood-oak-varnished), [Pine wood](https://github.com/StoryUniverseStudio/wood-pine) and [Zinc-plated steel](https://github.com/StoryUniverseStudio/zinc-plated-steel) |
+| Materials | [Aluminium](https://github.com/StoryUniverseStudio/aluminium), [Book cover](https://github.com/StoryUniverseStudio/book-cover), [Can print](https://github.com/StoryUniverseStudio/can-print), [Ceiling tile](https://github.com/StoryUniverseStudio/ceiling-tile), [Coated fabric](https://github.com/StoryUniverseStudio/coated-fabric), [Cotton fabric](https://github.com/StoryUniverseStudio/cotton-fabric), [Frost](https://github.com/StoryUniverseStudio/frost), [Glazed ceramic](https://github.com/StoryUniverseStudio/glazed-ceramic), [Laminate](https://github.com/StoryUniverseStudio/laminate), [LED display](https://github.com/StoryUniverseStudio/led-display), [Light cover](https://github.com/StoryUniverseStudio/light-cover), [Modern paper](https://github.com/StoryUniverseStudio/modern-paper), [Plastic](https://github.com/StoryUniverseStudio/plastic), [Poster art](https://github.com/StoryUniverseStudio/poster-art), [Powder coat](https://github.com/StoryUniverseStudio/powder-coat), [Screen](https://github.com/StoryUniverseStudio/screen), [Sticky tape](https://github.com/StoryUniverseStudio/sticky-tape), [Upholstery fabric](https://github.com/StoryUniverseStudio/upholstery-fabric), [Vinyl tile](https://github.com/StoryUniverseStudio/vinyl-tile), [Wall paint](https://github.com/StoryUniverseStudio/wall-paint), [Window glass](https://github.com/StoryUniverseStudio/window-glass), [Varnished oak](https://github.com/StoryUniverseStudio/wood-oak-varnished), [Pine wood](https://github.com/StoryUniverseStudio/wood-pine) and [Zinc-plated steel](https://github.com/StoryUniverseStudio/zinc-plated-steel) |
 
 ## Rebuilding it
 
@@ -107,8 +112,10 @@ These are plain meshes that can't be adjusted, for finished scenes. They aren't 
 
 | Room | What's different | Faces: Hero, Standard, Background |
 |---|---|---|
-| Dorm room | For two, with cream walls | 6.8 million, 1.1 million, 100,000 |
-| Dorm room half furnished | For one, with white walls and a grey floor | 5.6 million, 930,000, 70,000 |
+| Dorm room | For two, with cream walls | 14.3 million, 2.5 million, 220,000 |
+| Dorm room half furnished | For one, with white walls and a grey floor | 7.8 million, 1.4 million, 130,000 |
+
+The rug's pile adds up to 1.2 million strands.
 
 How recipes work is explained in [RECIPES.md](https://github.com/StoryUniverseStudio/asset-format/blob/v1.4.0/RECIPES.md).
 
@@ -131,6 +138,7 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 
 ## Versions
 
+- **2.7.0:** added a rug between the beds, a backpack on each side, four drink cans and four CD cases. **Rug** at 0 leaves the rug out. Nothing else has changed
 - **2.6.0:** the two ceiling lights now have real tubes and sockets behind a milky cover, and are 20 mm longer. Nothing else has changed
 - **2.5.0:** added a microwave on the fridge, plugged into a new wall socket beside it. The mug that was on the fridge is now on the microwave. **Microwave** at 0 leaves it out and puts the mug back. Nothing else has changed
 - **2.4.0:** added a clock radio on the left dresser, plugged into a new wall socket behind it. **Clock hour** and **Clock minute** set the time, and **Alarm clock** at 0 leaves it out. Nothing else has changed
