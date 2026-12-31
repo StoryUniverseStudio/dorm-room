@@ -4,7 +4,7 @@ An adjustable, fully furnished college dorm room for Blender, as it might have l
 
 ![A dorm room with two beds, desks, computers, lamps and posters, with light coming through the blinds](images/preview.jpg)
 
-- **For one person or two:** beds, bedding, desks, chairs, dressers, wardrobes and a shared fridge
+- **For one person or two:** beds, bedding, desks, chairs, dressers, wardrobes a shared fridge and a microwave
 - **Lived in:** a laptop, a desktop computer, a webcam, phones, a music player, books, notebooks, pens, highlighters, mugs, lamps, bins and posters
 - **The room is adjustable:** width, length, height and colours, and the furniture stays against the walls
 - **Things move:** the door on its hinges, the window and the blind
@@ -47,7 +47,8 @@ Open `Dorm room.blend`, select the **Dorm room** empty and change its custom pro
 | Floor colour | The floor tiles | 0 beige, 1 grey, 2 white |
 | Door mirror | A long mirror on the inside of the door | 0 off, 1 on |
 | Alarm clock | A clock radio on the left dresser | 0 off, 1 on |
-| Clock hour, Clock minute | The time it shows. 13 shows 1 with the PM light on | 0 to 23, 0 to 59 |
+| Clock hour, Clock minute | The time on the clock and the microwave. 13 shows 1, with the PM light on the clock | 0 to 23, 0 to 59 |
+| Microwave | On top of the fridge. The mug moves down when it's off | 0 off, 1 on |
 
 - **The furniture has fixed shapes here.** To open a drawer or change a colour, use the adjustable file from that furniture's own repository.
 - **To move a cord,** edit the points of its curve in `Dorm room.blend`.
@@ -64,6 +65,8 @@ Open `Dorm room.blend`, select the **Dorm room** empty and change its custom pro
 
 ![An alarm clock with red digits on the left dresser](images/clock.jpg)
 
+![A white microwave on the mini fridge, under the window](images/microwave.jpg)
+
 ![Close-up of the bed](images/bed.jpg)
 
 ## Where the design comes from
@@ -76,7 +79,7 @@ It isn't a copy of a real room. The vinyl tile floor and painted block walls are
 |---|---|
 | Beds and bedding | [Dorm bed](https://github.com/StoryUniverseStudio/dorm-bed), [Mattress](https://github.com/StoryUniverseStudio/mattress) and [Bedding](https://github.com/StoryUniverseStudio/bedding) |
 | Furniture | [Dorm desk](https://github.com/StoryUniverseStudio/dorm-desk), [Dorm chair](https://github.com/StoryUniverseStudio/dorm-chair), [Dorm dresser](https://github.com/StoryUniverseStudio/dorm-dresser) and [Dorm wardrobe](https://github.com/StoryUniverseStudio/dorm-wardrobe) |
-| Fridge | [Mini fridge](https://github.com/StoryUniverseStudio/mini-fridge) |
+| Fridge and microwave | [Mini fridge](https://github.com/StoryUniverseStudio/mini-fridge) and [Microwave](https://github.com/StoryUniverseStudio/microwave) |
 | Walls, floor and ceiling | [Block wall](https://github.com/StoryUniverseStudio/block-wall), [Tile floor](https://github.com/StoryUniverseStudio/tile-floor), [Suspended ceiling](https://github.com/StoryUniverseStudio/suspended-ceiling) and [Cove base](https://github.com/StoryUniverseStudio/cove-base) |
 | Door | [Door frame](https://github.com/StoryUniverseStudio/door-frame), [Flush door](https://github.com/StoryUniverseStudio/flush-door), [Door hinge](https://github.com/StoryUniverseStudio/door-hinge) and [Lever handle](https://github.com/StoryUniverseStudio/lever-handle) |
 | Mirror | [Framed mirror](https://github.com/StoryUniverseStudio/framed-mirror) |
@@ -128,6 +131,7 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 
 ## Versions
 
+- **2.5.0:** added a microwave on the fridge, plugged into a new wall socket beside it. The mug that was on the fridge is now on the microwave. **Microwave** at 0 leaves it out and puts the mug back. Nothing else has changed
 - **2.4.0:** added a clock radio on the left dresser, plugged into a new wall socket behind it. **Clock hour** and **Clock minute** set the time, and **Alarm clock** at 0 leaves it out. Nothing else has changed
 - **2.3.0:** added a long mirror on the inside of the door, which swings with it. To leave it out, set the new **Door mirror** setting to 0. Nothing else has changed
 - **2.2.0:** the window can now slide open in ready-made versions, and the dial on the fridge can turn. The recipe says that the blind stays as it was made. In the adjustable file, it looks and works the same as before
