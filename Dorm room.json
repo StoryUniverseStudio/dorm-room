@@ -97,7 +97,6 @@
     "Flush door": "flush-door/Flush door",
     "Lever handle": "lever-handle/Lever handle",
     "Door hinge": "door-hinge/Door hinge",
-    "Ceiling light": "ceiling-light/Ceiling light",
     "Wall plate": "wall-plate/Wall plate",
     "Mattress": "mattress/Mattress",
     "Desk lamp": "desk-lamp/Desk lamp",
@@ -146,7 +145,6 @@
     "Light oak laminate": "laminate/Laminate",
     "Light oak edging": "laminate/Laminate",
     "Zinc-plated steel": "zinc-plated-steel/Zinc-plated steel",
-    "Lit light cover": "light-cover/Light cover",
     "Blue coated nylon": "coated-fabric/Coated fabric",
     "Black powder coat": "powder-coat/Powder coat",
     "Lit warm bulb": "light-cover/Light cover",
@@ -399,23 +397,6 @@
       "part": "Door hinge",
       "settings": {"Part": "Door side", "Width": 0.102, "Seed": 3},
       "materials": {"Metal": "Zinc-plated steel", "Screws": "Zinc-plated steel"}
-    },
-    {
-      "name": "light 1",
-      "at": [0, -1.2192, "=H-0.0005"],
-      "x": [0, 1, 0],
-      "y": [-1, 0, 0],
-      "part": "Ceiling light",
-      "materials": {"Body": "White powder coat", "Cover": "Lit light cover", "Ends": "White plastic"}
-    },
-    {
-      "name": "light 2",
-      "at": [0, 1.2192, "=H-0.0005"],
-      "x": [0, 1, 0],
-      "y": [-1, 0, 0],
-      "part": "Ceiling light",
-      "settings": {"Seed": 2},
-      "materials": {"Body": "White powder coat", "Cover": "Lit light cover", "Ends": "White plastic"}
     },
     {
       "name": "light switch",
@@ -1169,6 +1150,8 @@
     {"name": "microwave cord", "path": {"points": [[-0.01, -0.0865, 0.6962], [-0.01, -0.072, 0.694], [-0.004, -0.058, 0.68], [0.008, -0.05, 0.64], [0.028, -0.045, 0.58], [0.05, -0.043, 0.48], [0.075, -0.041, 0.36], [0.105, -0.037, 0.24], [0.145, -0.03, 0.165], [0.18, -0.025, 0.16], [0.197, -0.023, 0.2], [0.2, -0.023, 0.25], [0.2, -0.023, 0.29], [0.2, -0.023, 0.32], [0.2, -0.023, 0.3545]], "smooth": true, "resolution": 12}, "at": [0, "=YN", 0], "part": "Power cord", "settings": {"Route": "Curve"}, "materials": {"Cover": "Black soft plastic", "Metal": "Zinc-plated steel"}, "show": "=B"}
   ],
   "assemblies": [
+    {"name": "light 1", "from": "ceiling-light/Ceiling light", "at": [0, -1.2192, "=H-0.0005"], "x": [0, 1, 0], "y": [-1, 0, 0]},
+    {"name": "light 2", "from": "ceiling-light/Ceiling light", "at": [0, 1.2192, "=H-0.0005"], "x": [0, 1, 0], "y": [-1, 0, 0]},
     {"name": "left bed", "from": "dorm-bed/Dorm bed", "at": ["=-(XE-0.665)", "=YN-1.115", 0], "x": [0, 1, 0], "y": [-1, 0, 0]},
     {"name": "left bedding", "from": "bedding/Bedding", "at": ["=-(XE-0.665)", "=YN-1.115", 0.4215], "x": [0, 1, 0], "y": [-1, 0, 0]},
     {"name": "left desk", "from": "dorm-desk/Dorm desk", "at": ["=-(XE-0.325)", "=YN-2.768", 0], "x": [0, 1, 0], "y": [-1, 0, 0]},

@@ -131,6 +131,7 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 
 ## Versions
 
+- **2.6.0:** the two ceiling lights now have real tubes and sockets behind a milky cover, and are 20 mm longer. Nothing else has changed
 - **2.5.0:** added a microwave on the fridge, plugged into a new wall socket beside it. The mug that was on the fridge is now on the microwave. **Microwave** at 0 leaves it out and puts the mug back. Nothing else has changed
 - **2.4.0:** added a clock radio on the left dresser, plugged into a new wall socket behind it. **Clock hour** and **Clock minute** set the time, and **Alarm clock** at 0 leaves it out. Nothing else has changed
 - **2.3.0:** added a long mirror on the inside of the door, which swings with it. To leave it out, set the new **Door mirror** setting to 0. Nothing else has changed
