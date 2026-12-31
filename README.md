@@ -50,6 +50,7 @@ Open `Dorm room.blend`, select the **Dorm room** empty and change its custom pro
 | Clock hour, Clock minute | The time on the clock and the microwave. 13 shows 1, with the PM light on the clock | 0 to 23, 0 to 59 |
 | Microwave | On top of the fridge. The mug and cans move down when it's off | 0 off, 1 on |
 | Rug | Between the beds | 0 off, 1 on |
+| Solid rug | Solid tufts on the rug, for exports that can't use hair strands. They add 8 million faces at Hero | 0 off, 1 on |
 
 - **The furniture has fixed shapes here.** To open a drawer or change a colour, use the adjustable file from that furniture's own repository.
 - **To move a cord,** edit the points of its curve in `Dorm room.blend`.
@@ -138,6 +139,7 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 
 ## Versions
 
+- **2.9.0:** added **Solid rug**. The room is the same as before until you turn it on
 - **2.8.0:** the left backpack is partly open, and the right one lies on its back with its straps loose. Nothing else has changed
 - **2.7.0:** added a rug between the beds, a backpack on each side, four drink cans and four CD cases. **Rug** at 0 leaves the rug out. Nothing else has changed
 - **2.6.0:** the two ceiling lights now have real tubes and sockets behind a milky cover, and are 20 mm longer. Nothing else has changed

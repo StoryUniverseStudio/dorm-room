@@ -4,7 +4,7 @@
   "name": "dorm-room",
   "title": "Dorm room",
   "description": "An adjustable, fully furnished college dorm room for Blender, as it might have looked in about 2005.",
-  "version": "2.8.0",
+  "version": "2.9.0",
   "type": "assembly",
   "license": "CC0-1.0",
   "repository": "https://github.com/StoryUniverseStudio/dorm-room",
@@ -67,7 +67,7 @@
       "StoryUniverseStudio/power-adapter": "1.1.0",
       "StoryUniverseStudio/power-cord": "1.2.0",
       "StoryUniverseStudio/power-strip": "1.1.0",
-      "StoryUniverseStudio/rug": "1.0.0",
+      "StoryUniverseStudio/rug": "1.1.0",
       "StoryUniverseStudio/screen": "1.0.1",
       "StoryUniverseStudio/sliding-window": "1.1.0",
       "StoryUniverseStudio/spiral-notebook": "1.1.0",
@@ -139,7 +139,7 @@
       "StoryUniverseStudio/power-adapter": "1.1.0",
       "StoryUniverseStudio/power-cord": "1.2.0",
       "StoryUniverseStudio/power-strip": "1.1.0",
-      "StoryUniverseStudio/rug": "1.0.0",
+      "StoryUniverseStudio/rug": "1.1.0",
       "StoryUniverseStudio/screen": "1.0.1",
       "StoryUniverseStudio/sliding-window": "1.1.0",
       "StoryUniverseStudio/spiral-notebook": "1.1.0",
@@ -251,6 +251,15 @@
             "max": 1,
             "choices": ["Off", "On"],
             "description": "Between the beds. 0 off, 1 on"
+          },
+          {
+            "name": "Solid rug",
+            "type": "integer",
+            "default": 0,
+            "min": 0,
+            "max": 1,
+            "choices": ["Off", "On"],
+            "description": "Solid tufts on the rug, for exports that can't use hair. 0 off, 1 on"
           },
           {"name": "Shown", "type": "integer", "default": 1, "min": 0, "max": 1, "description": "0 hides all of it"}
         ]

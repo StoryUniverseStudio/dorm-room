@@ -48,7 +48,8 @@
       "on_off": true,
       "about": "On the mini-fridge. It shows the same time as the alarm clock"
     },
-    {"name": "Rug", "as": "U", "default": 1, "min": 0, "max": 1, "about": "Between the beds", "on_off": true}
+    {"name": "Rug", "as": "U", "default": 1, "min": 0, "max": 1, "about": "Between the beds", "on_off": true},
+    {"name": "Solid rug", "as": "SR", "default": 0, "min": 0, "max": 1, "about": "Solid tufts on the rug, for exports that can't use hair", "on_off": true}
   ],
   "worked_out": {"YN": "=D/2", "XE": "=W/2"},
   "uses": {
@@ -1403,7 +1404,7 @@
       "settings": {"Left number": "=I+12-12*floor((I+11)/12)", "Right number": "=J", "Power cord": 0},
       "show": "=B"
     },
-    {"name": "rug", "from": "rug/Rug", "at": [0, "=YN-1.79", 0.0012], "x": [0, 1, 0], "y": [-1, 0, 0], "show": "=U"},
+    {"name": "rug", "from": "rug/Rug", "at": [0, "=YN-1.79", 0.0012], "x": [0, 1, 0], "y": [-1, 0, 0], "show": "=U", "settings": {"Solid pile": "=SR"}},
     {
       "name": "left backpack",
       "from": "backpack/Backpack",
