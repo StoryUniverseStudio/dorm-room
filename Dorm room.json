@@ -12,7 +12,8 @@
     {"name": "Blind tilt", "as": "T", "default": 0.35, "min": -1.35, "max": 1.35, "unit": "rad", "motion_lost": true},
     {"name": "People", "as": "N", "default": 2, "min": 1, "max": 2, "about": "Where the furniture is", "choices": [{"value": 1, "name": "Left side"}, {"value": 2, "name": "Both sides"}]},
     {"name": "Wall colour", "as": "C", "default": 0, "min": 0, "max": 3, "choices": [{"value": 0, "name": "Cream"}, {"value": 1, "name": "White"}, {"value": 2, "name": "Pale blue"}, {"value": 3, "name": "Pale yellow"}]},
-    {"name": "Floor colour", "as": "F", "default": 0, "min": 0, "max": 2, "choices": [{"value": 0, "name": "Beige"}, {"value": 1, "name": "Grey"}, {"value": 2, "name": "White"}]}
+    {"name": "Floor colour", "as": "F", "default": 0, "min": 0, "max": 2, "choices": [{"value": 0, "name": "Beige"}, {"value": 1, "name": "Grey"}, {"value": 2, "name": "White"}]},
+    {"name": "Door mirror", "as": "G", "default": 1, "min": 0, "max": 1, "on_off": true, "about": "On the inside of the door"}
   ],
   "worked_out": {"YN": "=D/2", "XE": "=W/2"},
   "uses": {
@@ -40,6 +41,7 @@
     "earphones": "github:StoryUniverseStudio/earphones",
     "flip-phone": "github:StoryUniverseStudio/flip-phone",
     "flush-door": "github:StoryUniverseStudio/flush-door",
+    "framed-mirror": "github:StoryUniverseStudio/framed-mirror",
     "glazed-ceramic": "github:StoryUniverseStudio/glazed-ceramic",
     "hardback-book": "github:StoryUniverseStudio/hardback-book",
     "highlighter": "github:StoryUniverseStudio/highlighter",
@@ -1171,7 +1173,8 @@
     {"name": "right chair", "from": "dorm-chair/Dorm chair", "at": ["=XE-0.95", "=YN-2.768+-0.15", 0], "turn": [0, 0, 1.020796], "show": "=N-1"},
     {"name": "right dresser", "from": "dorm-dresser/Dorm dresser", "at": ["=XE-0.274", "=YN-3.713", 0], "x": [0, -1, 0], "y": [1, 0, 0], "show": "=N-1"},
     {"name": "right wardrobe", "from": "dorm-wardrobe/Dorm wardrobe", "at": ["=XE-0.325", "=YN-4.582", 0], "x": [0, -1, 0], "y": [1, 0, 0], "show": "=N-1"},
-    {"name": "mini fridge", "from": "mini-fridge/Mini fridge", "at": [-0.18, "=YN-0.335", 0]}
+    {"name": "mini fridge", "from": "mini-fridge/Mini fridge", "at": [-0.18, "=YN-0.335", 0]},
+    {"name": "door mirror", "from": "framed-mirror/Framed mirror", "on": "door", "at": [0.4585, 0.0115, 1.419], "show": "=G"}
   ],
   "ready_made": [{"name": "Dorm room"}, {"name": "Dorm room half furnished", "settings": {"People": 1, "Wall colour": 1, "Floor colour": 1, "Blind tilt": 0.0}}]
 }

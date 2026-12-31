@@ -4,7 +4,7 @@
   "name": "dorm-room",
   "title": "Dorm room",
   "description": "An adjustable, fully furnished college dorm room for Blender, as it might have looked in about 2005.",
-  "version": "2.2.0",
+  "version": "2.3.0",
   "type": "assembly",
   "license": "CC0-1.0",
   "repository": "https://github.com/StoryUniverseStudio/dorm-room",
@@ -37,6 +37,7 @@
       "StoryUniverseStudio/earphones": "1.1.0",
       "StoryUniverseStudio/flip-phone": "1.1.0",
       "StoryUniverseStudio/flush-door": "1.1.0",
+      "StoryUniverseStudio/framed-mirror": "1.0.0",
       "StoryUniverseStudio/glazed-ceramic": "1.0.1",
       "StoryUniverseStudio/hardback-book": "1.1.0",
       "StoryUniverseStudio/highlighter": "1.1.0",
@@ -99,6 +100,7 @@
       "StoryUniverseStudio/earphones": "1.1.0",
       "StoryUniverseStudio/flip-phone": "1.1.0",
       "StoryUniverseStudio/flush-door": "1.1.0",
+      "StoryUniverseStudio/framed-mirror": "1.0.0",
       "StoryUniverseStudio/glazed-ceramic": "1.0.1",
       "StoryUniverseStudio/hardback-book": "1.1.0",
       "StoryUniverseStudio/highlighter": "1.1.0",
@@ -193,6 +195,15 @@
             "max": 2,
             "choices": ["Beige", "Grey", "White"],
             "description": "0 Beige, 1 Grey, 2 White"
+          },
+          {
+            "name": "Door mirror",
+            "type": "integer",
+            "default": 1,
+            "min": 0,
+            "max": 1,
+            "choices": ["Off", "On"],
+            "description": "On the inside of the door. 0 off, 1 on"
           },
           {"name": "Shown", "type": "integer", "default": 1, "min": 0, "max": 1, "description": "0 hides all of it"}
         ]

@@ -45,6 +45,7 @@ Open `Dorm room.blend`, select the **Dorm room** empty and change its custom pro
 | Blind tilt | 0 lets in the most light | -77 to 77° |
 | Wall colour | The paint on the blocks | 0 cream, 1 white, 2 pale blue, 3 pale yellow |
 | Floor colour | The floor tiles | 0 beige, 1 grey, 2 white |
+| Door mirror | A long mirror on the inside of the door | 0 off, 1 on |
 
 - **The furniture has fixed shapes here.** To open a drawer or change a colour, use the adjustable file from that furniture's own repository.
 - **To move a cord,** edit the points of its curve in `Dorm room.blend`.
@@ -74,6 +75,7 @@ It isn't a copy of a real room. The vinyl tile floor and painted block walls are
 | Fridge | [Mini fridge](https://github.com/StoryUniverseStudio/mini-fridge) |
 | Walls, floor and ceiling | [Block wall](https://github.com/StoryUniverseStudio/block-wall), [Tile floor](https://github.com/StoryUniverseStudio/tile-floor), [Suspended ceiling](https://github.com/StoryUniverseStudio/suspended-ceiling) and [Cove base](https://github.com/StoryUniverseStudio/cove-base) |
 | Door | [Door frame](https://github.com/StoryUniverseStudio/door-frame), [Flush door](https://github.com/StoryUniverseStudio/flush-door), [Door hinge](https://github.com/StoryUniverseStudio/door-hinge) and [Lever handle](https://github.com/StoryUniverseStudio/lever-handle) |
+| Mirror | [Framed mirror](https://github.com/StoryUniverseStudio/framed-mirror) |
 | Window | [Sliding window](https://github.com/StoryUniverseStudio/sliding-window) and [Mini blind](https://github.com/StoryUniverseStudio/mini-blind) |
 | Lights and sockets | [Ceiling light](https://github.com/StoryUniverseStudio/ceiling-light), [Desk lamp](https://github.com/StoryUniverseStudio/desk-lamp) and [Wall plate](https://github.com/StoryUniverseStudio/wall-plate) |
 | Computers | [CRT monitor](https://github.com/StoryUniverseStudio/crt-monitor), [Computer tower](https://github.com/StoryUniverseStudio/computer-tower), [Computer keyboard](https://github.com/StoryUniverseStudio/computer-keyboard) and [Computer mouse](https://github.com/StoryUniverseStudio/computer-mouse) |
@@ -122,6 +124,7 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 
 ## Versions
 
+- **2.3.0:** added a long mirror on the inside of the door, which swings with it. To leave it out, set the new **Door mirror** setting to 0. Nothing else has changed
 - **2.2.0:** the window can now slide open in ready-made versions, and the dial on the fridge can turn. The recipe says that the blind stays as it was made. In the adjustable file, it looks and works the same as before
 - **2.1.1:** now lists Mattress 1.0.1 and Bedding 2.1.1. The Blender files are the same
 - **2.1.0:** the recipe says where each part comes from. The tooltip of a setting with a fixed set of choices now lists them. Ready-made versions built from it record how far each moving part can go. It looks and works the same as before
