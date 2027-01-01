@@ -143,6 +143,7 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 
 ## Versions
 
+- **2.10.1:** uses the newest Dorm chair and Dorm desk. It looks and works the same as before
 - **2.10.0:** added a printer, a pair of speakers, a mouse mat and stationery. Each has its own setting, and 0 leaves it out. To make room, the red notebook is now under the left books, and the keyboard, phone, can, pen and a highlighter have moved a little
 - **2.9.2:** at Background, the window, rug and posters now match Hero. Hero and Standard are the same as before
 - **2.9.1:** uses the newest Dorm bed. It looks and works the same as before
