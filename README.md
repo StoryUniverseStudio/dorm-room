@@ -143,6 +143,7 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 
 ## Versions
 
+- **2.10.4:** now lists Bedding 2.1.4, Dorm bed 2.1.3 and Mattress 1.1.1. It looks and works the same as before
 - **2.10.3:** now lists Bedding 2.1.3. It looks and works the same as before
 - **2.10.2:** the adjustable file is built again with `asset-format` 1.14.1. When the room is used inside another scene, the chairs and desks keep their places for sitting and writing. It looks the same as before
 - **2.10.1:** uses the newest Dorm chair and Dorm desk. It looks and works the same as before
